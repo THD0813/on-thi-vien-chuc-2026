@@ -100,6 +100,26 @@ DOC_WEIGHT = {
     "10_tt_01_2023": 5,
 }
 
+# Pinned chunks verified from Muse's 60-question benchmark across 7 exam-prep sets (mapped to 2026 laws)
+PINNED_CHUNKS = {
+    "01_luat_vien_chuc_129_2025__D001",
+    "01_luat_vien_chuc_129_2025__D002",
+    "01_luat_vien_chuc_129_2025__D022",
+    "01_luat_vien_chuc_129_2025__D032",
+    "01_luat_vien_chuc_129_2025__D035",
+    "01_luat_vien_chuc_129_2025__D036",
+    "02_luat_giao_duc_43_2019__D003",
+    "02_luat_giao_duc_43_2019__D029",
+    "02_luat_giao_duc_43_2019__D032",
+    "02_luat_giao_duc_43_2019__D096",
+    "02_luat_giao_duc_43_2019__D105",
+    "05_nd_93_2026__D007_P1",
+    "08_nd_259_2026__D012",
+    "08_nd_259_2026__D051",
+    "09_tt_15_2026__D018",
+    "09_tt_15_2026__D038",
+}
+
 
 def score_question(q, group):
     q_prompt = q.get("question", "").lower()
@@ -122,11 +142,13 @@ def score_question(q, group):
         return -100
 
     score = DOC_WEIGHT.get(q["doc_id"], 5) + TYPE_WEIGHT.get(q.get("question_type", "ghi_nho"), 8)
+    if q.get("chunk_id") in PINNED_CHUNKS:
+        score += 50
     if q["doc_id"] in group["docs"]:
         score += 15
 
     kw_hits = sum(1 for kw in group["keywords"] if kw in text)
-    if kw_hits == 0:
+    if kw_hits == 0 and q.get("chunk_id") not in PINNED_CHUNKS:
         return -50
     score += min(kw_hits, 5) * 8
 
