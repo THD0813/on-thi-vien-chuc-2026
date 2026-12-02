@@ -86,18 +86,28 @@ TYPE_WEIGHT = {
 }
 
 DOC_WEIGHT = {
-    "01_luat_vien_chuc_129_2025": 16,
-    "04_luat_nha_giao_73_2025": 16,
-    "03_luat_sua_doi_gd_123_2025": 16,
-    "08_nd_259_2026": 14,
-    "07_nd_234_2026": 14,
-    "06_nd_233_2026": 13,
-    "05_nd_93_2026": 12,
+    "01_luat_vien_chuc_129_2025": 34,
+    "04_luat_nha_giao_73_2025": 32,
+    "03_luat_sua_doi_gd_123_2025": 32,
+    "02_luat_giao_duc_43_2019": 26,
     "09_tt_15_2026": 12,
     "11_tt_03_2026": 12,
-    "02_luat_giao_duc_43_2019": 10,
-    "09b_dinh_chinh_tt_15_2026": 8,
-    "10_tt_01_2023": 5,
+    "08_nd_259_2026": 6,
+    "07_nd_234_2026": 6,
+    "06_nd_233_2026": 6,
+    "05_nd_93_2026": 5,
+    "09b_dinh_chinh_tt_15_2026": 6,
+    "10_tt_01_2023": 3,
+}
+
+# Soft per-document caps across the 400-question Priority set to keep ~65% Laws, ~25% Decrees, ~10% Circulars
+DOC_CAPS = {
+    "05_nd_93_2026": 15,
+    "06_nd_233_2026": 20,
+    "07_nd_234_2026": 42,
+    "08_nd_259_2026": 30,
+    "09_tt_15_2026": 25,
+    "10_tt_01_2023": 0,
 }
 
 # Pinned chunks verified from Muse's 60-question benchmark across 7 exam-prep sets (mapped to 2026 laws)
@@ -167,6 +177,7 @@ def main():
     used_ids = set()
     selected = []
     group_summaries = []
+    doc_counts = {}
 
     for g in GROUPS:
         candidates = []
@@ -180,10 +191,15 @@ def main():
         chosen = []
         chunk_counts = {}
         for sc, q in candidates:
+            did = q["doc_id"]
+            if did in DOC_CAPS and doc_counts.get(did, 0) >= DOC_CAPS[did]:
+                continue
             cid = q["chunk_id"]
-            if chunk_counts.get(cid, 0) >= 2:
+            max_per_chunk = 3 if did in {"01_luat_vien_chuc_129_2025", "03_luat_sua_doi_gd_123_2025", "04_luat_nha_giao_73_2025"} else 2
+            if chunk_counts.get(cid, 0) >= max_per_chunk:
                 continue
             chunk_counts[cid] = chunk_counts.get(cid, 0) + 1
+            doc_counts[did] = doc_counts.get(did, 0) + 1
             q_copy = dict(q)
             q_copy["priority_group"] = g["id"]
             q_copy["priority_score"] = sc
