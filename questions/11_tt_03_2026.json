@@ -1,0 +1,989 @@
+[
+  {
+    "id": "11_TT03_D001_01",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D001",
+    "source_ref": {
+      "chuong": "Chương I: QUY ĐỊNH CHUNG",
+      "dieu": "Điều 1",
+      "khoan": "Khoản 1",
+      "quote": "Thông tư này quy định quy tắc ứng xử của nhà giáo trong cơ sở giáo dục thuộc hệ thống giáo dục quốc dân."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo Thông tư số 03/2026/TT-BGDĐT, phạm vi điều chỉnh của Thông tư này là quy định quy tắc ứng xử của đối tượng nào?",
+    "options": [
+      "A. Nhà giáo trong cơ sở giáo dục thuộc hệ thống giáo dục quốc dân",
+      "B. Cán bộ, công chức ngành giáo dục tại các cơ quan quản lý nhà nước",
+      "C. Nhân viên hành chính và người lao động hợp đồng tại trường học",
+      "D. Chỉ áp dụng cho nhà giáo tại các cơ sở giáo dục công lập"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 1 Điều 1 quy định: Thông tư này quy định quy tắc ứng xử của nhà giáo trong cơ sở giáo dục thuộc hệ thống giáo dục quốc dân."
+  },
+  {
+    "id": "11_TT03_D001_02",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D001",
+    "source_ref": {
+      "chuong": "Chương I: QUY ĐỊNH CHUNG",
+      "dieu": "Điều 1",
+      "khoan": "Khoản 2",
+      "quote": "Thông tư này áp dụng đối với nhà giáo làm nhiệm vụ giảng dạy, giáo dục trong cơ sở giáo dục thuộc hệ thống giáo dục quốc dân."
+    },
+    "question_type": "dieu_kien",
+    "question": "Thông tư số 03/2026/TT-BGDĐT áp dụng đối với nhóm đối tượng nào sau đây?",
+    "options": [
+      "A. Mọi cá nhân tham gia hoạt động hỗ trợ học tập tại địa phương",
+      "B. Nhà giáo làm nhiệm vụ giảng dạy, giáo dục trong cơ sở giáo dục thuộc hệ thống giáo dục quốc dân",
+      "C. Học sinh, sinh viên và cha mẹ người học trong các nhà trường",
+      "D. Các tổ chức kiểm định chất lượng giáo dục độc lập ngoài công lập"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 2 Điều 1 nêu rõ đối tượng áp dụng là nhà giáo làm nhiệm vụ giảng dạy, giáo dục trong cơ sở giáo dục thuộc hệ thống giáo dục quốc dân."
+  },
+  {
+    "id": "11_TT03_D001_03",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D001",
+    "source_ref": {
+      "chuong": "Chương I: QUY ĐỊNH CHUNG",
+      "dieu": "Điều 1",
+      "khoan": "Khoản 3",
+      "quote": "Nhà giáo trong cơ sở giáo dục thuộc lực lượng vũ trang nhân dân, nhà giáo thuộc lực lượng vũ trang biệt phái tại các cơ sở giáo dục thực hiện quy tắc ứng xử theo quy định tại Thông tư này và quy định khác của pháp luật có liên quan."
+    },
+    "question_type": "dieu_kien",
+    "question": "Nhà giáo trong cơ sở giáo dục thuộc lực lượng vũ trang nhân dân hoặc nhà giáo thuộc lực lượng vũ trang biệt phái tại các cơ sở giáo dục thực hiện quy tắc ứng xử như thế nào?",
+    "options": [
+      "A. Chỉ thực hiện theo điều lệnh nội vụ của lực lượng vũ trang nhân dân",
+      "B. Được miễn áp dụng hoàn toàn các quy định của Thông tư số 03/2026/TT-BGDĐT",
+      "C. Thực hiện theo quy định tại Thông tư này và quy định khác của pháp luật có liên quan",
+      "D. Chỉ áp dụng Thông tư này khi giảng dạy các môn văn hóa phổ thông"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 3 Điều 1 quy định nhà giáo trong cơ sở giáo dục thuộc lực lượng vũ trang nhân dân, nhà giáo thuộc lực lượng vũ trang biệt phái thực hiện theo Thông tư này và quy định khác của pháp luật có liên quan."
+  },
+  {
+    "id": "11_TT03_D002_01",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D002",
+    "source_ref": {
+      "chuong": "Chương I: QUY ĐỊNH CHUNG",
+      "dieu": "Điều 2",
+      "khoan": "Khoản 1",
+      "quote": "Bảo đảm chuẩn mực về nhận thức, thái độ và hành vi của nhà giáo trong mối quan hệ với người học, đồng nghiệp, cán bộ quản lý cơ sở giáo dục, cha mẹ hoặc người giám hộ của người học, cộng đồng."
+    },
+    "question_type": "ghi_nho",
+    "question": "Mục đích đầu tiên của việc xây dựng quy tắc ứng xử của nhà giáo là bảo đảm chuẩn mực về nhận thức, thái độ và hành vi của nhà giáo trong mối quan hệ với những đối tượng nào?",
+    "options": [
+      "A. Người học, đồng nghiệp, cơ quan báo chí và chính quyền địa phương",
+      "B. Người học, đồng nghiệp, cán bộ quản lý cơ sở giáo dục và tổ chức công đoàn",
+      "C. Cán bộ quản lý, cha mẹ người học, doanh nghiệp tài trợ và cộng đồng",
+      "D. Người học, đồng nghiệp, cán bộ quản lý cơ sở giáo dục, cha mẹ hoặc người giám hộ của người học, cộng đồng"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 1 Điều 2 liệt kê đầy đủ 5 nhóm mối quan hệ: người học, đồng nghiệp, cán bộ quản lý cơ sở giáo dục, cha mẹ hoặc người giám hộ của người học, cộng đồng."
+  },
+  {
+    "id": "11_TT03_D002_02",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D002",
+    "source_ref": {
+      "chuong": "Chương I: QUY ĐỊNH CHUNG",
+      "dieu": "Điều 2",
+      "khoan": "Khoản 3",
+      "quote": "Làm căn cứ để nhà giáo rèn luyện, giữ gìn, học tập, bồi dưỡng nâng cao phẩm chất, đạo đức và văn hóa ứng xử trong môi trường số, đặc biệt khi tham gia hoạt động trên các nền tảng mạng xã hội."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo Điều 2 Thông tư số 03/2026/TT-BGDĐT, quy tắc ứng xử làm căn cứ để nhà giáo rèn luyện, nâng cao phẩm chất, đạo đức và văn hóa ứng xử đặc biệt trong bối cảnh nào?",
+    "options": [
+      "A. Trong môi trường số, đặc biệt khi tham gia hoạt động trên các nền tảng mạng xã hội",
+      "B. Trong các kỳ thi tuyển dụng viên chức và thăng hạng chức danh nghề nghiệp",
+      "C. Trong quá trình tham gia hoạt động kinh doanh dịch vụ giáo dục ngoài giờ",
+      "D. Khi tham gia các hội thảo khoa học quốc tế và giao lưu văn hóa nước ngoài"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 3 Điều 2 nhấn mạnh việc rèn luyện phẩm chất, đạo đức và văn hóa ứng xử trong môi trường số, đặc biệt khi tham gia hoạt động trên các nền tảng mạng xã hội."
+  },
+  {
+    "id": "11_TT03_D002_03",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D002",
+    "source_ref": {
+      "chuong": "Chương I: QUY ĐỊNH CHUNG",
+      "dieu": "Điều 2",
+      "khoan": "Khoản 2, Khoản 4",
+      "quote": "Bảo đảm môi trường giáo dục an toàn, thân thiện, tôn trọng sự khác biệt; đổi mới, sáng tạo; phòng, chống tiêu cực và bạo lực học đường."
+    },
+    "question_type": "phu_dinh",
+    "question": "Nội dung nào sau đây KHÔNG thuộc mục đích xây dựng quy tắc ứng xử của nhà giáo theo Điều 2 Thông tư số 03/2026/TT-BGDĐT?",
+    "options": [
+      "A. Bảo đảm môi trường giáo dục an toàn, thân thiện, tôn trọng sự khác biệt",
+      "B. Thay thế hoàn toàn các quy định về xử lý kỷ luật viên chức và đánh giá công chức",
+      "C. Tạo cơ sở pháp lý thống nhất để cơ sở giáo dục triển khai xây dựng và thực hiện",
+      "D. Phòng, chống tiêu cực và bạo lực học đường"
+    ],
+    "correct_index": 1,
+    "explanation": "Điều 2 không quy định quy tắc ứng xử nhằm thay thế hoàn toàn các quy định về xử lý kỷ luật viên chức và đánh giá công chức."
+  },
+  {
+    "id": "11_TT03_D003_01",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D003",
+    "source_ref": {
+      "chuong": "Chương I: QUY ĐỊNH CHUNG",
+      "dieu": "Điều 3",
+      "khoan": "Khoản 1",
+      "quote": "Tuân thủ các quy định của pháp luật có liên quan; phù hợp với chuẩn mực đạo đức, thuần phong mỹ tục và truyền thống văn hóa của dân tộc; bảo đảm nguyên tắc bình đẳng, không phân biệt đối xử và tôn trọng sự đa dạng văn hóa, tôn trọng đời sống riêng tư, bí mật cá nhân."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 1 Điều 3 Thông tư số 03/2026/TT-BGDĐT, việc xây dựng quy tắc ứng xử của nhà giáo phải bảo đảm nguyên tắc nào sau đây?",
+    "options": [
+      "A. Công khai toàn bộ thông tin đời sống riêng tư của nhà giáo để bảo đảm tính minh bạch",
+      "B. Ưu tiên tuyệt đối các chuẩn mực truyền thống mà không cần xem xét quy định pháp luật hiện hành",
+      "C. Bình đẳng, không phân biệt đối xử và tôn trọng sự đa dạng văn hóa, đời sống riêng tư, bí mật cá nhân",
+      "D. Áp dụng đồng nhất một bộ tiêu chí cứng nhắc không cần xét đến đặc trưng vùng miền"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 1 Điều 3 yêu cầu bảo đảm nguyên tắc bình đẳng, không phân biệt đối xử, tôn trọng sự đa dạng văn hóa, tôn trọng đời sống riêng tư, bí mật cá nhân."
+  },
+  {
+    "id": "11_TT03_D003_02",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D003",
+    "source_ref": {
+      "chuong": "Chương I: QUY ĐỊNH CHUNG",
+      "dieu": "Điều 3",
+      "khoan": "Khoản 3",
+      "quote": "Bảo đảm tiêu chí ngắn gọn, rõ ràng, dễ hiểu, dễ thực hiện; phù hợp với cấp học, trình độ đào tạo và phương thức giáo dục; phù hợp với giá trị văn hóa tốt đẹp của dân tộc và đặc trưng văn hóa vùng miền."
+    },
+    "question_type": "dieu_kien",
+    "question": "Tiêu chí xây dựng quy tắc ứng xử của nhà giáo tại khoản 3 Điều 3 cần bảo đảm tính chất nào về mặt hình thức và sự phù hợp?",
+    "options": [
+      "A. Chi tiết, phức tạp, bao quát mọi tình huống pháp lý dân sự và hình sự",
+      "B. Chỉ phù hợp với điều kiện kinh tế của từng địa phương mà không cần gắn với giá trị văn hóa dân tộc",
+      "C. Thống nhất tuyệt đối về nội dung chi tiết cho mọi cấp học từ mầm non đến đại học",
+      "D. Ngắn gọn, rõ ràng, dễ hiểu, dễ thực hiện; phù hợp với cấp học, trình độ đào tạo, phương thức giáo dục và đặc trưng văn hóa vùng miền"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 3 Điều 3 quy định tiêu chí phải ngắn gọn, rõ ràng, dễ hiểu, dễ thực hiện; phù hợp với cấp học, trình độ đào tạo, phương thức giáo dục, giá trị văn hóa tốt đẹp của dân tộc và đặc trưng văn hóa vùng miền."
+  },
+  {
+    "id": "11_TT03_D003_03",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D003",
+    "source_ref": {
+      "chuong": "Chương I: QUY ĐỊNH CHUNG",
+      "dieu": "Điều 3",
+      "khoan": "Khoản 4",
+      "quote": "Việc xây dựng quy tắc ứng xử chi tiết tại cơ sở giáo dục bảo đảm tính khả thi, dân chủ, công khai và khách quan."
+    },
+    "question_type": "ghi_nho",
+    "question": "Việc xây dựng quy tắc ứng xử chi tiết tại cơ sở giáo dục phải bảo đảm những yêu cầu nào theo khoản 4 Điều 3?",
+    "options": [
+      "A. Tính khả thi, dân chủ, công khai và khách quan",
+      "B. Tính bắt buộc, nghiêm khắc, đồng bộ và kịp thời",
+      "C. Tính bí mật, tập trung, thống nhất và linh hoạt",
+      "D. Tính kế thừa, sáng tạo, độc lập và tự chủ"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 4 Điều 3 quy định: Việc xây dựng quy tắc ứng xử chi tiết tại cơ sở giáo dục bảo đảm tính khả thi, dân chủ, công khai và khách quan."
+  },
+  {
+    "id": "11_TT03_D004_01",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D004",
+    "source_ref": {
+      "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+      "dieu": "Điều 4",
+      "khoan": "Khoản 1",
+      "quote": "Chấp hành nghiêm chủ trương, đường lối của Đảng, chính sách, pháp luật của Nhà nước; thực hiện đầy đủ và đúng các quy định của pháp luật về quyền, nghĩa vụ của nhà giáo; chấp hành sự phân công, điều động của tổ chức, cá nhân có thẩm quyền theo quy định của pháp luật."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 1 Điều 4 về quy tắc ứng xử chung, nhà giáo phải chấp hành sự phân công, điều động của đối tượng nào?",
+    "options": [
+      "A. Ban đại diện cha mẹ học sinh và tổ chức xã hội tại địa phương",
+      "B. Tổ chức, cá nhân có thẩm quyền theo quy định của pháp luật",
+      "C. Bất kỳ đồng nghiệp nào có thâm niên công tác cao hơn trong tổ chuyên môn",
+      "D. Các cơ quan truyền thông và tổ chức thiện nguyện phối hợp với nhà trường"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 1 Điều 4 quy định nhà giáo phải chấp hành sự phân công, điều động của tổ chức, cá nhân có thẩm quyền theo quy định của pháp luật."
+  },
+  {
+    "id": "11_TT03_D004_02",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D004",
+    "source_ref": {
+      "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+      "dieu": "Điều 4",
+      "khoan": "Khoản 5",
+      "quote": "Ngôn ngữ trong sáng, dễ hiểu, đúng mực, trung thực, tôn trọng; trang phục gọn gàng, lịch sự, phù hợp với môi trường, hoạt động giáo dục và các quy định có liên quan."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 5 Điều 4 Thông tư số 03/2026/TT-BGDĐT, quy tắc ứng xử chung về ngôn ngữ và trang phục của nhà giáo được quy định như thế nào?",
+    "options": [
+      "A. Ngôn ngữ học thuật chuyên sâu; trang phục đồng bộ theo mẫu của Bộ Giáo dục và Đào tạo",
+      "B. Ngôn ngữ tự do, thân mật; trang phục thể hiện cá tính riêng không bị giới hạn",
+      "C. Ngôn ngữ trong sáng, dễ hiểu, đúng mực, trung thực, tôn trọng; trang phục gọn gàng, lịch sự, phù hợp với môi trường, hoạt động giáo dục",
+      "D. Ngôn ngữ trang trọng tuyệt đối; trang phục bắt buộc phải là lễ phục truyền thống mọi ngày làm việc"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 5 Điều 4 quy định ngôn ngữ trong sáng, dễ hiểu, đúng mực, trung thực, tôn trọng; trang phục gọn gàng, lịch sự, phù hợp với môi trường, hoạt động giáo dục và các quy định có liên quan."
+  },
+  {
+    "id": "11_TT03_D004_03",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D004",
+    "source_ref": {
+      "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+      "dieu": "Điều 4",
+      "khoan": "Khoản 6",
+      "quote": "Không lợi dụng chức danh, danh hiệu, hình ảnh nhà giáo và hoạt động nghề nghiệp để thực hiện hành vi vi phạm pháp luật hay tư lợi cá nhân; không tự ý bỏ việc; không được tuyên truyền, phổ biến những nội dung trái với quan điểm, chính sách của Đảng và Nhà nước; không hút thuốc lá, sử dụng đồ uống có cồn khi thực hiện nhiệm vụ"
+    },
+    "question_type": "phu_dinh",
+    "question": "Hành vi nào sau đây KHÔNG được phép thực hiện theo quy tắc ứng xử chung tại khoản 6 Điều 4 Thông tư số 03/2026/TT-BGDĐT?",
+    "options": [
+      "A. Thực hiện phê bình và tự phê bình thường xuyên trong sinh hoạt chuyên môn",
+      "B. Tiếp thu có chọn lọc và vận dụng tiến bộ khoa học công nghệ vào giảng dạy",
+      "C. Tích cực tham gia vào hoạt động quản lý, quản trị của cơ sở giáo dục",
+      "D. Hút thuốc lá, sử dụng đồ uống có cồn khi thực hiện nhiệm vụ hoặc tự ý bỏ việc"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 6 Điều 4 nghiêm cấm nhà giáo tự ý bỏ việc, hút thuốc lá, sử dụng đồ uống có cồn khi thực hiện nhiệm vụ."
+  },
+  {
+    "id": "11_TT03_D004_04",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D004",
+    "source_ref": {
+      "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+      "dieu": "Điều 4",
+      "khoan": "Khoản 6",
+      "quote": "không thờ ơ, né tránh hoặc che giấu các hành vi vi phạm của người học, đồng nghiệp."
+    },
+    "question_type": "tinh_huong",
+    "question": "Thầy A phát hiện một đồng nghiệp có hành vi gian lận trong chấm thi nhưng vì ngại va chạm nên im lặng, bỏ qua. Theo khoản 6 Điều 4 Thông tư số 03/2026/TT-BGDĐT, hành vi của thầy A vi phạm quy tắc nào?",
+    "options": [
+      "A. Thờ ơ, né tránh hoặc che giấu các hành vi vi phạm của đồng nghiệp",
+      "B. Không thực hiện lối sống tiết kiệm, chống lãng phí",
+      "C. Lợi dụng hình ảnh nhà giáo để tư lợi cá nhân",
+      "D. Tự ý bỏ việc không báo cáo cơ quan có thẩm quyền"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 6 Điều 4 quy định nhà giáo không được thờ ơ, né tránh hoặc che giấu các hành vi vi phạm của người học, đồng nghiệp."
+  },
+  {
+    "id": "11_TT03_D005_01",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D005",
+    "source_ref": {
+      "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+      "dieu": "Điều 5",
+      "khoan": "Khoản 1",
+      "quote": "Có thái độ mẫu mực, tinh thần bao dung, trách nhiệm, yêu thương; phản hồi, nhận xét, khen hoặc phê bình phù hợp với đối tượng và hoàn cảnh; động viên, khích lệ sự phấn đấu và phát triển của người học."
+    },
+    "question_type": "ghi_nho",
+    "question": "Trong ứng xử với người học theo khoản 1 Điều 5, việc phản hồi, nhận xét, khen hoặc phê bình của nhà giáo phải bảo đảm yêu cầu nào?",
+    "options": [
+      "A. Công khai trước toàn trường đối với mọi lỗi vi phạm",
+      "B. Phù hợp với đối tượng và hoàn cảnh",
+      "C. Chỉ khen ngợi, tuyệt đối không được phê bình người học",
+      "D. Áp dụng cùng một mức độ nhận xét cho tất cả người học"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 1 Điều 5 quy định việc phản hồi, nhận xét, khen hoặc phê bình phải phù hợp với đối tượng và hoàn cảnh."
+  },
+  {
+    "id": "11_TT03_D005_02",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D005",
+    "source_ref": {
+      "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+      "dieu": "Điều 5",
+      "khoan": "Khoản 4",
+      "quote": "không xúc phạm, gây tổn thương, trù dập, định kiến, bạo hành, xâm hại người học dưới mọi hình thức và báo cáo kịp thời với lãnh đạo, cơ quan có thẩm quyền khi phát hiện người học bị bạo lực, xâm hại"
+    },
+    "question_type": "tinh_huong",
+    "question": "Cô B phát hiện một học sinh lớp mình có dấu hiệu bị bạo lực gia đình. Theo khoản 4 Điều 5 Thông tư số 03/2026/TT-BGDĐT, cô B cần thực hiện hành động nào?",
+    "options": [
+      "A. Giữ kín thông tin vì đây là chuyện nội bộ gia đình của học sinh",
+      "B. Đăng tải hình ảnh lên mạng xã hội để tìm sự giúp đỡ từ cộng đồng",
+      "C. Báo cáo kịp thời với lãnh đạo, cơ quan có thẩm quyền khi phát hiện người học bị bạo lực, xâm hại",
+      "D. Yêu cầu học sinh chuyển lớp để tránh ảnh hưởng đến thành tích chung"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 4 Điều 5 quy định nhà giáo phải báo cáo kịp thời với lãnh đạo, cơ quan có thẩm quyền khi phát hiện người học bị bạo lực, xâm hại."
+  },
+  {
+    "id": "11_TT03_D005_03",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D005",
+    "source_ref": {
+      "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+      "dieu": "Điều 5",
+      "khoan": "Khoản 4",
+      "quote": "không ép buộc người học tham gia các hoạt động mang tính chất tự nguyện; không công khai thông tin của người học trái quy định; không gian lận, cố ý làm sai lệch kết quả trong các hoạt động tuyển sinh, đánh giá người học."
+    },
+    "question_type": "phu_dinh",
+    "question": "Trong ứng xử với người học theo Điều 5, nhà giáo KHÔNG được thực hiện hành vi nào sau đây?",
+    "options": [
+      "A. Khuyến khích người học tham gia nghiên cứu, lao động sản xuất, phục vụ cộng đồng",
+      "B. Lắng nghe, kịp thời tư vấn, hỗ trợ người học phù hợp với tâm sinh lý lứa tuổi",
+      "C. Bảo vệ các quyền, lợi ích hợp pháp, chính đáng của người học",
+      "D. Ép buộc người học tham gia các hoạt động mang tính chất tự nguyện"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 4 Điều 5 nghiêm cấm việc ép buộc người học tham gia các hoạt động mang tính chất tự nguyện."
+  },
+  {
+    "id": "11_TT03_D006_01",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D006",
+    "source_ref": {
+      "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+      "dieu": "Điều 6",
+      "khoan": "Khoản 1",
+      "quote": "Trung thực, chân thành, đoàn kết, có tinh thần hợp tác, chia sẻ trách nhiệm, giúp đỡ lẫn nhau; tự phê bình và phê bình bảo đảm khách quan, nghiêm túc, thẳng thắn, mang tính xây dựng vì sự tiến bộ của đồng nghiệp."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 1 Điều 6, việc tự phê bình và phê bình với đồng nghiệp phải bảo đảm yêu cầu nào?",
+    "options": [
+      "A. Khách quan, nghiêm túc, thẳng thắn, mang tính xây dựng vì sự tiến bộ của đồng nghiệp",
+      "B. Kín đáo, riêng tư, tránh nêu ra trong các cuộc họp chuyên môn",
+      "C. Nghiêm khắc, quyết liệt nhằm chỉ rõ khuyết điểm để hạ bậc thi đua",
+      "D. Dựa trên quan điểm cá nhân để bảo vệ lợi ích của tổ bộ môn"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 1 Điều 6 quy định tự phê bình và phê bình bảo đảm khách quan, nghiêm túc, thẳng thắn, mang tính xây dựng vì sự tiến bộ của đồng nghiệp."
+  },
+  {
+    "id": "11_TT03_D006_02",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D006",
+    "source_ref": {
+      "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+      "dieu": "Điều 6",
+      "khoan": "Khoản 2",
+      "quote": "Tôn trọng và lắng nghe ý kiến của đồng nghiệp, phối hợp, trao đổi kinh nghiệm, học hỏi trong hoạt động nghề nghiệp."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 2 Điều 6 Thông tư số 03/2026/TT-BGDĐT, trong hoạt động nghề nghiệp với đồng nghiệp, nhà giáo cần thể hiện thái độ nào?",
+    "options": [
+      "A. Giữ kín bí quyết giảng dạy để duy trì thành tích cá nhân",
+      "B. Tôn trọng và lắng nghe ý kiến của đồng nghiệp, phối hợp, trao đổi kinh nghiệm, học hỏi",
+      "C. Chỉ trao đổi chuyên môn với những đồng nghiệp cùng trình độ đào tạo",
+      "D. Hạn chế góp ý để tránh ảnh hưởng đến mối quan hệ cá nhân"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 2 Điều 6 quy định nhà giáo phải tôn trọng và lắng nghe ý kiến của đồng nghiệp, phối hợp, trao đổi kinh nghiệm, học hỏi trong hoạt động nghề nghiệp."
+  },
+  {
+    "id": "11_TT03_D006_03",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D006",
+    "source_ref": {
+      "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+      "dieu": "Điều 6",
+      "khoan": "Khoản 3",
+      "quote": "Không xúc phạm, chia rẽ, gây mất đoàn kết nội bộ; không né tránh, đùn đẩy trách nhiệm; không công khai thông tin của đồng nghiệp trái quy định."
+    },
+    "question_type": "phu_dinh",
+    "question": "Hành vi nào sau đây bị cấm trong ứng xử với đồng nghiệp theo khoản 3 Điều 6?",
+    "options": [
+      "A. Chia sẻ trách nhiệm khi thực hiện nhiệm vụ chung",
+      "B. Phối hợp trao đổi kinh nghiệm giảng dạy",
+      "C. Né tránh, đùn đẩy trách nhiệm hoặc công khai thông tin của đồng nghiệp trái quy định",
+      "D. Phê bình thẳng thắn mang tính xây dựng"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 3 Điều 6 quy định: Không xúc phạm, chia rẽ, gây mất đoàn kết nội bộ; không né tránh, đùn đẩy trách nhiệm; không công khai thông tin của đồng nghiệp trái quy định."
+  },
+  {
+    "id": "11_TT03_D007_01",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D007",
+    "source_ref": {
+      "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+      "dieu": "Điều 7",
+      "khoan": "Khoản 1",
+      "quote": "Chấp hành sự phân công, chỉ đạo, điều hành của cán bộ quản lý cơ sở giáo dục trong phạm vi chức năng, nhiệm vụ được giao."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 1 Điều 7, nhà giáo chấp hành sự phân công, chỉ đạo, điều hành của cán bộ quản lý cơ sở giáo dục trong phạm vi nào?",
+    "options": [
+      "A. Theo thỏa thuận miệng riêng giữa nhà giáo và cán bộ quản lý",
+      "B. Trong mọi hoạt động đời sống cá nhân ngoài giờ làm việc",
+      "C. Chỉ trong phạm vi giảng dạy trên lớp, không bao gồm công tác khác",
+      "D. Trong phạm vi chức năng, nhiệm vụ được giao"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 1 Điều 7 quy định chấp hành sự phân công, chỉ đạo, điều hành của cán bộ quản lý cơ sở giáo dục trong phạm vi chức năng, nhiệm vụ được giao."
+  },
+  {
+    "id": "11_TT03_D007_02",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D007",
+    "source_ref": {
+      "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+      "dieu": "Điều 7",
+      "khoan": "Khoản 2, Khoản 3",
+      "quote": "Tích cực tham mưu và thể hiện rõ chính kiến với cán bộ quản lý cơ sở giáo dục theo chức năng, nhiệm vụ được giao."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 3 Điều 7 Thông tư số 03/2026/TT-BGDĐT, khi làm việc với cán bộ quản lý cơ sở giáo dục, nhà giáo cần chủ động thực hiện điều gì?",
+    "options": [
+      "A. Tích cực tham mưu và thể hiện rõ chính kiến theo chức năng, nhiệm vụ được giao",
+      "B. Luôn đồng tình tuyệt đối mà không cần nêu ý kiến cá nhân",
+      "C. Chỉ thực hiện đúng phần việc được giao, không tham mưu đề xuất",
+      "D. Phản ánh mọi ý kiến trực tiếp lên cơ quan cấp trên thay vì trao đổi với quản lý"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 3 Điều 7 quy định nhà giáo tích cực tham mưu và thể hiện rõ chính kiến với cán bộ quản lý cơ sở giáo dục theo chức năng, nhiệm vụ được giao."
+  },
+  {
+    "id": "11_TT03_D007_03",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D007",
+    "source_ref": {
+      "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+      "dieu": "Điều 7",
+      "khoan": "Khoản 4",
+      "quote": "Không xúc phạm, gây mất đoàn kết nội bộ; không thờ ơ, né tránh hoặc che giấu các hành vi sai phạm của cán bộ quản lý cơ sở giáo dục."
+    },
+    "question_type": "phu_dinh",
+    "question": "Quy định nào sau đây là ĐÚNG về những điều nhà giáo KHÔNG được làm trong ứng xử với cán bộ quản lý cơ sở giáo dục tại khoản 4 Điều 7?",
+    "options": [
+      "A. Không được thể hiện chính kiến khác với ý kiến của cán bộ quản lý",
+      "B. Không thờ ơ, né tránh hoặc che giấu các hành vi sai phạm của cán bộ quản lý cơ sở giáo dục",
+      "C. Không được tham mưu về công tác chuyên môn cho lãnh đạo nhà trường",
+      "D. Không được tiếp thu ý kiến đánh giá, góp ý trong hoạt động nghề nghiệp"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 4 Điều 7 quy định: Không xúc phạm, gây mất đoàn kết nội bộ; không thờ ơ, né tránh hoặc che giấu các hành vi sai phạm của cán bộ quản lý cơ sở giáo dục."
+  },
+  {
+    "id": "11_TT03_D008_01",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D008",
+    "source_ref": {
+      "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+      "dieu": "Điều 8",
+      "khoan": "Khoản 2",
+      "quote": "Chủ động, kịp thời cung cấp, trao đổi thông tin trung thực về người học; chương trình, kế hoạch giảng dạy, giáo dục khi được sự đồng ý của cấp quản lý theo thẩm quyền."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 2 Điều 8, nhà giáo được cung cấp, trao đổi thông tin về chương trình, kế hoạch giảng dạy, giáo dục cho cha mẹ hoặc người giám hộ của người học với điều kiện nào?",
+    "options": [
+      "A. Vào cuối mỗi học kỳ sau khi đã hoàn thành kiểm tra định kỳ",
+      "B. Khi có sự đồng ý bằng văn bản của toàn thể phụ huynh lớp",
+      "C. Khi được sự đồng ý của cấp quản lý theo thẩm quyền",
+      "D. Khi thông tin đó đã được đăng tải trên các phương tiện thông tin đại chúng"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 2 Điều 8 quy định nhà giáo chủ động, kịp thời cung cấp, trao đổi thông tin trung thực về người học; chương trình, kế hoạch giảng dạy, giáo dục khi được sự đồng ý của cấp quản lý theo thẩm quyền."
+  },
+  {
+    "id": "11_TT03_D008_02",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D008",
+    "source_ref": {
+      "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+      "dieu": "Điều 8",
+      "khoan": "Khoản 1, Khoản 3",
+      "quote": "Khuyến khích, tạo điều kiện để cha mẹ hoặc người giám hộ của người học tham gia vào hoạt động giáo dục vì sự tiến bộ của người học."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo Điều 8, mục tiêu của việc hợp tác, chia sẻ và tạo điều kiện cho cha mẹ hoặc người giám hộ của người học tham gia vào hoạt động giáo dục là gì?",
+    "options": [
+      "A. Để giảm bớt khối lượng công việc giảng dạy của nhà giáo",
+      "B. Để thay thế vai trò giám sát của cơ quan quản lý nhà nước",
+      "C. Để huy động tối đa nguồn lực tài chính cho cơ sở giáo dục",
+      "D. Vì sự tiến bộ của người học"
+    ],
+    "correct_index": 3,
+    "explanation": "Cả khoản 1 và khoản 3 Điều 8 đều nhấn mạnh mục tiêu hợp tác, tạo điều kiện cho cha mẹ hoặc người giám hộ tham gia hoạt động giáo dục là vì sự tiến bộ của người học."
+  },
+  {
+    "id": "11_TT03_D008_03",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D008",
+    "source_ref": {
+      "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+      "dieu": "Điều 8",
+      "khoan": "Khoản 4",
+      "quote": "Không xúc phạm, áp đặt, vụ lợi, ép buộc cha mẹ hoặc người giám hộ của người học tham gia các hoạt động trái quy định của Nhà nước và các hoạt động mang tính chất tự nguyện."
+    },
+    "question_type": "tinh_huong",
+    "question": "Giáo viên chủ nhiệm yêu cầu bắt buộc tất cả phụ huynh phải đóng góp một khoản tiền ủng hộ quỹ tự nguyện nếu không sẽ không xếp loại thi đua cho học sinh. Theo khoản 4 Điều 8, giáo viên này đã vi phạm quy định nào?",
+    "options": [
+      "A. Áp đặt, vụ lợi, ép buộc cha mẹ người học tham gia các hoạt động trái quy định và hoạt động mang tính chất tự nguyện",
+      "B. Không tạo điều kiện cho phụ huynh tham gia hoạt động giáo dục",
+      "C. Không kịp thời trao đổi thông tin về chương trình giảng dạy",
+      "D. Tiết lộ thông tin cá nhân của cha mẹ người học cho người thứ ba"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 4 Điều 8 nghiêm cấm hành vi xúc phạm, áp đặt, vụ lợi, ép buộc cha mẹ hoặc người giám hộ của người học tham gia các hoạt động trái quy định của Nhà nước và các hoạt động mang tính chất tự nguyện."
+  },
+  {
+    "id": "11_TT03_D009_01",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D009",
+    "source_ref": {
+      "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+      "dieu": "Điều 9",
+      "khoan": "Khoản 1",
+      "quote": "Tuân thủ, chấp hành nội quy, quy tắc nơi công cộng; tôn trọng không gian chung của cộng đồng; ứng xử văn minh, lịch thiệp, đúng mực, bảo vệ cảnh quan môi trường khi tham gia hoạt động cộng đồng."
+    },
+    "question_type": "ghi_nho",
+    "question": "Khi tham gia hoạt động cộng đồng nơi công cộng, nhà giáo cần tuân thủ quy tắc ứng xử nào theo khoản 1 Điều 9?",
+    "options": [
+      "A. Chỉ cần tuân thủ nội quy khi đang mặc đồng phục của cơ sở giáo dục",
+      "B. Tuân thủ, chấp hành nội quy, quy tắc nơi công cộng; tôn trọng không gian chung; ứng xử văn minh, lịch thiệp, đúng mực, bảo vệ cảnh quan môi trường",
+      "C. Có quyền ưu tiên sử dụng không gian chung trước các đối tượng khác",
+      "D. Chỉ thực hiện bảo vệ môi trường khi có phân công của chính quyền"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 1 Điều 9 quy định tuân thủ, chấp hành nội quy, quy tắc nơi công cộng; tôn trọng không gian chung; ứng xử văn minh, lịch thiệp, đúng mực, bảo vệ cảnh quan môi trường."
+  },
+  {
+    "id": "11_TT03_D009_02",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D009",
+    "source_ref": {
+      "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+      "dieu": "Điều 9",
+      "khoan": "Khoản 3",
+      "quote": "chủ động tham gia truyền thông, tuyên truyền về giáo dục, chống tin giả liên quan tới lĩnh vực giáo dục và nhà giáo trên các kênh mạng xã hội chính thống; công khai, minh bạch thông tin có liên quan khi tham gia các hoạt động xã hội."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 3 Điều 9 Thông tư số 03/2026/TT-BGDĐT, nhà giáo có trách nhiệm gì đối với thông tin trên mạng xã hội?",
+    "options": [
+      "A. Không được phép sử dụng bất kỳ nền tảng mạng xã hội nào",
+      "B. Chỉ chia sẻ lại các bài viết của đồng nghiệp cùng trường mà không cần kiểm chứng",
+      "C. Chủ động tham gia truyền thông, tuyên truyền về giáo dục, chống tin giả liên quan tới lĩnh vực giáo dục và nhà giáo trên các kênh mạng xã hội chính thống",
+      "D. Tự do bình luận mọi tin đồn chưa kiểm chứng để thu hút sự quan tâm của dư luận"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 3 Điều 9 quy định nhà giáo chủ động tham gia truyền thông, tuyên truyền về giáo dục, chống tin giả liên quan tới lĩnh vực giáo dục và nhà giáo trên các kênh mạng xã hội chính thống."
+  },
+  {
+    "id": "11_TT03_D009_03",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D009",
+    "source_ref": {
+      "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+      "dieu": "Điều 9",
+      "khoan": "Khoản 4",
+      "quote": "Không tham gia, ủng hộ các hoạt động mê tín dị đoan và các hoạt động gây chia rẽ khối đại đoàn kết toàn dân tộc."
+    },
+    "question_type": "phu_dinh",
+    "question": "Trong ứng xử với cộng đồng theo khoản 4 Điều 9, nhà giáo KHÔNG được tham gia, ủng hộ hoạt động nào sau đây?",
+    "options": [
+      "A. Phong trào xây dựng xã hội học tập và phát triển văn hóa đọc",
+      "B. Hoạt động từ thiện, nhân đạo chăm lo người nghèo, đối tượng yếu thế",
+      "C. Phong trào khuyến học, khuyến tài và bảo vệ môi trường",
+      "D. Các hoạt động mê tín dị đoan và các hoạt động gây chia rẽ khối đại đoàn kết toàn dân tộc"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 4 Điều 9 quy định: Không tham gia, ủng hộ các hoạt động mê tín dị đoan và các hoạt động gây chia rẽ khối đại đoàn kết toàn dân tộc."
+  },
+  {
+    "id": "11_TT03_D010_01",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D010",
+    "source_ref": {
+      "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+      "dieu": "Điều 10",
+      "khoan": "Khoản 1",
+      "quote": "Cục Nhà giáo và Cán bộ quản lý giáo dục chủ trì hướng dẫn, kiểm tra việc thực hiện Thông tư này."
+    },
+    "question_type": "tham_quyen",
+    "question": "Đơn vị nào thuộc Bộ Giáo dục và Đào tạo có trách nhiệm chủ trì hướng dẫn, kiểm tra việc thực hiện Thông tư số 03/2026/TT-BGDĐT?",
+    "options": [
+      "A. Cục Nhà giáo và Cán bộ quản lý giáo dục",
+      "B. Thanh tra Bộ Giáo dục và Đào tạo",
+      "C. Vụ Tổ chức cán bộ",
+      "D. Văn phòng Bộ Giáo dục và Đào tạo"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 1 Điều 10 quy định: Cục Nhà giáo và Cán bộ quản lý giáo dục chủ trì hướng dẫn, kiểm tra việc thực hiện Thông tư này."
+  },
+  {
+    "id": "11_TT03_D010_02",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D010",
+    "source_ref": {
+      "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+      "dieu": "Điều 10",
+      "khoan": "Khoản 2",
+      "quote": "Các đơn vị thuộc Bộ có liên quan phối hợp với Cục Nhà giáo và Cán bộ quản lý giáo dục trong việc hướng dẫn, kiểm tra việc thực hiện Thông tư này."
+    },
+    "question_type": "tham_quyen",
+    "question": "Trách nhiệm của các đơn vị khác thuộc Bộ Giáo dục và Đào tạo có liên quan trong việc thực hiện Thông tư số 03/2026/TT-BGDĐT là gì?",
+    "options": [
+      "A. Độc lập ban hành quy tắc ứng xử riêng cho từng vùng miền",
+      "B. Phối hợp với Cục Nhà giáo và Cán bộ quản lý giáo dục trong việc hướng dẫn, kiểm tra việc thực hiện Thông tư",
+      "C. Thay mặt Bộ trưởng trực tiếp xử lý kỷ luật nhà giáo tại các địa phương",
+      "D. Chỉ thực hiện việc lưu trữ báo cáo hàng năm từ các cơ sở giáo dục"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 2 Điều 10 quy định các đơn vị thuộc Bộ có liên quan phối hợp với Cục Nhà giáo và Cán bộ quản lý giáo dục trong việc hướng dẫn, kiểm tra việc thực hiện Thông tư này."
+  },
+  {
+    "id": "11_TT03_D011_01",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D011",
+    "source_ref": {
+      "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+      "dieu": "Điều 11",
+      "khoan": "Khoản 1",
+      "quote": "Định kỳ kiểm tra công tác tổ chức thực hiện của các cơ quan quản lý giáo dục; xử lý nghiêm, kịp thời đúng pháp luật đối với tổ chức, cá nhân vi phạm quy định tại Thông tư này; kiểm tra đột xuất đối với trường hợp nhà giáo hoặc cơ sở giáo dục, cơ quan quản lý giáo dục có dấu hiệu vi phạm nghiêm trọng quy định về quy tắc ứng xử của nhà giáo thuộc thẩm quyền quản lý."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo điểm c khoản 1 Điều 11, Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương thực hiện kiểm tra đột xuất trong trường hợp nào?",
+    "options": [
+      "A. Khi có yêu cầu từ ban đại diện cha mẹ học sinh ở bất kỳ cấp học nào",
+      "B. Vào đầu mỗi năm học mới tại tất cả các cơ sở giáo dục trên địa bàn",
+      "C. Khi nhà giáo hoặc cơ sở giáo dục, cơ quan quản lý giáo dục có dấu hiệu vi phạm nghiêm trọng quy định về quy tắc ứng xử thuộc thẩm quyền quản lý",
+      "D. Chỉ khi có chỉ đạo bằng văn bản của Thanh tra Chính phủ"
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm c khoản 1 Điều 11 quy định UBND cấp tỉnh kiểm tra đột xuất đối với trường hợp nhà giáo hoặc cơ sở giáo dục, cơ quan quản lý giáo dục có dấu hiệu vi phạm nghiêm trọng quy định về quy tắc ứng xử thuộc thẩm quyền quản lý."
+  },
+  {
+    "id": "11_TT03_D011_02",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D011",
+    "source_ref": {
+      "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+      "dieu": "Điều 11",
+      "khoan": "Khoản 2",
+      "quote": "Trách nhiệm của Ủy ban nhân dân xã, phường, đặc khu trực thuộc cấp tỉnh: a) Triển khai, hướng dẫn, kiểm tra việc thực hiện quy tắc ứng xử của nhà giáo tại các cơ sở giáo dục thuộc thẩm quyền quản lý"
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 2 Điều 11, Ủy ban nhân dân xã, phường, đặc khu trực thuộc cấp tỉnh có trách nhiệm chủ trì, phối hợp với các cơ quan, tổ chức liên quan trong công tác nào?",
+    "options": [
+      "A. Ban hành văn bản quy phạm pháp luật thay thế Thông tư tại địa phương",
+      "B. Thẩm định nội dung sách giáo khoa và chương trình đào tạo",
+      "C. Tổ chức thi tuyển viên chức giáo dục cho toàn tỉnh",
+      "D. Tuyên truyền, giám sát, khen thưởng, xử lý vi phạm theo quy định"
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm b khoản 2 Điều 11 quy định UBND xã, phường, đặc khu trực thuộc cấp tỉnh chủ trì, phối hợp với các cơ quan, tổ chức liên quan trong công tác tuyên truyền, giám sát, khen thưởng, xử lý vi phạm theo quy định."
+  },
+  {
+    "id": "11_TT03_D011_03",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D011",
+    "source_ref": {
+      "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+      "dieu": "Điều 11",
+      "khoan": "Khoản 2",
+      "quote": "c) Thực hiện chế độ báo cáo theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo."
+    },
+    "question_type": "tham_quyen",
+    "question": "Ủy ban nhân dân xã, phường, đặc khu trực thuộc cấp tỉnh thực hiện chế độ báo cáo về việc thực hiện quy tắc ứng xử của nhà giáo theo quy định của ai?",
+    "options": [
+      "A. Bộ trưởng Bộ Giáo dục và Đào tạo",
+      "B. Chủ tịch Hội đồng nhân dân cấp tỉnh",
+      "C. Thủ tướng Chính phủ",
+      "D. Giám đốc Sở Nội vụ"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm c khoản 2 Điều 11 nêu rõ: Thực hiện chế độ báo cáo theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo."
+  },
+  {
+    "id": "11_TT03_D012_01",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D012",
+    "source_ref": {
+      "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+      "dieu": "Điều 12",
+      "khoan": "Khoản 1",
+      "quote": "Tham mưu với cấp uỷ và chính quyền địa phương về việc hướng dẫn thực hiện quy định về quy tắc ứng xử của nhà giáo trong cơ sở giáo dục thuộc thẩm quyền quản lý và giải pháp để thực hiện có hiệu quả các quy định trong Thông tư này."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 1 Điều 12, Sở Giáo dục và Đào tạo có trách nhiệm tham mưu cho đối tượng nào về việc hướng dẫn thực hiện quy tắc ứng xử của nhà giáo và giải pháp thực hiện hiệu quả Thông tư?",
+    "options": [
+      "A. Các tổ chức công đoàn cơ sở tại trường học",
+      "B. Cấp ủy và chính quyền địa phương",
+      "C. Bộ Nội vụ và Thanh tra Chính phủ",
+      "D. Ban đại diện cha mẹ học sinh cấp tỉnh"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 1 Điều 12 quy định Sở Giáo dục và Đào tạo tham mưu với cấp ủy và chính quyền địa phương."
+  },
+  {
+    "id": "11_TT03_D012_02",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D012",
+    "source_ref": {
+      "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+      "dieu": "Điều 12",
+      "khoan": "Khoản 2",
+      "quote": "Chỉ đạo các cơ sở giáo dục tổ chức triển khai, thực hiện Thông tư này; tổ chức kiểm tra, giám sát việc xây dựng và thực hiện các quy tắc ứng xử của nhà giáo tại các cơ sở giáo dục thuộc thẩm quyền quản lý: tuyên dương, khen thưởng kịp thời tổ chức, cá nhân thực hiện tốt; xử lý tổ chức, cá nhân vi phạm theo đúng quy định của pháp luật."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 2 Điều 12, Sở Giáo dục và Đào tạo thực hiện công tác kiểm tra, giám sát tại các cơ sở giáo dục thuộc thẩm quyền quản lý gắn với việc nào sau đây?",
+    "options": [
+      "A. Tự ban hành quy tắc ứng xử thay cho hiệu trưởng các trường",
+      "B. Miễn kiểm tra đối với các cơ sở giáo dục ngoài công lập",
+      "C. Tuyên dương, khen thưởng kịp thời tổ chức, cá nhân thực hiện tốt và xử lý tổ chức, cá nhân vi phạm theo đúng quy định pháp luật",
+      "D. Chỉ thực hiện tuyên dương, không có thẩm quyền xử lý vi phạm"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 2 Điều 12 quy định Sở GDĐT tuyên dương, khen thưởng kịp thời tổ chức, cá nhân thực hiện tốt và xử lý tổ chức, cá nhân vi phạm theo đúng quy định của pháp luật."
+  },
+  {
+    "id": "11_TT03_D012_03",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D012",
+    "source_ref": {
+      "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+      "dieu": "Điều 12",
+      "khoan": "Khoản 3",
+      "quote": "Thực hiện chế độ báo cáo theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo."
+    },
+    "question_type": "phu_dinh",
+    "question": "Nội dung nào sau đây KHÔNG thuộc trách nhiệm của Sở Giáo dục và Đào tạo theo Điều 12 Thông tư số 03/2026/TT-BGDĐT?",
+    "options": [
+      "A. Tham mưu với cấp ủy và chính quyền địa phương về hướng dẫn thực hiện",
+      "B. Chỉ đạo, kiểm tra, giám sát các cơ sở giáo dục thuộc thẩm quyền quản lý",
+      "C. Thực hiện chế độ báo cáo theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo",
+      "D. Chủ trì hướng dẫn thực hiện Thông tư trên phạm vi toàn quốc thay Bộ Giáo dục và Đào tạo"
+    ],
+    "correct_index": 3,
+    "explanation": "Chủ trì hướng dẫn, kiểm tra trên phạm vi toàn quốc là trách nhiệm của Cục Nhà giáo và Cán bộ quản lý giáo dục (Điều 10), không phải của Sở Giáo dục và Đào tạo."
+  },
+  {
+    "id": "11_TT03_D013_01",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D013",
+    "source_ref": {
+      "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+      "dieu": "Điều 13",
+      "khoan": "Khoản 1",
+      "quote": "Căn cứ quy định tại Thông tư này và các quy định của pháp luật có liên quan, người đứng đầu cơ sở giáo dục ban hành quy tắc ứng xử chi tiết của nhà giáo phù hợp với yêu cầu, điều kiện thực tiễn của cơ sở giáo dục."
+    },
+    "question_type": "tham_quyen",
+    "question": "Tại cơ sở giáo dục, ai là người có thẩm quyền ban hành quy tắc ứng xử chi tiết của nhà giáo phù hợp với yêu cầu, điều kiện thực tiễn của đơn vị?",
+    "options": [
+      "A. Người đứng đầu cơ sở giáo dục",
+      "B. Chủ tịch Công đoàn cơ sở",
+      "C. Trưởng ban đại diện cha mẹ học sinh",
+      "D. Tổ trưởng các tổ chuyên môn"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 1 Điều 13 quy định người đứng đầu cơ sở giáo dục ban hành quy tắc ứng xử chi tiết của nhà giáo phù hợp với yêu cầu, điều kiện thực tiễn của cơ sở giáo dục."
+  },
+  {
+    "id": "11_TT03_D013_02",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D013",
+    "source_ref": {
+      "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+      "dieu": "Điều 13",
+      "khoan": "Khoản 2",
+      "quote": "Công khai quy tắc ứng xử của nhà giáo trên trang thông tin điện tử hoặc niêm yết tại bảng tin của cơ sở giáo dục; phổ biến quy tắc ứng xử đến cán bộ quản lý cơ sở giáo dục, nhà giáo, người học và cha mẹ hoặc người giám hộ của người học"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 2 Điều 13, cơ sở giáo dục công khai quy tắc ứng xử của nhà giáo bằng hình thức nào?",
+    "options": [
+      "A. Chỉ lưu hành nội bộ trong phòng họp hội đồng sư phạm",
+      "B. Công khai trên trang thông tin điện tử hoặc niêm yết tại bảng tin của cơ sở giáo dục",
+      "C. Gửi qua thư tay đến từng hộ gia đình vào cuối năm học",
+      "D. Chỉ thông báo miệng trong lễ khai giảng đầu năm học"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 2 Điều 13 quy định công khai quy tắc ứng xử của nhà giáo trên trang thông tin điện tử hoặc niêm yết tại bảng tin của cơ sở giáo dục."
+  },
+  {
+    "id": "11_TT03_D013_03",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D013",
+    "source_ref": {
+      "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+      "dieu": "Điều 13",
+      "khoan": "Khoản 2",
+      "quote": "thiết lập kênh phản ánh hành vi ứng xử của nhà giáo bảo đảm an toàn và bảo mật thông tin theo quy định."
+    },
+    "question_type": "dieu_kien",
+    "question": "Khi thiết lập kênh phản ánh hành vi ứng xử của nhà giáo, cơ sở giáo dục phải bảo đảm yêu cầu nào theo khoản 2 Điều 13?",
+    "options": [
+      "A. Chỉ tiếp nhận phản ánh bằng đơn viết tay có công chứng",
+      "B. Công khai danh tính người phản ánh để đối chất trực tiếp",
+      "C. Bảo đảm an toàn và bảo mật thông tin theo quy định",
+      "D. Thu phí xử lý đối với các phản ánh không có bằng chứng hình ảnh"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 2 Điều 13 yêu cầu cơ sở giáo dục thiết lập kênh phản ánh hành vi ứng xử của nhà giáo bảo đảm an toàn và bảo mật thông tin theo quy định."
+  },
+  {
+    "id": "11_TT03_D014_01",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D014",
+    "source_ref": {
+      "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+      "dieu": "Điều 14",
+      "khoan": "Khoản 1, Khoản 2",
+      "quote": "1. Chỉ đạo các cơ sở giáo dục thuộc thẩm quyền quản lý tổ chức thực hiện Thông tư này. 2. Bảo đảm các điều kiện cho công tác giáo dục, phổ biến, tuyên truyền, thực hiện nghiêm quy tắc ứng xử của nhà giáo trong cơ sở giáo dục thuộc thẩm quyền quản lý."
+    },
+    "question_type": "tham_quyen",
+    "question": "Các Bộ, cơ quan ngang Bộ có cơ sở giáo dục trực thuộc có trách nhiệm nào sau đây theo Điều 14 Thông tư số 03/2026/TT-BGDĐT?",
+    "options": [
+      "A. Giao toàn bộ công tác quản lý quy tắc ứng xử cho UBND cấp xã",
+      "B. Chỉ kiểm tra khi có đề nghị từ Cục Nhà giáo và Cán bộ quản lý giáo dục",
+      "C. Ban hành Thông tư mới thay thế Thông tư của Bộ Giáo dục và Đào tạo",
+      "D. Chỉ đạo và bảo đảm các điều kiện cho công tác giáo dục, phổ biến, tuyên truyền, thực hiện nghiêm quy tắc ứng xử tại cơ sở giáo dục thuộc thẩm quyền quản lý"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 1 và khoản 2 Điều 14 quy định các Bộ, cơ quan ngang Bộ có cơ sở giáo dục trực thuộc chỉ đạo và bảo đảm các điều kiện cho công tác giáo dục, phổ biến, tuyên truyền, thực hiện nghiêm quy tắc ứng xử."
+  },
+  {
+    "id": "11_TT03_D014_02",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D014",
+    "source_ref": {
+      "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+      "dieu": "Điều 14",
+      "khoan": "Khoản 3",
+      "quote": "Định kỳ kiểm tra công tác tổ chức thực hiện của các cơ sở giáo dục thuộc thẩm quyền quản lý; tuyên dương, khen thưởng kịp thời các tổ chức, cá nhân thực hiện tốt và xử lý các cá nhân, tổ chức vi phạm."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 3 Điều 14, các Bộ, cơ quan ngang Bộ có cơ sở giáo dục trực thuộc thực hiện kiểm tra công tác tổ chức thực hiện theo hình thức nào?",
+    "options": [
+      "A. Kiểm tra định kỳ đối với các cơ sở giáo dục thuộc thẩm quyền quản lý",
+      "B. Chỉ kiểm tra một lần duy nhất sau 5 năm ban hành Thông tư",
+      "C. Ủy quyền hoàn toàn cho Sở Giáo dục và Đào tạo địa phương kiểm tra",
+      "D. Không thực hiện kiểm tra mà chỉ tiếp nhận báo cáo tự đánh giá"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 3 Điều 14 quy định: Định kỳ kiểm tra công tác tổ chức thực hiện của các cơ sở giáo dục thuộc thẩm quyền quản lý."
+  },
+  {
+    "id": "11_TT03_D014_03",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D014",
+    "source_ref": {
+      "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+      "dieu": "Điều 14",
+      "khoan": "Khoản 4",
+      "quote": "4. Thực hiện chế độ báo cáo theo quy định."
+    },
+    "question_type": "phu_dinh",
+    "question": "Nội dung nào sau đây KHÔNG thuộc trách nhiệm của các Bộ, cơ quan ngang Bộ có cơ sở giáo dục trực thuộc theo Điều 14?",
+    "options": [
+      "A. Chỉ đạo các cơ sở giáo dục thuộc thẩm quyền quản lý tổ chức thực hiện",
+      "B. Kiểm tra đột xuất các cơ sở giáo dục thuộc quyền quản lý của UBND cấp tỉnh",
+      "C. Thực hiện chế độ báo cáo theo quy định",
+      "D. Tuyên dương, khen thưởng kịp thời tổ chức, cá nhân thực hiện tốt"
+    ],
+    "correct_index": 1,
+    "explanation": "Các Bộ, cơ quan ngang Bộ chỉ quản lý, kiểm tra các cơ sở giáo dục thuộc thẩm quyền quản lý trực thuộc mình, không kiểm tra cơ sở thuộc thẩm quyền của UBND cấp tỉnh."
+  },
+  {
+    "id": "11_TT03_D015_01",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D015",
+    "source_ref": {
+      "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+      "dieu": "Điều 15",
+      "khoan": "Khoản 2",
+      "quote": "Quyết định số 16/2008/QĐ-BGDĐT ngày 16 tháng 4 năm 2008 của Bộ trưởng Bộ Giáo dục và Đào tạo về ban hành Quy định về đạo đức nhà giáo và Điều 6 của Thông tư số 06/2019/TT-BGDĐT ngày 12 tháng 4 năm 2019 của Bộ trưởng Bộ Giáo dục và Đào tạo quy định Quy tắc ứng xử trong cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông, cơ sở giáo dục thường xuyên hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành."
+    },
+    "question_type": "thoi_han",
+    "question": "Kể từ ngày Thông tư số 03/2026/TT-BGDĐT có hiệu lực thi hành (năm 2026), văn bản nào sau đây hết hiệu lực toàn bộ?",
+    "options": [
+      "A. Luật Giáo dục và Luật Viên chức hiện hành",
+      "B. Toàn bộ Thông tư số 06/2019/TT-BGDĐT ngày 12 tháng 4 năm 2019",
+      "C. Quyết định số 16/2008/QĐ-BGDĐT ngày 16 tháng 4 năm 2008 về ban hành Quy định về đạo đức nhà giáo",
+      "D. Nghị định của Chính phủ về xử lý kỷ luật viên chức"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 2 Điều 15 quy định Quyết định số 16/2008/QĐ-BGDĐT ngày 16/4/2008 hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành (còn Thông tư 06/2019/TT-BGDĐT chỉ hết hiệu lực Điều 6)."
+  },
+  {
+    "id": "11_TT03_D015_02",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D015",
+    "source_ref": {
+      "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+      "dieu": "Điều 15",
+      "khoan": "Khoản 2",
+      "quote": "Điều 6 của Thông tư số 06/2019/TT-BGDĐT ngày 12 tháng 4 năm 2019 của Bộ trưởng Bộ Giáo dục và Đào tạo quy định Quy tắc ứng xử trong cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông, cơ sở giáo dục thường xuyên hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành."
+    },
+    "question_type": "thoi_han",
+    "question": "Điều khoản nào của Thông tư số 06/2019/TT-BGDĐT ngày 12 tháng 4 năm 2019 hết hiệu lực kể từ ngày Thông tư số 03/2026/TT-BGDĐT có hiệu lực thi hành?",
+    "options": [
+      "A. Điều 4",
+      "B. Điều 5",
+      "C. Điều 7",
+      "D. Điều 6"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 2 Điều 15 nêu rõ: Điều 6 của Thông tư số 06/2019/TT-BGDĐT ngày 12 tháng 4 năm 2019 hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành."
+  },
+  {
+    "id": "11_TT03_D015_03",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D015",
+    "source_ref": {
+      "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+      "dieu": "Điều 15",
+      "khoan": "Khoản 2",
+      "quote": "Quyết định số 16/2008/QĐ-BGDĐT ngày 16 tháng 4 năm 2008 của Bộ trưởng Bộ Giáo dục và Đào tạo về ban hành Quy định về đạo đức nhà giáo"
+    },
+    "question_type": "thoi_han",
+    "question": "Quyết định số 16/2008/QĐ-BGDĐT về ban hành Quy định về đạo đức nhà giáo được Bộ trưởng Bộ Giáo dục và Đào tạo ban hành vào ngày nào?",
+    "options": [
+      "A. Ngày 16 tháng 4 năm 2008",
+      "B. Ngày 12 tháng 4 năm 2019",
+      "C. Ngày 16 tháng 8 năm 2008",
+      "D. Ngày 01 tháng 7 năm 2008"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 2 Điều 15 trích dẫn chính xác: Quyết định số 16/2008/QĐ-BGDĐT ngày 16 tháng 4 năm 2008."
+  },
+  {
+    "id": "11_TT03_D015_04",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D015",
+    "source_ref": {
+      "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+      "dieu": "Điều 15",
+      "khoan": "Khoản 2",
+      "quote": "Thông tư số 06/2019/TT-BGDĐT ngày 12 tháng 4 năm 2019 của Bộ trưởng Bộ Giáo dục và Đào tạo quy định Quy tắc ứng xử trong cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông, cơ sở giáo dục thường xuyên"
+    },
+    "question_type": "thoi_han",
+    "question": "Thông tư số 06/2019/TT-BGDĐT quy định Quy tắc ứng xử trong cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông, cơ sở giáo dục thường xuyên được ban hành vào ngày nào?",
+    "options": [
+      "A. Ngày 16 tháng 4 năm 2008",
+      "B. Ngày 12 tháng 4 năm 2019",
+      "C. Ngày 19 tháng 4 năm 2019",
+      "D. Ngày 12 tháng 6 năm 2019"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 2 Điều 15 ghi rõ: Thông tư số 06/2019/TT-BGDĐT ngày 12 tháng 4 năm 2019."
+  },
+  {
+    "id": "11_TT03_D015_05",
+    "doc_id": "11_tt_03_2026",
+    "chunk_id": "11_tt_03_2026__D015",
+    "source_ref": {
+      "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+      "dieu": "Điều 15",
+      "khoan": "Khoản 3",
+      "quote": "Chánh Văn phòng, Cục trưởng Cục Nhà giáo và Cán bộ quản lý giáo dục, Thủ trưởng các đơn vị có liên quan thuộc Bộ Giáo dục và Đào tạo, Chủ tịch Ủy ban nhân dân các cấp, Giám đốc Sở Giáo dục và Đào tạo, Thủ trưởng cơ sở giáo dục và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 3 Điều 15 Thông tư số 03/2026/TT-BGDĐT, những chức danh nào sau đây chịu trách nhiệm thi hành Thông tư?",
+    "options": [
+      "A. Chỉ Chủ tịch Ủy ban nhân dân cấp tỉnh và Giám đốc Sở Giáo dục và Đào tạo",
+      "B. Chỉ Cục trưởng Cục Nhà giáo và Cán bộ quản lý giáo dục cùng Thủ trưởng các cơ sở giáo dục công lập",
+      "C. Chánh Văn phòng, Cục trưởng Cục Nhà giáo và Cán bộ quản lý giáo dục, Thủ trưởng các đơn vị liên quan thuộc Bộ GDĐT, Chủ tịch UBND các cấp, Giám đốc Sở GDĐT, Thủ trưởng cơ sở giáo dục và tổ chức, cá nhân liên quan",
+      "D. Chỉ Chánh Văn phòng Bộ và Công đoàn Giáo dục Việt Nam"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 3 Điều 15 liệt kê đầy đủ các chủ thể chịu trách nhiệm thi hành Thông tư, gồm Chánh Văn phòng, Cục trưởng Cục Nhà giáo và CBQLGD, Thủ trưởng các đơn vị liên quan thuộc Bộ GDĐT, Chủ tịch UBND các cấp, Giám đốc Sở GDĐT, Thủ trưởng cơ sở giáo dục và tổ chức, cá nhân liên quan."
+  }
+]

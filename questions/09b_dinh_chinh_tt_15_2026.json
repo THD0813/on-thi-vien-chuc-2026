@@ -1,0 +1,212 @@
+[
+  {
+    "id": "09b_DCTT15_D001_01",
+    "doc_id": "09b_dinh_chinh_tt_15_2026",
+    "chunk_id": "09b_dinh_chinh_tt_15_2026__D001",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1",
+      "khoan": "",
+      "quote": "Tại Điều 8. Cơ cấu tổ chức của trường phổ thông đã viết “...; tổ chức Công đoàn (đối với trường tư thục);...” Nay sửa lại như sau ““...; tổ chức Công đoàn (nếu có);...”"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo Điều 1 Quyết định đính chính Thông tư số 15/2026/TT-BGDĐT, nội dung tại Điều 8 (Cơ cấu tổ chức của trường phổ thông) được sửa lại như thế nào?",
+    "options": [
+      "A. Thay cụm từ \"tổ chức Công đoàn (đối với trường công lập)\" thành \"tổ chức Công đoàn (nếu có)\"",
+      "B. Thay cụm từ \"tổ chức Công đoàn (đối với trường tư thục)\" thành \"tổ chức Công đoàn (nếu có)\"",
+      "C. Bỏ hoàn toàn cụm từ \"tổ chức Công đoàn (đối với trường tư thục)\" khỏi cơ cấu tổ chức",
+      "D. Thay cụm từ \"tổ chức Công đoàn (đối với trường tư thục)\" thành \"tổ chức Công đoàn cơ sở (bắt buộc)\""
+    ],
+    "correct_index": 1,
+    "explanation": "Điều 1 đính chính lỗi kỹ thuật tại Điều 8 Thông tư 15/2026/TT-BGDĐT: sửa cụm từ \"...; tổ chức Công đoàn (đối với trường tư thục);...\" thành \"...; tổ chức Công đoàn (nếu có);...\"."
+  },
+  {
+    "id": "09b_DCTT15_D001_02",
+    "doc_id": "09b_dinh_chinh_tt_15_2026",
+    "chunk_id": "09b_dinh_chinh_tt_15_2026__D001",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1",
+      "khoan": "",
+      "quote": "Đính chính lỗi kỹ thuật tại Thông tư số 15/2026/TT-BGDĐT ngày 24 tháng 3 năm 2026 của Bộ Giáo dục và Đào tạo ban hành Điều lệ trường tiểu học, trường trung học cơ sở, trường trung học phổ thông và trường phổ thông có nhiều cấp học"
+    },
+    "question_type": "thoi_han",
+    "question": "Thông tư số 15/2026/TT-BGDĐT được đính chính lỗi kỹ thuật tại Quyết định này được Bộ Giáo dục và Đào tạo ban hành vào ngày nào?",
+    "options": [
+      "A. Ngày 24 tháng 03 năm 2026",
+      "B. Ngày 24 tháng 01 năm 2026",
+      "C. Ngày 15 tháng 03 năm 2026",
+      "D. Ngày 01 tháng 07 năm 2026"
+    ],
+    "correct_index": 0,
+    "explanation": "Điều 1 ghi rõ Thông tư số 15/2026/TT-BGDĐT ban hành ngày 24 tháng 3 năm 2026 của Bộ Giáo dục và Đào tạo."
+  },
+  {
+    "id": "09b_DCTT15_D001_03",
+    "doc_id": "09b_dinh_chinh_tt_15_2026",
+    "chunk_id": "09b_dinh_chinh_tt_15_2026__D001",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1",
+      "khoan": "",
+      "quote": "Tại Điều 8. Cơ cấu tổ chức của trường phổ thông đã viết “...; tổ chức Công đoàn (đối với trường tư thục);...”"
+    },
+    "question_type": "ghi_nho",
+    "question": "Nội dung đính chính tại Điều 1 của Quyết định áp dụng đối với điều khoản nào trong Thông tư số 15/2026/TT-BGDĐT?",
+    "options": [
+      "A. Điều 6. Nhiệm vụ và quyền hạn của nhà trường",
+      "B. Điều 7. Phân cấp quản lý nhà trường",
+      "C. Điều 8. Cơ cấu tổ chức của trường phổ thông",
+      "D. Điều 9. Hiệu trưởng và Phó hiệu trưởng"
+    ],
+    "correct_index": 2,
+    "explanation": "Điều 1 nêu rõ việc đính chính lỗi kỹ thuật được thực hiện tại Điều 8 (Cơ cấu tổ chức của trường phổ thông) của Thông tư số 15/2026/TT-BGDĐT."
+  },
+  {
+    "id": "09b_DCTT15_D001_04",
+    "doc_id": "09b_dinh_chinh_tt_15_2026",
+    "chunk_id": "09b_dinh_chinh_tt_15_2026__D001",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1",
+      "khoan": "",
+      "quote": "ban hành Điều lệ trường tiểu học, trường trung học cơ sở, trường trung học phổ thông và trường phổ thông có nhiều cấp học"
+    },
+    "question_type": "tinh_huong",
+    "question": "Một trường THCS công lập rà soát cơ cấu tổ chức theo Điều 8 Thông tư 15/2026/TT-BGDĐT sau khi có Quyết định đính chính. Nhận định nào sau đây là đúng về tổ chức Công đoàn trong cơ cấu tổ chức của trường phổ thông?",
+    "options": [
+      "A. Chỉ trường phổ thông tư thục mới có tổ chức Công đoàn trong cơ cấu tổ chức",
+      "B. Tổ chức Công đoàn được quy định chung là \"(nếu có)\" không phân biệt chỉ áp dụng cho trường tư thục",
+      "C. Trường công lập không được thành lập tổ chức Công đoàn trong cơ cấu tổ chức",
+      "D. Trường phổ thông nhiều cấp học không thuộc phạm vi điều chỉnh của Điều lệ này"
+    ],
+    "correct_index": 1,
+    "explanation": "Sau khi đính chính, cụm từ \"tổ chức Công đoàn (đối với trường tư thục)\" được sửa thành \"tổ chức Công đoàn (nếu có)\", áp dụng chung trong cơ cấu tổ chức của trường phổ thông."
+  },
+  {
+    "id": "09b_DCTT15_D002_01",
+    "doc_id": "09b_dinh_chinh_tt_15_2026",
+    "chunk_id": "09b_dinh_chinh_tt_15_2026__D002",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 2",
+      "khoan": "",
+      "quote": "Quyết định này có hiệu lực kể từ ngày ký và là bộ phận không thể tách rời của Thông tư số 15/2026/TT-BGDĐT ngày 24 tháng 3 năm 2026"
+    },
+    "question_type": "thoi_han",
+    "question": "Theo Điều 2, Quyết định đính chính Thông tư số 15/2026/TT-BGDĐT có hiệu lực thi hành từ thời điểm nào?",
+    "options": [
+      "A. Sau 45 ngày kể từ ngày ký",
+      "B. Kể từ ngày 01 tháng 07 năm 2026",
+      "C. Kể từ ngày ký",
+      "D. Kể từ ngày 24 tháng 03 năm 2026"
+    ],
+    "correct_index": 2,
+    "explanation": "Điều 2 quy định: \"Quyết định này có hiệu lực kể từ ngày ký và là bộ phận không thể tách rời của Thông tư số 15/2026/TT-BGDĐT...\""
+  },
+  {
+    "id": "09b_DCTT15_D002_02",
+    "doc_id": "09b_dinh_chinh_tt_15_2026",
+    "chunk_id": "09b_dinh_chinh_tt_15_2026__D002",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 2",
+      "khoan": "",
+      "quote": "và là bộ phận không thể tách rời của Thông tư số 15/2026/TT-BGDĐT ngày 24 tháng 3 năm 2026 của Bộ Giáo dục và Đào tạo ban hành Điều lệ trường tiểu học, trường trung học cơ sở, trường trung học phổ thông và trường phổ thông có nhiều cấp học."
+    },
+    "question_type": "ghi_nho",
+    "question": "Giá trị pháp lý của Quyết định đính chính đối với Thông tư số 15/2026/TT-BGDĐT được xác định như thế nào tại Điều 2?",
+    "options": [
+      "A. Là văn bản thay thế toàn bộ Thông tư số 15/2026/TT-BGDĐT",
+      "B. Là văn bản hướng dẫn tạm thời trong năm học 2026-2027",
+      "C. Là tài liệu tham khảo nội bộ của Vụ Giáo dục Phổ thông",
+      "D. Là bộ phận không thể tách rời của Thông tư số 15/2026/TT-BGDĐT"
+    ],
+    "correct_index": 3,
+    "explanation": "Điều 2 khẳng định Quyết định đính chính là bộ phận không thể tách rời của Thông tư số 15/2026/TT-BGDĐT ngày 24 tháng 3 năm 2026."
+  },
+  {
+    "id": "09b_DCTT15_D002_03",
+    "doc_id": "09b_dinh_chinh_tt_15_2026",
+    "chunk_id": "09b_dinh_chinh_tt_15_2026__D002",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 2",
+      "khoan": "",
+      "quote": "ban hành Điều lệ trường tiểu học, trường trung học cơ sở, trường trung học phổ thông và trường phổ thông có nhiều cấp học."
+    },
+    "question_type": "phu_dinh",
+    "question": "Cấp học nào sau đây KHÔNG thuộc đối tượng điều chỉnh của Điều lệ ban hành kèm theo Thông tư số 15/2026/TT-BGDĐT được nêu tại Điều 2?",
+    "options": [
+      "A. Trường mầm non",
+      "B. Trường tiểu học",
+      "C. Trường trung học cơ sở",
+      "D. Trường trung học phổ thông"
+    ],
+    "correct_index": 0,
+    "explanation": "Thông tư số 15/2026/TT-BGDĐT ban hành Điều lệ trường tiểu học, trường trung học cơ sở, trường trung học phổ thông và trường phổ thông có nhiều cấp học, không bao gồm trường mầm non."
+  },
+  {
+    "id": "09b_DCTT15_D003_01",
+    "doc_id": "09b_dinh_chinh_tt_15_2026",
+    "chunk_id": "09b_dinh_chinh_tt_15_2026__D003",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 3",
+      "khoan": "",
+      "quote": "Chánh Văn phòng; Vụ trưởng Vụ Giáo dục Phổ thông; Thủ trưởng các đơn vị có liên quan thuộc Bộ Giáo dục và Đào tạo; Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương; Giám đốc Sở Giáo dục và Đào tạo; các tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này"
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo Điều 3, những chủ thể nào ở địa phương được nêu đích danh chịu trách nhiệm thi hành Quyết định đính chính Thông tư 15/2026/TT-BGDĐT?",
+    "options": [
+      "A. Chủ tịch UBND cấp xã và Trưởng phòng Văn hóa - Xã hội",
+      "B. Chủ tịch UBND các tỉnh, thành phố trực thuộc Trung ương và Giám đốc Sở Giáo dục và Đào tạo",
+      "C. Giám đốc Sở Nội vụ và Giám đốc Sở Tài chính",
+      "D. Hiệu trưởng các trường đại học sư phạm trên địa bàn tỉnh"
+    ],
+    "correct_index": 1,
+    "explanation": "Điều 3 nêu rõ ở địa phương có Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và Giám đốc Sở Giáo dục và Đào tạo cùng các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành."
+  },
+  {
+    "id": "09b_DCTT15_D003_02",
+    "doc_id": "09b_dinh_chinh_tt_15_2026",
+    "chunk_id": "09b_dinh_chinh_tt_15_2026__D003",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 3",
+      "khoan": "",
+      "quote": "Chánh Văn phòng; Vụ trưởng Vụ Giáo dục Phổ thông: Thủ trưởng các đơn vị có liên quan thuộc Bộ Giáo dục và Đào tạo"
+    },
+    "question_type": "phu_dinh",
+    "question": "Chức danh nào sau đây KHÔNG được liệt kê đích danh trong Điều 3 về trách nhiệm thi hành Quyết định?",
+    "options": [
+      "A. Chánh Văn phòng Bộ Giáo dục và Đào tạo",
+      "B. Vụ trưởng Vụ Giáo dục Phổ thông",
+      "C. Giám đốc Sở Giáo dục và Đào tạo",
+      "D. Vụ trưởng Vụ Giáo dục Mầm non"
+    ],
+    "correct_index": 3,
+    "explanation": "Điều 3 liệt kê: Chánh Văn phòng; Vụ trưởng Vụ Giáo dục Phổ thông; Thủ trưởng các đơn vị có liên quan thuộc Bộ GDĐT; Chủ tịch UBND các tỉnh, thành phố trực thuộc TW; Giám đốc Sở GDĐT; các tổ chức và cá nhân có liên quan. Không nêu đích danh Vụ trưởng Vụ Giáo dục Mầm non."
+  },
+  {
+    "id": "09b_DCTT15_D003_03",
+    "doc_id": "09b_dinh_chinh_tt_15_2026",
+    "chunk_id": "09b_dinh_chinh_tt_15_2026__D003",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 3",
+      "khoan": "",
+      "quote": "KT. BỘ TRƯỞNG\nTHỨ TRƯỞNG\nPhạm Ngọc Thưởng"
+    },
+    "question_type": "tham_quyen",
+    "question": "Ai là người ký thay Bộ trưởng Bộ Giáo dục và Đào tạo ban hành Quyết định đính chính Thông tư số 15/2026/TT-BGDĐT?",
+    "options": [
+      "A. Thứ trưởng Phạm Ngọc Thưởng",
+      "B. Thứ trưởng Nguyễn Văn Phúc",
+      "C. Bộ trưởng Nguyễn Kim Sơn",
+      "D. Vụ trưởng Vụ Giáo dục Phổ thông"
+    ],
+    "correct_index": 0,
+    "explanation": "Phần ký ban hành của Quyết định ghi rõ: KT. BỘ TRƯỞNG, THỨ TRƯỞNG Phạm Ngọc Thưởng."
+  }
+]

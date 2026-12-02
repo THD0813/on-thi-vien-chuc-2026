@@ -1,0 +1,1619 @@
+[
+  {
+    "id": "03_LSGD25_D001_P1_01",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P1",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 6)",
+      "khoan": "Khoản 1 điểm a",
+      "quote": "c) Giáo dục nghề nghiệp gồm sơ cấp, trung học nghề, trung cấp, cao đẳng và các chương trình đào tạo nghề khác;"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo điểm c khoản 2 Điều 6 Luật Giáo dục được sửa đổi, bổ sung tại Luật số 123/2025/QH15, giáo dục nghề nghiệp bao gồm những trình độ, chương trình nào sau đây?",
+    "options": [
+      "A. Sơ cấp, trung học nghề, trung cấp, cao đẳng và các chương trình đào tạo nghề khác",
+      "B. Sơ cấp, trung cấp, cao đẳng và các chương trình bồi dưỡng ngắn hạn",
+      "C. Trung học nghề, trung cấp, cao đẳng và đại học thực hành",
+      "D. Sơ cấp, trung học chuyên nghiệp, cao đẳng nghề và liên thông đại học"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm mới của Luật số 123/2025/QH15 là bổ sung cấp học \"trung học nghề\" vào hệ thống giáo dục nghề nghiệp: gồm sơ cấp, trung học nghề, trung cấp, cao đẳng và các chương trình đào tạo nghề khác."
+  },
+  {
+    "id": "03_LSGD25_D001_P1_02",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P1",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 6)",
+      "khoan": "Khoản 1 điểm b",
+      "quote": "Thủ tướng Chính phủ quyết định phê duyệt Khung cơ cấu hệ thống giáo dục quốc dân và Khung trình độ quốc gia Việt Nam"
+    },
+    "question_type": "tham_quyen",
+    "question": "Chủ thể nào có thẩm quyền quyết định phê duyệt Khung cơ cấu hệ thống giáo dục quốc dân và Khung trình độ quốc gia Việt Nam?",
+    "options": [
+      "A. Quốc hội",
+      "B. Chính phủ",
+      "C. Thủ tướng Chính phủ",
+      "D. Bộ trưởng Bộ Giáo dục và Đào tạo"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 3 Điều 6 (được sửa đổi) quy định Thủ tướng Chính phủ quyết định phê duyệt Khung cơ cấu hệ thống giáo dục quốc dân và Khung trình độ quốc gia Việt Nam."
+  },
+  {
+    "id": "03_LSGD25_D001_P1_03",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P1",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 9)",
+      "khoan": "Khoản 2",
+      "quote": "Bộ trưởng Bộ Giáo dục và Đào tạo quy định chi tiết hướng nghiệp và phân luồng trong giáo dục."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 3 Điều 9 được sửa đổi, ai có thẩm quyền quy định chi tiết hướng nghiệp và phân luồng trong giáo dục?",
+    "options": [
+      "A. Thủ tướng Chính phủ",
+      "B. Bộ trưởng Bộ Giáo dục và Đào tạo",
+      "C. Bộ trưởng Bộ Nội vụ",
+      "D. Chủ tịch Ủy ban nhân dân cấp tỉnh"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 3 Điều 9 (sửa đổi) giao Bộ trưởng Bộ Giáo dục và Đào tạo quy định chi tiết hướng nghiệp và phân luồng trong giáo dục."
+  },
+  {
+    "id": "03_LSGD25_D001_P1_04",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P1",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 12)",
+      "khoan": "Khoản 3",
+      "quote": "Văn bằng của hệ thống giáo dục quốc dân là văn bản thể hiện dưới dạng giấy hoặc số được cấp cho người học khi tốt nghiệp trung học phổ thông; người học hoàn thành chương trình giáo dục, chương trình đào tạo và đạt chuẩn đầu ra của trình độ tương ứng trong giáo dục nghề nghiệp, giáo dục đại học"
+    },
+    "question_type": "phu_dinh",
+    "question": "Theo quy định mới tại khoản 2 Điều 12 được sửa đổi, loại văn bằng nào sau đây KHÔNG còn nằm trong danh mục văn bằng của hệ thống giáo dục quốc dân?",
+    "options": [
+      "A. Bằng tốt nghiệp trung học cơ sở",
+      "B. Bằng trung học nghề",
+      "C. Bằng tốt nghiệp trung học phổ thông",
+      "D. Bằng cử nhân"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 2 Điều 12 (sửa đổi) quy định văn bằng gồm: bằng tốt nghiệp trung học phổ thông, bằng trung học nghề, bằng trung cấp, bằng cao đẳng, bằng cử nhân, bằng thạc sĩ, bằng tiến sĩ, văn bằng chương trình đào tạo chuyên sâu của một số ngành, lĩnh vực đặc thù (bỏ bằng tốt nghiệp THCS)."
+  },
+  {
+    "id": "03_LSGD25_D001_P1_05",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P1",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 12)",
+      "khoan": "Khoản 3",
+      "quote": "Văn bằng, chứng chỉ do cơ sở giáo dục thuộc các loại hình và hình thức đào tạo trong hệ thống giáo dục quốc dân cấp có giá trị pháp lý như nhau."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo Điều 12 được sửa đổi, hình thức thể hiện và giá trị pháp lý của văn bằng, chứng chỉ trong hệ thống giáo dục quốc dân được quy định như thế nào?",
+    "options": [
+      "A. Chỉ thể hiện dưới dạng giấy; văn bằng công lập có giá trị pháp lý cao hơn tư thục",
+      "B. Thể hiện dưới dạng giấy hoặc số; văn bằng, chứng chỉ do các loại hình, hình thức đào tạo cấp có giá trị pháp lý như nhau",
+      "C. Chỉ thể hiện dưới dạng số từ năm 2026; hình thức chính quy có giá trị cao hơn vừa làm vừa học",
+      "D. Thể hiện dưới dạng giấy hoặc số; chứng chỉ số chỉ có giá trị nội bộ tại cơ sở cấp"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 1, 3, 4 Điều 12 (sửa đổi) quy định văn bằng, chứng chỉ thể hiện dưới dạng giấy hoặc số và có giá trị pháp lý như nhau giữa các loại hình, hình thức đào tạo."
+  },
+  {
+    "id": "03_LSGD25_D001_P2_01",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P2",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 14)",
+      "khoan": "Khoản 4 điểm a",
+      "quote": "1. Giáo dục tiểu học và giáo dục trung học cơ sở là giáo dục bắt buộc. Nhà nước thực hiện phổ cập giáo dục mầm non cho trẻ em từ 03 tuổi đến 06 tuổi."
+    },
+    "question_type": "thoi_han",
+    "question": "Theo khoản 1 Điều 14 Luật Giáo dục được sửa đổi tại Luật số 123/2025/QH15, Nhà nước thực hiện phổ cập giáo dục mầm non cho trẻ em trong độ tuổi nào?",
+    "options": [
+      "A. Trẻ em từ 05 tuổi đến 06 tuổi",
+      "B. Trẻ em từ 04 tuổi đến 06 tuổi",
+      "C. Trẻ em từ 03 tuổi đến 06 tuổi",
+      "D. Trẻ em từ 03 tháng tuổi đến 06 tuổi"
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm mới nổi bật tại khoản 1 Điều 14 (sửa đổi): Giáo dục tiểu học và giáo dục THCS là giáo dục bắt buộc; Nhà nước thực hiện phổ cập giáo dục mầm non cho trẻ em từ 03 tuổi đến 06 tuổi."
+  },
+  {
+    "id": "03_LSGD25_D001_P2_02",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P2",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 14)",
+      "khoan": "Khoản 4 điểm a",
+      "quote": "Giáo dục tiểu học và giáo dục trung học cơ sở là giáo dục bắt buộc."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo điểm a khoản 4 Điều 1 Luật số 123/2025/QH15, cấp học nào được xác định là giáo dục bắt buộc?",
+    "options": [
+      "A. Chỉ giáo dục tiểu học",
+      "B. Giáo dục mầm non và giáo dục tiểu học",
+      "C. Giáo dục tiểu học, trung học cơ sở và trung học phổ thông",
+      "D. Giáo dục tiểu học và giáo dục trung học cơ sở"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 1 Điều 14 (sửa đổi) quy định: \"Giáo dục tiểu học và giáo dục trung học cơ sở là giáo dục bắt buộc.\""
+  },
+  {
+    "id": "03_LSGD25_D001_P2_03",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P2",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 19)",
+      "khoan": "Khoản 5",
+      "quote": "Nhà nước có chính sách khuyến khích, thúc đẩy hoạt động nghiên cứu khoa học, phát triển công nghệ và đổi mới sáng tạo, ứng dụng công nghệ, trí tuệ nhân tạo có kiểm soát trong cơ sở giáo dục"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo Điều 19 được sửa đổi về hoạt động khoa học, công nghệ và đổi mới sáng tạo, việc ứng dụng trí tuệ nhân tạo (AI) trong cơ sở giáo dục được Nhà nước định hướng như thế nào?",
+    "options": [
+      "A. Khuyến khích, thúc đẩy ứng dụng công nghệ, trí tuệ nhân tạo có kiểm soát trong cơ sở giáo dục",
+      "B. Hạn chế tối đa việc ứng dụng trí tuệ nhân tạo ở bậc phổ thông",
+      "C. Chỉ cho phép ứng dụng trí tuệ nhân tạo tại các cơ sở giáo dục đại học công lập",
+      "D. Bắt buộc thay thế hoàn toàn giáo viên bằng trí tuệ nhân tạo trong kiểm tra, đánh giá"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 3 Điều 19 (sửa đổi) nêu rõ chính sách khuyến khích, thúc đẩy nghiên cứu khoa học, phát triển công nghệ, đổi mới sáng tạo và ứng dụng công nghệ, trí tuệ nhân tạo có kiểm soát trong cơ sở giáo dục."
+  },
+  {
+    "id": "03_LSGD25_D001_P2_04",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P2",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 19)",
+      "khoan": "Khoản 5",
+      "quote": "Nhà nước đầu tư chuyển đổi số toàn diện trong giáo dục và đào tạo thông qua phát triển hạ tầng số, nền tảng số, cơ sở dữ liệu quốc gia về giáo dục và đào tạo, ứng dụng công nghệ số"
+    },
+    "question_type": "tham_quyen",
+    "question": "Cơ quan nào quy định chi tiết Điều 19 về hoạt động khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số trong giáo dục và đào tạo?",
+    "options": [
+      "A. Bộ trưởng Bộ Khoa học và Công nghệ",
+      "B. Bộ trưởng Bộ Giáo dục và Đào tạo",
+      "C. Chính phủ",
+      "D. Thủ tướng Chính phủ"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 6 Điều 19 (sửa đổi) quy định: \"Chính phủ quy định chi tiết Điều này.\""
+  },
+  {
+    "id": "03_LSGD25_D001_P2_05",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P2",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 25)",
+      "khoan": "Khoản 6",
+      "quote": "Quy định yêu cầu cần đạt về phẩm chất và năng lực sau khi hoàn thành giáo dục nhà trẻ và giáo dục mẫu giáo; quy định nội dung, hoạt động, phương pháp, hình thức, môi trường giáo dục, đánh giá sự phát triển của trẻ em;"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo điểm b khoản 1 Điều 25 được sửa đổi, Chương trình giáo dục mầm non quy định yêu cầu cần đạt về nội dung nào sau khi hoàn thành giáo dục nhà trẻ và giáo dục mẫu giáo?",
+    "options": [
+      "A. Kiến thức đọc, viết và làm toán cơ bản",
+      "B. Phẩm chất và năng lực",
+      "C. Kỹ năng nghề nghiệp sơ cấp",
+      "D. Chuẩn đầu ra ngoại ngữ bậc 1"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm b khoản 1 Điều 25 (sửa đổi) quy định yêu cầu cần đạt về phẩm chất và năng lực sau khi hoàn thành giáo dục nhà trẻ và giáo dục mẫu giáo."
+  },
+  {
+    "id": "03_LSGD25_D001_P3_01",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P3",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 28)",
+      "khoan": "Khoản 7 điểm a",
+      "quote": "Giáo dục trung học phổ thông được thực hiện trong 03 năm học, từ lớp mười đến hết lớp mười hai. Học sinh vào học lớp mười phải hoàn thành chương trình giáo dục trung học cơ sở hoặc tương đương. Tuổi của học sinh vào học lớp mười là 15 tuổi và được tính theo năm."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo điểm c khoản 1 Điều 28 được sửa đổi, điều kiện về học vấn và độ tuổi của học sinh vào học lớp mười là gì?",
+    "options": [
+      "A. Phải có bằng tốt nghiệp trung học cơ sở và đủ 15 tuổi tròn",
+      "B. Phải hoàn thành chương trình giáo dục trung học cơ sở hoặc tương đương; tuổi vào lớp mười là 15 tuổi và được tính theo năm",
+      "C. Phải hoàn thành chương trình tiểu học và đạt kỳ thi tuyển sinh lớp 10; tuổi là 14 tuổi",
+      "D. Phải có bằng tốt nghiệp trung học cơ sở; tuổi vào lớp mười từ 15 đến 17 tuổi"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm mới phù hợp với việc bỏ bằng tốt nghiệp THCS: học sinh vào học lớp 10 phải \"hoàn thành chương trình giáo dục trung học cơ sở hoặc tương đương\", tuổi là 15 tuổi tính theo năm."
+  },
+  {
+    "id": "03_LSGD25_D001_P3_02",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P3",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 28)",
+      "khoan": "Khoản 7 điểm b",
+      "quote": "Bộ trưởng Bộ Giáo dục và Đào tạo quy định việc dạy và học tiếng Việt cho trẻ em là người dân tộc thiểu số trước khi vào học lớp một; việc giảng dạy khối lượng kiến thức văn hóa trung học phổ thông trong cơ sở giáo dục nghề nghiệp"
+    },
+    "question_type": "tham_quyen",
+    "question": "Ai quy định việc giảng dạy khối lượng kiến thức văn hóa trung học phổ thông trong cơ sở giáo dục nghề nghiệp và các trường hợp học sinh được học vượt lớp?",
+    "options": [
+      "A. Thủ tướng Chính phủ",
+      "B. Chủ tịch Ủy ban nhân dân cấp tỉnh",
+      "C. Giám đốc Sở Giáo dục và Đào tạo",
+      "D. Bộ trưởng Bộ Giáo dục và Đào tạo"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 4 Điều 28 (sửa đổi) giao Bộ trưởng Bộ Giáo dục và Đào tạo quy định các nội dung này."
+  },
+  {
+    "id": "03_LSGD25_D001_P3_03",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P3",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 32)",
+      "khoan": "Khoản 8",
+      "quote": "Chính phủ quy định việc miễn phí sách giáo khoa cho học sinh; Bộ trưởng Bộ Giáo dục và Đào tạo quyết định một bộ sách giáo khoa giáo dục phổ thông sử dụng thống nhất toàn quốc;"
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo điểm b khoản 1 Điều 32 được sửa đổi (một điểm mới quan trọng của Luật số 123/2025/QH15), chủ thể nào quyết định một bộ sách giáo khoa giáo dục phổ thông sử dụng thống nhất toàn quốc?",
+    "options": [
+      "A. Bộ trưởng Bộ Giáo dục và Đào tạo",
+      "B. Chính phủ",
+      "C. Quốc hội",
+      "D. Hội đồng quốc gia thẩm định sách giáo khoa"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm b khoản 1 Điều 32 (sửa đổi) quy định: Chính phủ quy định việc miễn phí sách giáo khoa cho học sinh; Bộ trưởng Bộ Giáo dục và Đào tạo quyết định một bộ sách giáo khoa giáo dục phổ thông sử dụng thống nhất toàn quốc."
+  },
+  {
+    "id": "03_LSGD25_D001_P3_04",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P3",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 32)",
+      "khoan": "Khoản 8",
+      "quote": "sách giáo khoa thể hiện dưới dạng sách in, sách chữ nổi Braille, sách điện tử;"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo điểm a khoản 1 Điều 32 được sửa đổi, sách giáo khoa giáo dục phổ thông được thể hiện dưới những dạng nào?",
+    "options": [
+      "A. Chỉ dưới dạng sách in truyền thống",
+      "B. Sách in, sách chữ nổi Braille, sách điện tử",
+      "C. Sách in và sách nói (audio book)",
+      "D. Sách in, sách điện tử và tài liệu photo"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm a khoản 1 Điều 32 (sửa đổi) quy định sách giáo khoa thể hiện dưới dạng sách in, sách chữ nổi Braille, sách điện tử."
+  },
+  {
+    "id": "03_LSGD25_D001_P3_05",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P3",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 32)",
+      "khoan": "Khoản 8",
+      "quote": "nội dung và hình thức sách giáo khoa không mang định kiến dân tộc, tôn giáo, nghề nghiệp, giới, lứa tuổi và địa vị xã hội"
+    },
+    "question_type": "phu_dinh",
+    "question": "Theo điểm a khoản 1 Điều 32 được sửa đổi, nội dung và hình thức sách giáo khoa KHÔNG được mang định kiến nào sau đây?",
+    "options": [
+      "A. Dân tộc, tôn giáo, nghề nghiệp, giới, lứa tuổi và địa vị xã hội",
+      "B. Vùng miền, trình độ học vấn, ngoại ngữ và sở thích cá nhân",
+      "C. Quốc tịch, tình trạng hôn nhân, thu nhập và nơi cư trú",
+      "D. Tôn giáo, đảng phái, khuynh hướng nghệ thuật và thể thao"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm a khoản 1 Điều 32 (sửa đổi) quy định rõ: \"nội dung và hình thức sách giáo khoa không mang định kiến dân tộc, tôn giáo, nghề nghiệp, giới, lứa tuổi và địa vị xã hội\"."
+  },
+  {
+    "id": "03_LSGD25_D001_P4_01",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P4",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 32)",
+      "khoan": "Khoản 8",
+      "quote": "Chủ tịch Ủy ban nhân dân cấp tỉnh phê duyệt tài liệu giáo dục địa phương để sử dụng trong cơ sở giáo dục phổ thông sau khi được Hội đồng cấp tỉnh thẩm định và đánh giá xếp loại đạt;"
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 2 Điều 32 được sửa đổi, chủ thể nào có thẩm quyền phê duyệt tài liệu giáo dục địa phương để sử dụng trong cơ sở giáo dục phổ thông?",
+    "options": [
+      "A. Bộ trưởng Bộ Giáo dục và Đào tạo",
+      "B. Giám đốc Sở Giáo dục và Đào tạo",
+      "C. Chủ tịch Ủy ban nhân dân cấp tỉnh",
+      "D. Hội đồng nhân dân cấp tỉnh"
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm mới về phân cấp: theo điểm c khoản 2 Điều 32 (sửa đổi), Chủ tịch Ủy ban nhân dân cấp tỉnh phê duyệt tài liệu giáo dục địa phương sau khi được Hội đồng cấp tỉnh thẩm định và đánh giá xếp loại đạt (thay vì Bộ trưởng GDĐT như trước đây)."
+  },
+  {
+    "id": "03_LSGD25_D001_P4_02",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P4",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 34)",
+      "khoan": "Khoản 9",
+      "quote": "Học sinh học hết chương trình giáo dục tiểu học, chương trình giáo dục trung học cơ sở đủ điều kiện theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo thì được hiệu trưởng nhà trường xác nhận học bạ việc hoàn thành chương trình giáo dục tiểu học, chương trình giáo dục trung học cơ sở."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 1 Điều 34 được sửa đổi, học sinh học hết chương trình giáo dục trung học cơ sở đủ điều kiện theo quy định thì được xử lý hồ sơ hoàn thành cấp học như thế nào?",
+    "options": [
+      "A. Được Chủ tịch UBND cấp xã cấp bằng tốt nghiệp trung học cơ sở",
+      "B. Được hiệu trưởng nhà trường xác nhận học bạ việc hoàn thành chương trình giáo dục trung học cơ sở",
+      "C. Được Giám đốc Sở Giáo dục và Đào tạo cấp bằng tốt nghiệp trung học cơ sở",
+      "D. Được hiệu trưởng nhà trường cấp giấy chứng nhận tốt nghiệp tạm thời"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 1 Điều 34 (sửa đổi) bỏ cấp bằng tốt nghiệp THCS; học sinh học hết tiểu học, THCS đủ điều kiện được hiệu trưởng nhà trường xác nhận học bạ việc hoàn thành chương trình."
+  },
+  {
+    "id": "03_LSGD25_D001_P4_03",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P4",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 34)",
+      "khoan": "Khoản 9",
+      "quote": "Học sinh học hết chương trình giáo dục trung học phổ thông đủ điều kiện theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo được dự thi, đạt yêu cầu được hiệu trưởng nhà trường cấp bằng tốt nghiệp trung học phổ thông."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 2 Điều 34 được sửa đổi, ai là người có thẩm quyền cấp bằng tốt nghiệp trung học phổ thông cho học sinh dự thi đạt yêu cầu?",
+    "options": [
+      "A. Hiệu trưởng nhà trường",
+      "B. Giám đốc Sở Giáo dục và Đào tạo",
+      "C. Bộ trưởng Bộ Giáo dục và Đào tạo",
+      "D. Chủ tịch Hội đồng thi tốt nghiệp THPT cấp tỉnh"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm mới tại khoản 2 Điều 34 (sửa đổi): học sinh đạt yêu cầu kỳ thi tốt nghiệp THPT được hiệu trưởng nhà trường cấp bằng tốt nghiệp trung học phổ thông (thay cho Giám đốc Sở GDĐT trước đây)."
+  },
+  {
+    "id": "03_LSGD25_D001_P4_04",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P4",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 34)",
+      "khoan": "Khoản 9",
+      "quote": "Trường hợp học sinh không dự thi hoặc thi không đạt yêu cầu thì được hiệu trưởng nhà trường cấp giấy chứng nhận hoàn thành chương trình giáo dục phổ thông."
+    },
+    "question_type": "tinh_huong",
+    "question": "Học sinh A học hết chương trình lớp 12, đủ điều kiện dự thi tốt nghiệp THPT nhưng vì lý do sức khỏe đã không tham dự kỳ thi. Theo khoản 2 Điều 34 được sửa đổi, học sinh A sẽ được cấp loại giấy tờ nào và có thể sử dụng vào việc gì?",
+    "options": [
+      "A. Được hiệu trưởng cấp giấy chứng nhận hoàn thành chương trình giáo dục phổ thông; dùng để đăng ký dự thi lấy bằng tốt nghiệp THPT khi có nhu cầu hoặc theo học giáo dục nghề nghiệp",
+      "B. Được Giám đốc Sở GDĐT cấp bằng tốt nghiệp THPT đặc cách",
+      "C. Chỉ được xác nhận học bạ lớp 12, không được cấp giấy chứng nhận và không được học giáo dục nghề nghiệp",
+      "D. Phải học lại lớp 12 để đủ điều kiện nhận giấy chứng nhận hoàn thành chương trình giáo dục phổ thông"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 2 Điều 34 (sửa đổi) quy định học sinh không dự thi hoặc thi không đạt yêu cầu được hiệu trưởng nhà trường cấp giấy chứng nhận hoàn thành chương trình giáo dục phổ thông, dùng để đăng ký dự thi lấy bằng tốt nghiệp THPT khi có nhu cầu hoặc theo học giáo dục nghề nghiệp."
+  },
+  {
+    "id": "03_LSGD25_D001_P4_05",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P4",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 35)",
+      "khoan": "Khoản 10",
+      "quote": "Giáo dục trung học nghề dành cho người đã hoàn thành chương trình giáo dục trung học cơ sở hoặc tương đương; giáo dục trung học nghề cùng cấp học với giáo dục trung học phổ thông."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo Điều 35 được sửa đổi, giáo dục trung học nghề dành cho đối tượng nào và tương đương cấp học nào?",
+    "options": [
+      "A. Dành cho người tốt nghiệp THPT; cùng cấp học với trình độ trung cấp",
+      "B. Dành cho người đã hoàn thành chương trình giáo dục trung học cơ sở hoặc tương đương; cùng cấp học với giáo dục trung học phổ thông",
+      "C. Dành cho người hoàn thành tiểu học; cùng cấp học với trung học cơ sở",
+      "D. Dành cho người có bằng trung cấp; cùng cấp học với trình độ cao đẳng"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 2 Điều 35 (sửa đổi) quy định giáo dục trung học nghề dành cho người đã hoàn thành chương trình GD THCS hoặc tương đương và cùng cấp học với GD THPT."
+  },
+  {
+    "id": "03_LSGD25_D001_P5_01",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P5",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 38)",
+      "khoan": "Khoản 11",
+      "quote": "1. Đào tạo trình độ đại học dành cho người học đã tốt nghiệp trung học phổ thông, trung học nghề hoặc tương đương trở lên."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 1 Điều 38 được sửa đổi, điều kiện văn bằng đầu vào để học trình độ đại học là gì?",
+    "options": [
+      "A. Đã hoàn thành chương trình trung học cơ sở trở lên",
+      "B. Đã tốt nghiệp trung học phổ thông, trung học nghề hoặc tương đương trở lên",
+      "C. Chỉ dành cho người có bằng tốt nghiệp trung học phổ thông chính quy",
+      "D. Đã tốt nghiệp cao đẳng trở lên"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 1 Điều 38 (sửa đổi) mở rộng đối tượng đầu vào đại học gồm người đã tốt nghiệp trung học phổ thông, trung học nghề hoặc tương đương trở lên."
+  },
+  {
+    "id": "03_LSGD25_D001_P5_02",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P5",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 38)",
+      "khoan": "Khoản 11",
+      "quote": "3. Bộ trưởng Bộ Giáo dục và Đào tạo quy định học liên thông giữa trung học nghề, trung cấp, cao đẳng và đại học."
+    },
+    "question_type": "tham_quyen",
+    "question": "Chủ thể nào quy định việc học liên thông giữa trung học nghề, trung cấp, cao đẳng và đại học?",
+    "options": [
+      "A. Thủ tướng Chính phủ",
+      "B. Bộ trưởng Bộ Lao động - Thương binh và Xã hội",
+      "C. Bộ trưởng Bộ Giáo dục và Đào tạo",
+      "D. Hiệu trưởng các cơ sở giáo dục đại học"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 3 Điều 38 (sửa đổi) giao Bộ trưởng Bộ Giáo dục và Đào tạo quy định học liên thông giữa trung học nghề, trung cấp, cao đẳng và đại học."
+  },
+  {
+    "id": "03_LSGD25_D001_P5_03",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P5",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 45)",
+      "khoan": "Khoản 14",
+      "quote": "Học viên học hết chương trình giáo dục trung học phổ thông quy định tại điểm d khoản 1 Điều 43 của Luật này đủ điều kiện theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo thì được dự thi, nếu đạt yêu cầu thì được người đứng đầu cơ sở giáo dục thực hiện chương trình giáo dục trung học phổ thông cấp bằng tốt nghiệp trung học phổ thông."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 3 Điều 45 được sửa đổi, học viên học chương trình GDTX cấp THPT nếu không dự thi hoặc thi không đạt yêu cầu thì ai cấp giấy chứng nhận hoàn thành chương trình giáo dục phổ thông?",
+    "options": [
+      "A. Giám đốc Sở Giáo dục và Đào tạo",
+      "B. Người đứng đầu cơ sở giáo dục thực hiện chương trình giáo dục thường xuyên quy định tại khoản 4 Điều 44",
+      "C. Chủ tịch Ủy ban nhân dân cấp xã",
+      "D. Trưởng phòng Giáo dục và Đào tạo"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 3 Điều 45 (sửa đổi) quy định trường hợp học viên không dự thi hoặc thi không đạt yêu cầu thì được người đứng đầu cơ sở giáo dục thực hiện chương trình giáo dục thường xuyên quy định tại khoản 4 Điều 44 cấp giấy chứng nhận hoàn thành chương trình giáo dục phổ thông."
+  },
+  {
+    "id": "03_LSGD25_D001_P5_04",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P5",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 44)",
+      "khoan": "Khoản 13",
+      "quote": "Cơ sở giáo dục phổ thông, giáo dục nghề nghiệp, giáo dục đại học khi thực hiện các chương trình giáo dục thường xuyên phải bảo đảm nhiệm vụ giáo dục, đào tạo của mình"
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 4 Điều 44 được sửa đổi, khi cơ sở giáo dục phổ thông, giáo dục nghề nghiệp, giáo dục đại học thực hiện các chương trình giáo dục thường xuyên thì phải đáp ứng yêu cầu nào?",
+    "options": [
+      "A. Phải tách thành trung tâm giáo dục thường xuyên độc lập",
+      "B. Phải bảo đảm nhiệm vụ giáo dục, đào tạo của mình và thực hiện theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo",
+      "C. Chỉ được thực hiện chương trình xóa mù chữ",
+      "D. Phải được Thủ tướng Chính phủ phê duyệt đề án riêng"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 4 Điều 44 (sửa đổi) yêu cầu các cơ sở này phải bảo đảm nhiệm vụ giáo dục, đào tạo của mình và thực hiện chương trình theo quy định của Bộ trưởng Bộ GDĐT."
+  },
+  {
+    "id": "03_LSGD25_D001_P6_01",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P6",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 52)",
+      "khoan": "Khoản 15 (khoản 2 Điều 52)",
+      "quote": "a) Chủ tịch Ủy ban nhân dân cấp xã quyết định đối với trường mầm non, trường tiểu học, trường trung học cơ sở; trường phổ thông có nhiều cấp học, trường phổ thông dân tộc bán trú, trường phổ thông dân tộc nội trú, trường phổ thông nội trú, trong đó có cấp học cao nhất là trung học cơ sở;"
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo điểm mới tại khoản 2 Điều 52 được sửa đổi (gắn với mô hình chính quyền địa phương 2 cấp), ai có thẩm quyền quyết định thành lập trường mầm non, trường tiểu học, trường trung học cơ sở công lập?",
+    "options": [
+      "A. Chủ tịch Ủy ban nhân dân cấp huyện",
+      "B. Chủ tịch Ủy ban nhân dân cấp xã",
+      "C. Giám đốc Sở Giáo dục và Đào tạo",
+      "D. Chủ tịch Ủy ban nhân dân cấp tỉnh"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm a khoản 2 Điều 52 (sửa đổi) chuyển thẩm quyền thành lập trường mầm non, tiểu học, THCS công lập và cho phép thành lập dân lập, tư thục sang Chủ tịch Ủy ban nhân dân cấp xã."
+  },
+  {
+    "id": "03_LSGD25_D001_P6_02",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P6",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 52)",
+      "khoan": "Khoản 15 (khoản 2 Điều 52)",
+      "quote": "b) Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định đối với trường trung học phổ thông; trường phổ thông có nhiều cấp học, trường phổ thông dân tộc bán trú, trường phổ thông dân tộc nội trú, trường phổ thông nội trú, trong đó có cấp học cao nhất là trung học phổ thông; trường trung cấp, trường trung học nghề trên địa bàn tỉnh"
+    },
+    "question_type": "tham_quyen",
+    "question": "Chủ tịch Ủy ban nhân dân cấp tỉnh có thẩm quyền quyết định thành lập đối với loại trường nào sau đây?",
+    "options": [
+      "A. Trường cao đẳng và trường đại học trên địa bàn tỉnh",
+      "B. Trường trung học phổ thông, trường trung cấp, trường trung học nghề trên địa bàn tỉnh",
+      "C. Trường dự bị đại học và trường phổ thông có cấp học cao nhất là THCS",
+      "D. Trường trung học phổ thông thuộc Bộ Công an đóng trên địa bàn"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm b khoản 2 Điều 52 (sửa đổi) quy định Chủ tịch UBND cấp tỉnh quyết định đối với trường THPT, trường phổ thông có cấp học cao nhất là THPT, trường trung cấp, trường trung học nghề trên địa bàn tỉnh, và trường phổ thông do cơ quan đại diện ngoại giao nước ngoài, tổ chức quốc tế liên Chính phủ đề nghị."
+  },
+  {
+    "id": "03_LSGD25_D001_P6_03",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P6",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 52)",
+      "khoan": "Khoản 15 (khoản 2 Điều 52)",
+      "quote": "c) Bộ trưởng Bộ Giáo dục và Đào tạo quyết định đối với trường dự bị đại học, trường cao đẳng, trường đại học, đại học;"
+    },
+    "question_type": "tham_quyen",
+    "question": "Bộ trưởng Bộ Giáo dục và Đào tạo quyết định thành lập hoặc cho phép thành lập đối với các cơ sở giáo dục nào sau đây?",
+    "options": [
+      "A. Trường dự bị đại học, trường cao đẳng, trường đại học, đại học",
+      "B. Trường trung cấp, trường cao đẳng, trường trung học nghề",
+      "C. Trường phổ thông dân tộc nội trú và trường chuyên",
+      "D. Chỉ trường đại học và đại học, không gồm trường cao đẳng"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm c khoản 2 Điều 52 (sửa đổi) quy định Bộ trưởng Bộ GDĐT quyết định đối với trường dự bị đại học, trường cao đẳng, trường đại học, đại học."
+  },
+  {
+    "id": "03_LSGD25_D001_P6_04",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P6",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 52)",
+      "khoan": "Khoản 15 (khoản 3 Điều 52)",
+      "quote": "Người có thẩm quyền cấp phép hoạt động giáo dục có thẩm quyền quyết định đình chỉ tuyển sinh, đình chỉ hoạt động giáo dục, thu hồi quyết định cấp phép hoạt động giáo dục."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 3 Điều 52 được sửa đổi, ai có thẩm quyền quyết định đình chỉ tuyển sinh, đình chỉ hoạt động giáo dục, thu hồi quyết định cấp phép hoạt động giáo dục?",
+    "options": [
+      "A. Người có thẩm quyền thành lập nhà trường",
+      "B. Người có thẩm quyền cấp phép hoạt động giáo dục",
+      "C. Hiệu trưởng nhà trường",
+      "D. Bộ trưởng Bộ Nội vụ"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 3 Điều 52 (sửa đổi) quy định người có thẩm quyền cấp phép hoạt động giáo dục có thẩm quyền quyết định đình chỉ tuyển sinh, đình chỉ hoạt động giáo dục, thu hồi quyết định cấp phép hoạt động giáo dục."
+  },
+  {
+    "id": "03_LSGD25_D001_P7_01",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P7",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 52)",
+      "khoan": "Khoản 15 (khoản 4 Điều 52)",
+      "quote": "Trường hợp sáp nhập giữa các nhà trường không do cùng một cấp có thẩm quyền thành lập thì cấp có thẩm quyền cao hơn quyết định; trường hợp cấp có thẩm quyền thành lập ngang nhau thì cấp có thẩm quyền ngang nhau đó thỏa thuận quyết định."
+    },
+    "question_type": "tinh_huong",
+    "question": "Khi thực hiện sáp nhập một trường THCS (do Chủ tịch UBND cấp xã thành lập) với một trường THPT (do Chủ tịch UBND cấp tỉnh thành lập), chủ thể nào có thẩm quyền quyết định việc sáp nhập?",
+    "options": [
+      "A. Chủ tịch UBND cấp xã quyết định",
+      "B. Chủ tịch UBND cấp tỉnh (cấp có thẩm quyền cao hơn) quyết định",
+      "C. Hai cấp thỏa thuận cùng ký quyết định",
+      "D. Bộ trưởng Bộ Giáo dục và Đào tạo quyết định"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 4 Điều 52 (sửa đổi) quy định trường hợp sáp nhập giữa các nhà trường không do cùng một cấp có thẩm quyền thành lập thì cấp có thẩm quyền cao hơn quyết định."
+  },
+  {
+    "id": "03_LSGD25_D001_P7_02",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P7",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 54)",
+      "khoan": "Khoản 16",
+      "quote": "Trường hợp có từ hai nhà đầu tư trở lên thì phải thành lập tổ chức kinh tế để thực hiện việc thành lập cơ sở giáo dục theo quy định tại điểm a khoản 3 Điều này."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 3 Điều 54 được sửa đổi, trường hợp có từ hai nhà đầu tư trở lên muốn thành lập cơ sở giáo dục tư thục thì phải thực hiện theo phương thức nào?",
+    "options": [
+      "A. Được lựa chọn trực tiếp đầu tư hoặc thành lập tổ chức kinh tế",
+      "B. Phải thành lập tổ chức kinh tế theo quy định của Luật Đầu tư, Luật Doanh nghiệp để tổ chức kinh tế thành lập cơ sở giáo dục tư thục",
+      "C. Chỉ cần cử một nhà đầu tư đại diện đứng tên trực tiếp đầu tư",
+      "D. Phải liên kết với một cơ sở giáo dục công lập"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm b khoản 3 Điều 54 (sửa đổi) quy định trường hợp có từ hai nhà đầu tư trở lên thì bắt buộc phải thành lập tổ chức kinh tế để thành lập cơ sở giáo dục tư thục."
+  },
+  {
+    "id": "03_LSGD25_D001_P7_03",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P7",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 55)",
+      "khoan": "Khoản 17 (khoản 2 Điều 55)",
+      "quote": "Hội đồng trường của trường mầm non dân lập là tổ chức quản trị nhà trường, do cộng đồng dân cư thành lập trường đề cử"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 2 Điều 55 được sửa đổi, Hội đồng trường của trường mầm non dân lập có vai trò và do chủ thể nào đề cử?",
+    "options": [
+      "A. Là tổ chức quản trị nhà trường, do cộng đồng dân cư thành lập trường đề cử",
+      "B. Là tổ chức tư vấn chuyên môn, do hiệu trưởng chỉ định",
+      "C. Là cơ quan quản lý nhà nước, do Chủ tịch UBND cấp xã bổ nhiệm",
+      "D. Là tổ chức đại diện cha mẹ học sinh, do hội nghị phụ huynh bầu"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 2 Điều 55 (sửa đổi) quy định Hội đồng trường của trường mầm non dân lập là tổ chức quản trị nhà trường, do cộng đồng dân cư thành lập trường đề cử."
+  },
+  {
+    "id": "03_LSGD25_D001_P7_04",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P7",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 55)",
+      "khoan": "Khoản 17 (khoản 2 Điều 55)",
+      "quote": "Thành phần hội đồng trường gồm đại diện cộng đồng dân cư, đại diện chính quyền địa phương cấp xã và người góp vốn xây dựng, duy trì hoạt động của nhà trường."
+    },
+    "question_type": "phu_dinh",
+    "question": "Thành phần nào sau đây KHÔNG thuộc Hội đồng trường của trường mầm non dân lập theo khoản 2 Điều 55 được sửa đổi?",
+    "options": [
+      "A. Đại diện cộng đồng dân cư",
+      "B. Đại diện chính quyền địa phương cấp xã",
+      "C. Người góp vốn xây dựng, duy trì hoạt động của nhà trường",
+      "D. Đại diện Sở Giáo dục và Đào tạo cấp tỉnh"
+    ],
+    "correct_index": 3,
+    "explanation": "Thành phần hội đồng trường của trường mầm non dân lập gồm: đại diện cộng đồng dân cư, đại diện chính quyền địa phương cấp xã và người góp vốn xây dựng, duy trì hoạt động của nhà trường."
+  },
+  {
+    "id": "03_LSGD25_D001_P8_01",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P8",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 55)",
+      "khoan": "Khoản 17 (khoản 3 Điều 55)",
+      "quote": "Thành phần hội đồng trường của trường mầm non tư thục, cơ sở giáo dục phổ thông tư thục gồm đại diện nhà đầu tư, thành viên trong và ngoài trường được hội nghị nhà đầu tư bầu, quyết định theo tỷ lệ vốn góp."
+    },
+    "question_type": "ghi_nho",
+    "question": "Thành viên Hội đồng trường của trường mầm non tư thục, cơ sở giáo dục phổ thông tư thục được bầu, quyết định theo nguyên tắc nào?",
+    "options": [
+      "A. Do hội nghị nhà đầu tư bầu, quyết định theo tỷ lệ vốn góp",
+      "B. Do toàn thể giáo viên và nhân viên nhà trường bầu theo đa số",
+      "C. Do Chủ tịch Ủy ban nhân dân cấp xã chỉ định",
+      "D. Do hiệu trưởng bổ nhiệm theo nhiệm kỳ 5 năm"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 3 Điều 55 (sửa đổi) quy định thành phần hội đồng trường của trường mầm non tư thục, cơ sở giáo dục phổ thông tư thục do hội nghị nhà đầu tư bầu, quyết định theo tỷ lệ vốn góp."
+  },
+  {
+    "id": "03_LSGD25_D001_P8_02",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P8",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 61)",
+      "khoan": "Khoản 18",
+      "quote": "1. Nhà nước thành lập trường phổ thông dân tộc nội trú, trường phổ thông dân tộc bán trú, trường phổ thông nội trú, trường dự bị đại học cho người học là người dân tộc thiểu số, người học thường trú tại vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn, vùng đồng bào dân tộc thiểu số và miền núi, xã biên giới."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 1 Điều 61 được sửa đổi, Luật số 123/2025/QH15 bổ sung thêm loại hình trường nào và mở rộng đối tượng vùng nào sau đây?",
+    "options": [
+      "A. Bổ sung trường phổ thông nội trú và mở rộng cho người học thường trú tại xã biên giới",
+      "B. Bổ sung trường nội trú liên cấp và mở rộng cho vùng hải đảo",
+      "C. Bổ sung trường dự bị cao đẳng cho học sinh vùng đồng bằng",
+      "D. Bổ sung trường thực hành sư phạm nội trú cho vùng đô thị"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 1 Điều 61 (sửa đổi) bổ sung loại hình \"trường phổ thông nội trú\" và mở rộng đối tượng vùng \"xã biên giới\"."
+  },
+  {
+    "id": "03_LSGD25_D001_P8_03",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P8",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 62)",
+      "khoan": "Khoản 19",
+      "quote": "Trường chuyên được thành lập ở cấp trung học phổ thông dành cho học sinh đạt kết quả xuất sắc trong học tập nhằm phát triển năng khiếu về một số môn học trên cơ sở bảo đảm giáo dục phổ thông toàn diện"
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 1 Điều 62 được sửa đổi, trường chuyên được thành lập ở cấp học nào?",
+    "options": [
+      "A. Cấp trung học cơ sở và trung học phổ thông",
+      "B. Chỉ ở cấp trung học phổ thông",
+      "C. Từ cấp tiểu học đến trung học phổ thông",
+      "D. Cấp trung học phổ thông và trung học nghề"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 1 Điều 62 (sửa đổi) quy định trường chuyên được thành lập ở cấp trung học phổ thông dành cho học sinh đạt kết quả xuất sắc trong học tập."
+  },
+  {
+    "id": "03_LSGD25_D001_P8_04",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P8",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 63)",
+      "khoan": "Khoản 20",
+      "quote": "3. Bộ trưởng Bộ Giáo dục và Đào tạo ban hành quy chế tổ chức và hoạt động của trường, lớp dành cho người khuyết tật."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 3 được bổ sung vào Điều 63, ai có thẩm quyền ban hành quy chế tổ chức và hoạt động của trường, lớp dành cho người khuyết tật?",
+    "options": [
+      "A. Bộ trưởng Bộ Y tế",
+      "B. Thủ tướng Chính phủ",
+      "C. Bộ trưởng Bộ Giáo dục và Đào tạo",
+      "D. Chủ tịch Ủy ban nhân dân cấp tỉnh"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 20 Điều 1 bổ sung khoản 3 Điều 63 giao Bộ trưởng Bộ Giáo dục và Đào tạo ban hành quy chế tổ chức và hoạt động của trường, lớp dành cho người khuyết tật."
+  },
+  {
+    "id": "03_LSGD25_D001_P9_01",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P9",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 66)",
+      "khoan": "Khoản 21",
+      "quote": "1. Nhà giáo trong cơ sở giáo dục thuộc hệ thống giáo dục quốc dân bao gồm: a) Nhà giáo cơ hữu...; b) Nhà giáo đồng cơ hữu...; c) Nhà giáo hợp đồng toàn thời gian sau khi nghỉ hưu...; d) Nhà giáo thỉnh giảng..."
+    },
+    "question_type": "phu_dinh",
+    "question": "Theo khoản 1 Điều 66 được sửa đổi, nhóm đối tượng nào sau đây KHÔNG nằm trong 4 loại nhà giáo thuộc hệ thống giáo dục quốc dân?",
+    "options": [
+      "A. Nhà giáo cơ hữu",
+      "B. Nhà giáo đồng cơ hữu",
+      "C. Nhà giáo hợp đồng toàn thời gian sau khi nghỉ hưu",
+      "D. Nhà giáo tình nguyện tự do không qua mời thỉnh giảng hoặc ký hợp đồng"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 1 Điều 66 (sửa đổi) quy định 4 nhóm nhà giáo: nhà giáo cơ hữu, nhà giáo đồng cơ hữu, nhà giáo hợp đồng toàn thời gian sau khi nghỉ hưu, và nhà giáo thỉnh giảng."
+  },
+  {
+    "id": "03_LSGD25_D001_P9_02",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P9",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 66)",
+      "khoan": "Khoản 21",
+      "quote": "a) Nhà giáo cơ hữu là nhà giáo được tuyển dụng và thực hiện chế độ làm việc toàn thời gian tại duy nhất một cơ sở giáo dục;"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo điểm a khoản 1 Điều 66 được sửa đổi, \"Nhà giáo cơ hữu\" được định nghĩa như thế nào?",
+    "options": [
+      "A. Là nhà giáo được tuyển dụng và thực hiện chế độ làm việc toàn thời gian tại duy nhất một cơ sở giáo dục",
+      "B. Là nhà giáo được mời tham gia giảng dạy ít nhất một môn học tại nhiều cơ sở giáo dục",
+      "C. Là nhà giáo sau khi nghỉ hưu ký hợp đồng bán thời gian tại cơ sở giáo dục",
+      "D. Là cán bộ quản lý giáo dục kiêm nhiệm giảng dạy tại trường phổ thông"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm a khoản 1 Điều 66 (sửa đổi) quy định nhà giáo cơ hữu là nhà giáo được tuyển dụng và thực hiện chế độ làm việc toàn thời gian tại duy nhất một cơ sở giáo dục."
+  },
+  {
+    "id": "03_LSGD25_D001_P9_03",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P9",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (bổ sung Điều 66a)",
+      "khoan": "Khoản 22",
+      "quote": "b) Nhà giáo được cơ quan có thẩm quyền điều động làm cán bộ quản lý giáo dục được bảo lưu các chế độ phụ cấp đối với nhà giáo theo quy định của Chính phủ."
+    },
+    "question_type": "tinh_huong",
+    "question": "Cô B đang là giáo viên trường THCS công lập, được cơ quan có thẩm quyền điều động về làm chuyên viên/cán bộ quản lý giáo dục tại cơ quan quản lý nhà nước về giáo dục. Theo Điều 66a được bổ sung, chế độ của cô B được giải quyết thế nào?",
+    "options": [
+      "A. Không còn là viên chức và bị cắt ngay toàn bộ phụ cấp nhà giáo kể từ ngày điều động",
+      "B. Là công chức và được bảo lưu các chế độ phụ cấp đối với nhà giáo theo quy định của Chính phủ",
+      "C. Tiếp tục giữ ngạch viên chức giảng dạy và hưởng phụ cấp ưu đãi nghề như giáo viên đứng lớp vĩnh viễn",
+      "D. Chỉ được bảo lưu phụ cấp thâm niên nếu giữ chức vụ trưởng phòng trở lên"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 1 Điều 66a (bổ sung) quy định cán bộ quản lý giáo dục là công chức; nhà giáo được cơ quan có thẩm quyền điều động làm cán bộ quản lý giáo dục được bảo lưu các chế độ phụ cấp đối với nhà giáo theo quy định của Chính phủ."
+  },
+  {
+    "id": "03_LSGD25_D001_P9_04",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P9",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (bổ sung Điều 66a)",
+      "khoan": "Khoản 22",
+      "quote": "d) Cán bộ quản lý cơ sở giáo dục công lập được hưởng chế độ phụ cấp ưu đãi nghề và các chế độ khác theo quy định của Chính phủ;"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 2 Điều 66a được bổ sung, cán bộ quản lý cơ sở giáo dục công lập thuộc đối tượng nào và được hưởng chế độ phụ cấp gì?",
+    "options": [
+      "A. Là công chức quản lý, hưởng phụ cấp công vụ",
+      "B. Là viên chức quản lý, được hưởng chế độ phụ cấp ưu đãi nghề và các chế độ khác theo quy định của Chính phủ",
+      "C. Là lao động hợp đồng theo vụ việc, không hưởng phụ cấp ưu đãi nghề",
+      "D. Là viên chức chuyên môn, chỉ hưởng phụ cấp chức vụ lãnh đạo"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm a và điểm d khoản 2 Điều 66a quy định cán bộ quản lý cơ sở giáo dục công lập là viên chức quản lý và được hưởng chế độ phụ cấp ưu đãi nghề cùng các chế độ khác theo quy định của Chính phủ."
+  },
+  {
+    "id": "03_LSGD25_D001_P10_01",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P10",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (bổ sung Điều 66a)",
+      "khoan": "Khoản 22 (khoản 3 Điều 66a)",
+      "quote": "3. Quy định này không áp dụng đối với cán bộ quản lý giáo dục và cán bộ quản lý tại các cơ sở giáo dục của lực lượng vũ trang."
+    },
+    "question_type": "dieu_kien",
+    "question": "Quy định tại Điều 66a về cán bộ quản lý giáo dục và cán bộ quản lý cơ sở giáo dục KHÔNG áp dụng đối với đối tượng nào?",
+    "options": [
+      "A. Cán bộ quản lý cơ sở giáo dục dân lập, tư thục",
+      "B. Cán bộ quản lý giáo dục và cán bộ quản lý tại các cơ sở giáo dục của lực lượng vũ trang",
+      "C. Cán bộ quản lý tại trường chuyên và trường năng khiếu",
+      "D. Cán bộ quản lý tại trường phổ thông dân tộc nội trú"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 3 Điều 66a nêu rõ quy định này không áp dụng đối với cán bộ quản lý giáo dục và cán bộ quản lý tại các cơ sở giáo dục của lực lượng vũ trang."
+  },
+  {
+    "id": "03_LSGD25_D001_P10_02",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P10",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (bổ sung Điều 66b)",
+      "khoan": "Khoản 22",
+      "quote": "b) Nhân sự hỗ trợ giáo dục trong cơ sở giáo dục công lập được hưởng phụ cấp ưu đãi nghề và các chế độ khác theo quy định của Chính phủ;"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo điểm b khoản 1 Điều 66b được bổ sung (một điểm mới quan trọng), nhân sự hỗ trợ giáo dục trong cơ sở giáo dục công lập được hưởng chế độ nào?",
+    "options": [
+      "A. Được hưởng phụ cấp ưu đãi nghề và các chế độ khác theo quy định của Chính phủ",
+      "B. Chỉ hưởng lương theo ngạch hành chính, không được hưởng phụ cấp ưu đãi nghề",
+      "C. Chỉ được hưởng phụ cấp độc hại nếu làm công tác thí nghiệm",
+      "D. Hưởng phụ cấp thâm niên nhà giáo như giáo viên trực tiếp giảng dạy"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm b khoản 1 Điều 66b quy định nhân sự hỗ trợ giáo dục trong cơ sở giáo dục công lập được hưởng phụ cấp ưu đãi nghề và các chế độ khác theo quy định của Chính phủ."
+  },
+  {
+    "id": "03_LSGD25_D001_P10_03",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P10",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (bổ sung Điều 66b)",
+      "khoan": "Khoản 22",
+      "quote": "c) Bộ trưởng Bộ Giáo dục và Đào tạo quy định danh mục, khung danh mục vị trí việc làm, định mức số lượng người làm việc đối với nhân sự hỗ trợ giáo dục trong cơ sở giáo dục công lập."
+    },
+    "question_type": "tham_quyen",
+    "question": "Ai có thẩm quyền quy định danh mục, khung danh mục vị trí việc làm, định mức số lượng người làm việc đối với nhân sự hỗ trợ giáo dục trong cơ sở giáo dục công lập?",
+    "options": [
+      "A. Bộ trưởng Bộ Nội vụ",
+      "B. Bộ trưởng Bộ Giáo dục và Đào tạo",
+      "C. Chủ tịch Ủy ban nhân dân cấp tỉnh",
+      "D. Hiệu trưởng cơ sở giáo dục công lập"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm c khoản 1 Điều 66b giao Bộ trưởng Bộ Giáo dục và Đào tạo quy định danh mục, khung danh mục vị trí việc làm, định mức số lượng người làm việc đối với nhân sự hỗ trợ giáo dục trong cơ sở giáo dục công lập."
+  },
+  {
+    "id": "03_LSGD25_D001_P10_04",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P10",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 85)",
+      "khoan": "Khoản 23 điểm a",
+      "quote": "a) Học bổng khuyến khích học tập cho học sinh trường chuyên, trường năng khiếu quy định tại Điều 62 của Luật này và người học tại cơ sở giáo dục nghề nghiệp, giáo dục đại học"
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 1 Điều 85 được sửa đổi, đối tượng nào được hưởng học bổng khuyến khích học tập của Nhà nước?",
+    "options": [
+      "A. Học sinh trường chuyên, trường năng khiếu và người học tại cơ sở giáo dục nghề nghiệp, giáo dục đại học",
+      "B. Tất cả học sinh phổ thông từ lớp 1 đến lớp 12",
+      "C. Chỉ sinh viên đại học hệ chính quy các ngành sư phạm",
+      "D. Học sinh trường phổ thông dân tộc nội trú và học sinh dự bị đại học"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm a khoản 1 Điều 85 quy định học bổng khuyến khích học tập dành cho học sinh trường chuyên, trường năng khiếu (Điều 62) và người học tại cơ sở GDNN, GDĐH; còn học sinh PTDT nội trú, dự bị đại học, sinh viên cử tuyển hưởng học bổng chính sách (điểm b)."
+  },
+  {
+    "id": "03_LSGD25_D001_P11_01",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P11",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 85)",
+      "khoan": "Khoản 23 điểm b (khoản 4a Điều 85)",
+      "quote": "4a. Quỹ học bổng quốc gia có tư cách pháp nhân, con dấu và tài khoản riêng trực thuộc Bộ Giáo dục và Đào tạo, hoạt động không vì mục đích lợi nhuận."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 4a được bổ sung vào Điều 85, Quỹ học bổng quốc gia trực thuộc cơ quan nào và hoạt động theo nguyên tắc gì?",
+    "options": [
+      "A. Trực thuộc Bộ Tài chính, hoạt động có thu phí quản lý",
+      "B. Trực thuộc Bộ Giáo dục và Đào tạo, có tư cách pháp nhân, con dấu và tài khoản riêng, hoạt động không vì mục đích lợi nhuận",
+      "C. Trực thuộc Văn phòng Chính phủ, không có tư cách pháp nhân riêng",
+      "D. Trực thuộc Ủy ban nhân dân cấp tỉnh, hoạt động tự chủ hoàn toàn"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 4a Điều 85 (bổ sung) quy định Quỹ học bổng quốc gia có tư cách pháp nhân, con dấu và tài khoản riêng trực thuộc Bộ Giáo dục và Đào tạo, hoạt động không vì mục đích lợi nhuận."
+  },
+  {
+    "id": "03_LSGD25_D001_P11_02",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P11",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 85)",
+      "khoan": "Khoản 23 điểm b (khoản 4a Điều 85)",
+      "quote": "Tại thời điểm kết thúc năm ngân sách, khoản đóng góp tự nguyện, hiến, tặng cho không sử dụng hết được giữ lại quỹ để sử dụng, không phải nộp lại ngân sách nhà nước;"
+    },
+    "question_type": "dieu_kien",
+    "question": "Tại thời điểm kết thúc năm ngân sách, khoản đóng góp tự nguyện, hiến, tặng cho Quỹ học bổng quốc gia nếu không sử dụng hết sẽ được xử lý như thế nào?",
+    "options": [
+      "A. Phải nộp lại toàn bộ vào ngân sách nhà nước",
+      "B. Được giữ lại quỹ để sử dụng, không phải nộp lại ngân sách nhà nước",
+      "C. Chuyển sang quỹ dự phòng của Bộ Tài chính",
+      "D. Hoàn trả lại cho tổ chức, cá nhân đã đóng góp"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm a khoản 4a Điều 85 quy định khoản đóng góp tự nguyện, hiến, tặng cho không sử dụng hết khi kết thúc năm ngân sách được giữ lại quỹ để sử dụng, không phải nộp lại ngân sách nhà nước."
+  },
+  {
+    "id": "03_LSGD25_D001_P11_03",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P11",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 85)",
+      "khoan": "Khoản 23 điểm b (khoản 4a Điều 85)",
+      "quote": "c) Chính phủ ban hành quy chế tổ chức, quản lý và sử dụng Quỹ học bổng quốc gia."
+    },
+    "question_type": "tham_quyen",
+    "question": "Cơ quan nào có thẩm quyền ban hành quy chế tổ chức, quản lý và sử dụng Quỹ học bổng quốc gia?",
+    "options": [
+      "A. Bộ trưởng Bộ Giáo dục và Đào tạo",
+      "B. Bộ trưởng Bộ Tài chính",
+      "C. Chính phủ",
+      "D. Ủy ban Thường vụ Quốc hội"
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm c khoản 4a Điều 85 quy định Chính phủ ban hành quy chế tổ chức, quản lý và sử dụng Quỹ học bổng quốc gia."
+  },
+  {
+    "id": "03_LSGD25_D001_P11_04",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P11",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 85)",
+      "khoan": "Khoản 23 điểm a (khoản 2 Điều 85)",
+      "quote": "2. Nhà nước có chính sách trợ cấp và miễn, giảm học phí cho người học là đối tượng được hưởng chính sách xã hội, người dân tộc thiểu số, người học thường trú ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn, vùng đồng bào dân tộc thiểu số và miền núi, xã biên giới, trẻ mồ côi, trẻ em không nơi nương tựa, người khuyết tật, người thuộc hộ nghèo và hộ cận nghèo."
+    },
+    "question_type": "phu_dinh",
+    "question": "Đối tượng nào sau đây KHÔNG được liệt kê trong nhóm hưởng chính sách trợ cấp và miễn, giảm học phí tại khoản 2 Điều 85 được sửa đổi?",
+    "options": [
+      "A. Trẻ mồ côi, trẻ em không nơi nương tựa",
+      "B. Người học thường trú ở xã biên giới",
+      "C. Người thuộc hộ nghèo và hộ cận nghèo",
+      "D. Người học là con của cán bộ, công chức công tác tại đô thị loại đặc biệt"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 2 Điều 85 (sửa đổi) liệt kê: đối tượng chính sách xã hội, người dân tộc thiểu số, người học thường trú ở vùng ĐBKK, vùng DTTS&MN, xã biên giới, trẻ mồ côi, trẻ không nơi nương tựa, người khuyết tật, người thuộc hộ nghèo và hộ cận nghèo."
+  },
+  {
+    "id": "03_LSGD25_D001_P12_01",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P12",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 99)",
+      "khoan": "Khoản 24 (khoản 3 Điều 99)",
+      "quote": "3. Trẻ em mầm non, học sinh phổ thông, người học chương trình giáo dục phổ thông trong cơ sở giáo dục công lập được miễn học phí."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 3 Điều 99 được sửa đổi (điểm mới quan trọng về chính sách học phí), đối tượng nào trong cơ sở giáo dục công lập được miễn học phí?",
+    "options": [
+      "A. Chỉ học sinh tiểu học công lập",
+      "B. Trẻ em mầm non 5 tuổi và học sinh tiểu học, THCS công lập",
+      "C. Trẻ em mầm non, học sinh phổ thông, người học chương trình giáo dục phổ thông trong cơ sở giáo dục công lập",
+      "D. Tất cả người học từ mầm non đến đại học trong cơ sở giáo dục công lập"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 3 Điều 99 (sửa đổi) quy định: Trẻ em mầm non, học sinh phổ thông, người học chương trình giáo dục phổ thông trong cơ sở giáo dục công lập được miễn học phí."
+  },
+  {
+    "id": "03_LSGD25_D001_P12_02",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P12",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 99)",
+      "khoan": "Khoản 24 (khoản 3 Điều 99)",
+      "quote": "Trẻ em mầm non, học sinh phổ thông, người học chương trình giáo dục phổ thông trong cơ sở giáo dục dân lập, tư thục được Nhà nước hỗ trợ tiền đóng học phí; mức hỗ trợ do Hội đồng nhân dân cấp tỉnh quyết định."
+    },
+    "question_type": "tham_quyen",
+    "question": "Đối với trẻ em mầm non, học sinh phổ thông, người học chương trình GDPT trong cơ sở giáo dục dân lập, tư thục, cơ quan nào quyết định mức hỗ trợ tiền đóng học phí?",
+    "options": [
+      "A. Ủy ban nhân dân cấp xã",
+      "B. Hội đồng nhân dân cấp tỉnh",
+      "C. Bộ trưởng Bộ Giáo dục và Đào tạo",
+      "D. Bộ trưởng Bộ Tài chính"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 3 Điều 99 (sửa đổi) quy định trẻ em mầm non, học sinh phổ thông, người học chương trình GDPT trong cơ sở giáo dục dân lập, tư thục được Nhà nước hỗ trợ tiền đóng học phí; mức hỗ trợ do Hội đồng nhân dân cấp tỉnh quyết định."
+  },
+  {
+    "id": "03_LSGD25_D001_P12_03",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P12",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 99)",
+      "khoan": "Khoản 24 (khoản 3 Điều 99)",
+      "quote": "Mức hỗ trợ học phí theo khung học phí do Chính phủ quy định nhưng không vượt mức thu học phí của cơ sở giáo dục dân lập, tư thục."
+    },
+    "question_type": "dieu_kien",
+    "question": "Mức hỗ trợ học phí cho người học tại cơ sở giáo dục dân lập, tư thục phải tuân thủ giới hạn nào sau đây?",
+    "options": [
+      "A. Tối thiểu bằng 50% mức thu học phí của trường tư thục",
+      "B. Theo khung học phí do Chính phủ quy định nhưng không vượt mức thu học phí của cơ sở giáo dục dân lập, tư thục",
+      "C. Bằng đúng 100% mức thu học phí của cơ sở giáo dục tư thục dù cao hơn khung Chính phủ",
+      "D. Không vượt quá 20% mức thu học phí của cơ sở giáo dục công lập cùng địa bàn"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 3 Điều 99 (sửa đổi) quy định mức hỗ trợ học phí theo khung học phí do Chính phủ quy định nhưng không vượt mức thu học phí của cơ sở giáo dục dân lập, tư thục."
+  },
+  {
+    "id": "03_LSGD25_D001_P12_04",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P12",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 99)",
+      "khoan": "Khoản 24 (khoản 2 Điều 99)",
+      "quote": "2. Chi phí của dịch vụ giáo dục, đào tạo gồm toàn bộ chi phí tiền lương, chi phí trực tiếp gắn với hoạt động dạy học, chi phí quản lý, chi phí khấu hao tài sản cố định phục vụ trực tiếp và gián tiếp hoạt động giáo dục theo chương trình giáo dục."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 2 Điều 99 được sửa đổi, chi phí của dịch vụ giáo dục, đào tạo bao gồm những yếu tố nào?",
+    "options": [
+      "A. Chỉ gồm chi phí tiền lương và chi phí trực tiếp gắn với hoạt động dạy học",
+      "B. Toàn bộ chi phí tiền lương, chi phí trực tiếp gắn với dạy học, chi phí quản lý, chi phí khấu hao tài sản cố định phục vụ trực tiếp và gián tiếp",
+      "C. Chi phí tiền lương, chi phí quản lý và lợi nhuận định mức tối thiểu 10%",
+      "D. Chỉ gồm chi phí vật tư tiêu hao và chi phí điện nước phục vụ giảng dạy"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 2 Điều 99 (sửa đổi) xác định chi phí dịch vụ GDĐT gồm toàn bộ chi phí tiền lương, chi phí trực tiếp gắn với hoạt động dạy học, chi phí quản lý, chi phí khấu hao tài sản cố định phục vụ trực tiếp và gián tiếp."
+  },
+  {
+    "id": "03_LSGD25_D001_P13_01",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P13",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 99)",
+      "khoan": "Khoản 24 (khoản 4 Điều 99)",
+      "quote": "c) Ủy ban nhân dân cấp tỉnh quy định cơ chế thu và sử dụng mức thu dịch vụ tuyển sinh các cấp học, quyết định danh mục và mức thu dịch vụ phục vụ và hỗ trợ hoạt động giáo dục do địa phương quản lý"
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo điểm c khoản 4 Điều 99 được sửa đổi, cơ quan nào quyết định danh mục và mức thu dịch vụ phục vụ và hỗ trợ hoạt động giáo dục do địa phương quản lý?",
+    "options": [
+      "A. Hội đồng nhân dân cấp tỉnh",
+      "B. Ủy ban nhân dân cấp tỉnh",
+      "C. Sở Giáo dục và Đào tạo",
+      "D. Ủy ban nhân dân cấp xã"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm c khoản 4 Điều 99 (sửa đổi) giao Ủy ban nhân dân cấp tỉnh quy định cơ chế thu và sử dụng mức thu dịch vụ tuyển sinh các cấp học, quyết định danh mục và mức thu dịch vụ phục vụ và hỗ trợ hoạt động giáo dục do địa phương quản lý."
+  },
+  {
+    "id": "03_LSGD25_D001_P13_02",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P13",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 99)",
+      "khoan": "Khoản 24 (khoản 4 Điều 99)",
+      "quote": "b) Hội đồng nhân dân cấp tỉnh quyết định mức học phí cụ thể làm căn cứ thực hiện miễn học phí đối với trẻ em mầm non, học sinh phổ thông, người học chương trình giáo dục phổ thông trong cơ sở giáo dục công lập;"
+    },
+    "question_type": "tham_quyen",
+    "question": "Ai quyết định mức học phí cụ thể làm căn cứ thực hiện miễn học phí đối với cơ sở giáo dục công lập và mức hỗ trợ học phí đối với cơ sở dân lập, tư thục?",
+    "options": [
+      "A. Hội đồng nhân dân cấp tỉnh quyết định theo đề nghị của Ủy ban nhân dân cấp tỉnh",
+      "B. Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định theo đề nghị của Sở GDĐT",
+      "C. Bộ trưởng Bộ Giáo dục và Đào tạo quyết định thống nhất toàn quốc",
+      "D. Chính phủ quyết định cho từng tỉnh, thành phố"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm b khoản 4 Điều 99 (sửa đổi) quy định Hội đồng nhân dân cấp tỉnh quyết định các mức này theo đề nghị của Ủy ban nhân dân cấp tỉnh."
+  },
+  {
+    "id": "03_LSGD25_D001_P13_03",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P13",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 99)",
+      "khoan": "Khoản 24 (khoản 4 Điều 99)",
+      "quote": "đ) Cơ sở giáo dục dân lập, cơ sở giáo dục tư thục được quyền chủ động xây dựng mức thu học phí và các dịch vụ khác bảo đảm bù đắp chi phí và có tích lũy;"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo điểm đ khoản 4 Điều 99 được sửa đổi, cơ sở giáo dục dân lập, tư thục có quyền và nghĩa vụ gì về mức thu học phí?",
+    "options": [
+      "A. Phải thu bằng đúng mức học phí của trường công lập trên cùng địa bàn",
+      "B. Được chủ động xây dựng mức thu bảo đảm bù đắp chi phí và có tích lũy; phải công khai chi phí, mức thu theo cam kết trong đề án thành lập trường và công khai theo từng khóa học, cấp học, năm học",
+      "C. Được tự do thu mọi khoản mà không cần công khai mức thu",
+      "D. Phải trình Bộ trưởng Bộ Tài chính phê duyệt mức thu hằng năm"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm đ khoản 4 Điều 99 (sửa đổi) quy định cơ sở dân lập, tư thục chủ động xây dựng mức thu bảo đảm bù đắp chi phí và có tích lũy, đồng thời thực hiện công khai chi phí và mức thu theo quy định."
+  },
+  {
+    "id": "03_LSGD25_D001_P13_04",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P13",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 102)",
+      "khoan": "Khoản 25",
+      "quote": "Sau khi thực hiện chuyển nhượng vốn, cơ sở giáo dục có trách nhiệm thông báo tới cơ quan quản lý giáo dục theo phân cấp và theo quy định của Chính phủ."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 3 Điều 102 được sửa đổi, việc chuyển nhượng vốn đối với cơ sở giáo dục tư thục phải bảo đảm nguyên tắc nào và có trách nhiệm gì sau khi thực hiện?",
+    "options": [
+      "A. Bảo đảm sự ổn định, phát triển, không làm gián đoạn hoạt động giáo dục; bảo đảm quyền lợi người học, nhà giáo, người lao động; thông báo tới cơ quan quản lý giáo dục theo phân cấp",
+      "B. Phải tạm dừng hoạt động giáo dục ít nhất 01 học kỳ để kiểm toán",
+      "C. Không cần thông báo cho cơ quan quản lý giáo dục nếu chuyển nhượng dưới 50% vốn",
+      "D. Chỉ được chuyển nhượng vốn cho các cơ sở giáo dục công lập"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 3 Điều 102 (sửa đổi) yêu cầu việc chuyển nhượng vốn bảo đảm ổn định, phát triển, không làm gián đoạn hoạt động giáo dục, bảo đảm quyền lợi người học, nhà giáo, người lao động và phải thông báo tới cơ quan quản lý giáo dục theo phân cấp."
+  },
+  {
+    "id": "03_LSGD25_D001_P14_01",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P14",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 104)",
+      "khoan": "Khoản 26",
+      "quote": "Quy định chuẩn nghề nghiệp nhà giáo và tiêu chuẩn chức danh nghề nghiệp viên chức chuyên ngành khác thuộc thẩm quyền quản lý; chế độ làm việc của nhà giáo, cán bộ quản lý cơ sở giáo dục; chuẩn nghề nghiệp người đứng đầu, cấp phó người đứng đầu trong các cơ sở giáo dục công lập;"
+    },
+    "question_type": "ghi_nho",
+    "question": "Khoản 3 Điều 104 được sửa đổi bổ sung thêm thẩm quyền nào của Bộ Giáo dục và Đào tạo đối với nhân sự quản lý trong cơ sở giáo dục công lập?",
+    "options": [
+      "A. Quy định chuẩn nghề nghiệp người đứng đầu, cấp phó người đứng đầu trong các cơ sở giáo dục công lập",
+      "B. Trực tiếp bổ nhiệm toàn bộ hiệu trưởng trường tiểu học trên cả nước",
+      "C. Quy định mức lương tối thiểu vùng cho giáo viên hợp đồng",
+      "D. Trực tiếp tuyển dụng viên chức hỗ trợ giáo dục cho các địa phương"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 3 Điều 104 (sửa đổi) quy định thẩm quyền ban hành chuẩn nghề nghiệp nhà giáo, tiêu chuẩn chức danh nghề nghiệp viên chức chuyên ngành khác, chuẩn nghề nghiệp người đứng đầu, cấp phó người đứng đầu trong cơ sở giáo dục công lập, quy tắc ứng xử của nhà giáo..."
+  },
+  {
+    "id": "03_LSGD25_D001_P14_02",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P14",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (bổ sung Điều 107)",
+      "khoan": "Khoản 28",
+      "quote": "Nhà nước khuyến khích và tạo điều kiện cho cơ sở giáo dục Việt Nam thành lập văn phòng đại diện, mở rộng hoạt động đào tạo, đầu tư, hợp tác, nghiên cứu khoa học với các cơ sở giáo dục uy tín ở nước ngoài"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 2a được bổ sung vào Điều 107, Nhà nước khuyến khích và tạo điều kiện cho cơ sở giáo dục Việt Nam thực hiện hoạt động hợp tác quốc tế nào sau đây?",
+    "options": [
+      "A. Thành lập văn phòng đại diện, mở rộng hoạt động đào tạo, đầu tư, hợp tác, nghiên cứu khoa học với các cơ sở giáo dục uy tín ở nước ngoài",
+      "B. Chuyển toàn bộ trụ sở chính của trường công lập ra nước ngoài",
+      "C. Chỉ hợp tác với các tổ chức phi chính phủ trong lĩnh vực giáo dục mầm non",
+      "D. Miễn toàn bộ kiểm định chất lượng khi mở phân hiệu ở nước ngoài"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 2a Điều 107 (bổ sung) quy định Nhà nước khuyến khích, tạo điều kiện cho cơ sở giáo dục Việt Nam thành lập văn phòng đại diện, mở rộng đào tạo, đầu tư, hợp tác, nghiên cứu khoa học với các cơ sở giáo dục uy tín ở nước ngoài."
+  },
+  {
+    "id": "03_LSGD25_D001_P14_03",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P14",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 109)",
+      "khoan": "Khoản 29",
+      "quote": "1. Văn bằng do cơ sở giáo dục nước ngoài cấp được công nhận khi cơ sở giáo dục nước ngoài hoạt động hợp pháp, có chương trình giáo dục bảo đảm chất lượng của nước cấp bằng và phù hợp với pháp luật Việt Nam."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 1 Điều 109 được sửa đổi, văn bằng do cơ sở giáo dục nước ngoài cấp được công nhận khi đáp ứng những điều kiện nào?",
+    "options": [
+      "A. Cơ sở giáo dục nước ngoài hoạt động hợp pháp, có chương trình giáo dục bảo đảm chất lượng của nước cấp bằng và phù hợp với pháp luật Việt Nam",
+      "B. Chỉ cần có bản dịch công chứng sang tiếng Việt",
+      "C. Cơ sở giáo dục nước ngoài phải thuộc top 500 thế giới",
+      "D. Người học phải thi sát hạch lại toàn bộ các môn chuyên ngành tại Việt Nam"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 1 Điều 109 (sửa đổi) quy định 3 điều kiện: hoạt động hợp pháp, chương trình giáo dục bảo đảm chất lượng của nước cấp bằng, và phù hợp với pháp luật Việt Nam."
+  },
+  {
+    "id": "03_LSGD25_D001_P14_04",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P14",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 110)",
+      "khoan": "Khoản 30",
+      "quote": "2. Việc bảo đảm chất lượng giáo dục mầm non, giáo dục phổ thông, giáo dục thường xuyên tập trung vào đổi mới phương pháp dạy và học, phát triển đội ngũ, tăng cường điều kiện bảo đảm chất lượng, nâng cao hiệu quả quản trị nhà trường và công nhận trường đạt chuẩn quốc gia."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 2 Điều 110 được sửa đổi (điểm mới bỏ kiểm định bắt buộc đối với mầm non, phổ thông, GDTX để chuyển sang bảo đảm chất lượng), việc bảo đảm chất lượng giáo dục mầm non, phổ thông, GDTX tập trung vào nội dung nào?",
+    "options": [
+      "A. Thuê tổ chức kiểm định độc lập nước ngoài đánh giá hằng năm",
+      "B. Đổi mới phương pháp dạy và học, phát triển đội ngũ, tăng cường điều kiện bảo đảm chất lượng, nâng cao hiệu quả quản trị nhà trường và công nhận trường đạt chuẩn quốc gia",
+      "C. Chỉ tập trung vào tỷ lệ học sinh đỗ tốt nghiệp THPT hằng năm",
+      "D. Xếp hạng thi đua giữa các trường theo điểm thi học sinh giỏi"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 2 Điều 110 (sửa đổi) quy định rõ 5 trọng tâm của việc bảo đảm chất lượng giáo dục mầm non, phổ thông, GDTX."
+  },
+  {
+    "id": "03_LSGD25_D001_P15_01",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P15",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 110)",
+      "khoan": "Khoản 30 (khoản 3 Điều 110)",
+      "quote": "3. Việc bảo đảm chất lượng và kiểm định chất lượng đối với giáo dục nghề nghiệp, giáo dục đại học được thực hiện theo quy định của Luật Giáo dục nghề nghiệp, Luật Giáo dục đại học."
+    },
+    "question_type": "ghi_nho",
+    "question": "Việc bảo đảm chất lượng và kiểm định chất lượng đối với giáo dục nghề nghiệp và giáo dục đại học được thực hiện theo quy định của văn bản nào?",
+    "options": [
+      "A. Nghị định riêng của Chính phủ về kiểm định trường phổ thông",
+      "B. Luật Giáo dục nghề nghiệp và Luật Giáo dục đại học",
+      "C. Luật Viên chức và Luật Cán bộ, công chức",
+      "D. Thông tư của Bộ Nội vụ"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 3 Điều 110 (sửa đổi) dẫn chiếu việc bảo đảm chất lượng và kiểm định chất lượng đối với GDNN, GDĐH thực hiện theo Luật Giáo dục nghề nghiệp, Luật Giáo dục đại học."
+  },
+  {
+    "id": "03_LSGD25_D001_P15_02",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P15",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (sửa đổi Điều 110)",
+      "khoan": "Khoản 30 (khoản 4 Điều 110)",
+      "quote": "4. Bộ trưởng Bộ Giáo dục và Đào tạo quy định hoạt động bảo đảm chất lượng tại cơ sở giáo dục; hướng dẫn, kiểm tra, giám sát việc thực hiện bảo đảm chất lượng và kiểm định chất lượng giáo dục."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 4 Điều 110 được sửa đổi, ai quy định hoạt động bảo đảm chất lượng tại cơ sở giáo dục và hướng dẫn, kiểm tra, giám sát việc thực hiện?",
+    "options": [
+      "A. Bộ trưởng Bộ Giáo dục và Đào tạo",
+      "B. Thủ tướng Chính phủ",
+      "C. Chủ tịch Ủy ban nhân dân cấp tỉnh",
+      "D. Giám đốc Sở Giáo dục và Đào tạo"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 4 Điều 110 (sửa đổi) giao Bộ trưởng Bộ Giáo dục và Đào tạo quy định hoạt động bảo đảm chất lượng tại cơ sở giáo dục; hướng dẫn, kiểm tra, giám sát việc thực hiện."
+  },
+  {
+    "id": "03_LSGD25_D001_P16_01",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P16",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1",
+      "khoan": "Khoản 31 điểm a",
+      "quote": "bổ sung cụm từ “, trong đó phân bổ chi đầu tư đạt ít nhất 5% tổng chi ngân sách nhà nước và chi cho giáo dục đại học đạt ít nhất 3% tổng chi ngân sách nhà nước” vào sau cụm từ “20% tổng chi ngân sách nhà nước” cuối khoản 1 Điều 96;"
+    },
+    "question_type": "thoi_han",
+    "question": "Theo điểm a khoản 31 Điều 1 (bổ sung khoản 1 Điều 96 Luật Giáo dục), trong tổng chi ngân sách nhà nước dành cho giáo dục và đào tạo (tối thiểu 20%), tỷ lệ phân bổ chi đầu tư và chi cho giáo dục đại học tối thiểu là bao nhiêu?",
+    "options": [
+      "A. Chi đầu tư đạt ít nhất 5% và chi cho giáo dục đại học đạt ít nhất 3% tổng chi ngân sách nhà nước",
+      "B. Chi đầu tư đạt ít nhất 3% và chi cho giáo dục đại học đạt ít nhất 5% tổng chi ngân sách nhà nước",
+      "C. Chi đầu tư đạt ít nhất 10% và chi cho giáo dục đại học đạt ít nhất 5% tổng chi ngân sách nhà nước",
+      "D. Chi đầu tư đạt ít nhất 2% và chi cho giáo dục đại học đạt ít nhất 2% tổng chi ngân sách nhà nước"
+    ],
+    "correct_index": 0,
+    "explanation": "Đây là điểm mới nổi bật về tài chính giáo dục: trong tối thiểu 20% tổng chi NSNN cho giáo dục, phân bổ chi đầu tư đạt ít nhất 5% tổng chi NSNN và chi cho giáo dục đại học đạt ít nhất 3% tổng chi NSNN."
+  },
+  {
+    "id": "03_LSGD25_D001_P16_02",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P16",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1",
+      "khoan": "Khoản 31 điểm d",
+      "quote": "d) Bỏ cụm từ “Bộ trưởng Bộ Lao động - Thương binh và Xã hội” tại khoản 4 Điều 6, khoản 5 Điều 8, khoản 5 Điều 43, khoản 3 Điều 53, khoản 3 Điều 62, khoản 2 Điều 64, khoản 3 Điều 65, khoản 4 Điều 74; bỏ cụm từ “Bộ Lao động - Thương binh và Xã hội” tại khoản 4 Điều 105;"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo điểm d khoản 31 Điều 1, cụm từ chỉ cơ quan nào được bỏ khỏi nhiều điều, khoản của Luật Giáo dục 2019 (thống nhất đầu mối quản lý nhà nước về GDNN sang Bộ GDĐT)?",
+    "options": [
+      "A. Bộ trưởng Bộ Nội vụ / Bộ Nội vụ",
+      "B. Bộ trưởng Bộ Lao động - Thương binh và Xã hội / Bộ Lao động - Thương binh và Xã hội",
+      "C. Bộ trưởng Bộ Khoa học và Công nghệ",
+      "D. Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm d khoản 31 Điều 1 bỏ cụm từ \"Bộ trưởng Bộ Lao động - Thương binh và Xã hội\" và \"Bộ Lao động - Thương binh và Xã hội\" tại nhiều điều khoản của Luật Giáo dục."
+  },
+  {
+    "id": "03_LSGD25_D001_P16_03",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P16",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1",
+      "khoan": "Khoản 31 điểm a",
+      "quote": "bổ sung cụm từ “, CÁN BỘ QUẢN LÝ, NHÂN SỰ HỖ TRỢ GIÁO DỤC, VÀ NHÂN SỰ KHÁC” vào sau cụm từ “NHÀ GIÁO” tại tên Chương IV;"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo điểm a khoản 31 Điều 1, tên Chương IV của Luật Giáo dục được bổ sung thành tên gọi nào?",
+    "options": [
+      "A. NHÀ GIÁO, CÁN BỘ QUẢN LÝ, NHÂN SỰ HỖ TRỢ GIÁO DỤC, VÀ NHÂN SỰ KHÁC",
+      "B. NHÀ GIÁO VÀ VIÊN CHỨC GIÁO DỤC",
+      "C. NHÀ GIÁO, HIỆU TRƯỞNG VÀ NGƯỜI LAO ĐỘNG",
+      "D. ĐỘI NGŨ NHÀ GIÁO VÀ CHUYÊN GIA GIÁO DỤC"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm a khoản 31 Điều 1 bổ sung cụm từ \", CÁN BỘ QUẢN LÝ, NHÂN SỰ HỖ TRỢ GIÁO DỤC, VÀ NHÂN SỰ KHÁC\" vào sau cụm từ \"NHÀ GIÁO\" tại tên Chương IV."
+  },
+  {
+    "id": "03_LSGD25_D001_P16_04",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P16",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1",
+      "khoan": "Khoản 31 điểm b",
+      "quote": "thay thế cụm từ “KIỂM ĐỊNH CHẤT LƯỢNG GIÁO DỤC” bằng cụm từ “BẢO ĐẢM CHẤT LƯỢNG VÀ KIỂM ĐỊNH CHẤT LƯỢNG GIÁO DỤC” tại tên Mục 3 Chương VI;"
+    },
+    "question_type": "ghi_nho",
+    "question": "Tên Mục 3 Chương VI của Luật Giáo dục được thay thế từ \"KIỂM ĐỊNH CHẤT LƯỢNG GIÁO DỤC\" thành cụm từ nào?",
+    "options": [
+      "A. ĐÁNH GIÁ NGOÀI VÀ KIỂM ĐỊNH CHẤT LƯỢNG GIÁO DỤC",
+      "B. BẢO ĐẢM CHẤT LƯỢNG VÀ KIỂM ĐỊNH CHẤT LƯỢNG GIÁO DỤC",
+      "C. QUẢN LÝ CHẤT LƯỢNG VÀ CHUẨN QUỐC GIA",
+      "D. THANH TRA VÀ KIỂM ĐỊNH CHẤT LƯỢNG GIÁO DỤC"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm b khoản 31 Điều 1 thay thế cụm từ \"KIỂM ĐỊNH CHẤT LƯỢNG GIÁO DỤC\" bằng \"BẢO ĐẢM CHẤT LƯỢNG VÀ KIỂM ĐỊNH CHẤT LƯỢNG GIÁO DỤC\" tại tên Mục 3 Chương VI."
+  },
+  {
+    "id": "03_LSGD25_D049_01",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D049",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (điểm đ khoản 31)",
+      "khoan": "",
+      "quote": "Điều 49. Điều 50, Điều 51, khoản 1 Điều 54, khoản 3 và khoản 4 Điều 56, Điều 67, Điều 68, Điều 69, Điều 70, Điều 71, Điều 72, Điều 73, Điều 75, Điều 76, Điều 77, Điều 78, khoản 2 Điều 103, khoản 3 Điều 105, Điều 111, Điều 113, Điều 115."
+    },
+    "question_type": "ghi_nho",
+    "question": "Các điều từ Điều 67 đến Điều 73 và Điều 75 đến Điều 78 (quy định về nhà giáo trong Luật Giáo dục 2019) được Luật số 123/2025/QH15 xử lý như thế nào?",
+    "options": [
+      "A. Bãi bỏ (vì đã được điều chỉnh riêng tại Luật Nhà giáo)",
+      "B. Giữ nguyên toàn bộ không sửa đổi",
+      "C. Chuyển xuống thành phụ lục của Luật Giáo dục",
+      "D. Tạm đình chỉ thi hành trong 05 năm"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm đ khoản 31 Điều 1 bãi bỏ hàng loạt điều khoản trong đó có Điều 67-73, 75-78 (liên quan đến nhà giáo do đã có Luật Nhà giáo điều chỉnh), Điều 49-51, Điều 111, 113, 115..."
+  },
+  {
+    "id": "03_LSGD25_D049_02",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D049",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 1 (điểm đ khoản 31)",
+      "khoan": "",
+      "quote": "Điều 49. Điều 50, Điều 51, khoản 1 Điều 54, khoản 3 và khoản 4 Điều 56, Điều 67, Điều 68, Điều 69, Điều 70, Điều 71, Điều 72, Điều 73, Điều 75, Điều 76, Điều 77, Điều 78, khoản 2 Điều 103, khoản 3 Điều 105, Điều 111, Điều 113, Điều 115."
+    },
+    "question_type": "phu_dinh",
+    "question": "Điều khoản nào sau đây KHÔNG nằm trong danh sách bị bãi bỏ theo đoạn liệt kê từ Điều 49 đến Điều 115 của Luật số 123/2025/QH15?",
+    "options": [
+      "A. Điều 49, Điều 50, Điều 51",
+      "B. Điều 111, Điều 113, Điều 115",
+      "C. Khoản 2 Điều 103 và khoản 3 Điều 105",
+      "D. Điều 74 (quy định về ngày Nhà giáo Việt Nam)"
+    ],
+    "correct_index": 3,
+    "explanation": "Danh sách bãi bỏ nêu Điều 67-73 và Điều 75-78, không bãi bỏ Điều 74 (khoản 31 điểm b và d chỉ sửa đổi, bỏ cụm từ tại Điều 74)."
+  },
+  {
+    "id": "03_LSGD25_D002_P1_01",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D002_P1",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 2",
+      "khoan": "Khoản 1",
+      "quote": "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026, trừ trường hợp quy định tại khoản 2 Điều này và quy định chuyển tiếp về kiểm định chất lượng giáo dục đối với cơ sở giáo dục mầm non, giáo dục phổ thông, giáo dục thường xuyên tại điểm a khoản 3 Điều này."
+    },
+    "question_type": "thoi_han",
+    "question": "Luật Sửa đổi, bổ sung một số điều của Luật Giáo dục số 123/2025/QH15 có hiệu lực thi hành chung từ ngày nào?",
+    "options": [
+      "A. Ngày 01 tháng 01 năm 2026",
+      "B. Ngày 01 tháng 07 năm 2026",
+      "C. Ngày 10 tháng 12 năm 2025",
+      "D. Ngày 01 tháng 09 năm 2026"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 1 Điều 2 quy định Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026, trừ một số quy định có hiệu lực từ 01/07/2026 và quy định chuyển tiếp."
+  },
+  {
+    "id": "03_LSGD25_D002_P1_02",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D002_P1",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 2",
+      "khoan": "Khoản 2",
+      "quote": "2. Điểm b khoản 1, khoản 4, khoản 13, khoản 15, điểm b khoản 23 Điều 1 và quy định Chính phủ quy định việc miễn phí sách giáo khoa cho học sinh tại khoản 8 Điều 1 của Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026."
+    },
+    "question_type": "thoi_han",
+    "question": "Quy định Chính phủ quy định việc miễn phí sách giáo khoa cho học sinh (tại khoản 8 Điều 1) và Quỹ học bổng quốc gia (điểm b khoản 23 Điều 1) có hiệu lực thi hành từ ngày nào?",
+    "options": [
+      "A. Ngày 01 tháng 01 năm 2026",
+      "B. Ngày 01 tháng 07 năm 2026",
+      "C. Ngày 01 tháng 01 năm 2027",
+      "D. Ngày 05 tháng 09 năm 2026"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 2 Điều 2 quy định điểm b khoản 1, khoản 4, khoản 13, khoản 15, điểm b khoản 23 Điều 1 và quy định miễn phí sách giáo khoa cho học sinh tại khoản 8 Điều 1 có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026."
+  },
+  {
+    "id": "03_LSGD25_D002_P1_03",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D002_P1",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 2",
+      "khoan": "Khoản 2",
+      "quote": "2. Điểm b khoản 1, khoản 4, khoản 13, khoản 15, điểm b khoản 23 Điều 1 và quy định Chính phủ quy định việc miễn phí sách giáo khoa cho học sinh tại khoản 8 Điều 1 của Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026."
+    },
+    "question_type": "phu_dinh",
+    "question": "Nội dung nào sau đây KHÔNG thuộc nhóm quy định lùi hiệu lực thi hành đến ngày 01 tháng 7 năm 2026 tại khoản 2 Điều 2?",
+    "options": [
+      "A. Quy định về phổ cập giáo dục mầm non cho trẻ em từ 03 đến 06 tuổi (khoản 4 Điều 1)",
+      "B. Quy định về thẩm quyền thành lập nhà trường (khoản 15 Điều 1)",
+      "C. Quy định về Quỹ học bổng quốc gia (điểm b khoản 23 Điều 1)",
+      "D. Quy định về bãi bỏ bằng tốt nghiệp trung học cơ sở (khoản 3 và khoản 9 Điều 1)"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 2 Điều 2 chỉ lùi hiệu lực đến 01/07/2026 đối với điểm b khoản 1, khoản 4, khoản 13, khoản 15, điểm b khoản 23 Điều 1 và quy định miễn phí SGK tại khoản 8 Điều 1; các quy định khác (như khoản 3, khoản 9 Điều 1) có hiệu lực từ 01/01/2026."
+  },
+  {
+    "id": "03_LSGD25_D002_P1_04",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D002_P1",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 2",
+      "khoan": "Khoản 1–2",
+      "quote": "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026, trừ trường hợp quy định tại khoản 2 Điều này..."
+    },
+    "question_type": "tinh_huong",
+    "question": "Một địa phương thực hiện quy định mới về thẩm quyền của Chủ tịch UBND cấp xã trong việc thành lập trường mầm non công lập (khoản 15 Điều 1). Thời điểm sớm nhất quy định này có hiệu lực thi hành là khi nào?",
+    "options": [
+      "A. Từ ngày 01 tháng 01 năm 2026",
+      "B. Từ ngày 01 tháng 07 năm 2026",
+      "C. Từ ngày 10 tháng 12 năm 2025",
+      "D. Từ ngày 01 tháng 01 năm 2027"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 15 Điều 1 (sửa đổi Điều 52 về thẩm quyền thành lập nhà trường) nằm trong danh sách các khoản có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026 theo khoản 2 Điều 2."
+  },
+  {
+    "id": "03_LSGD25_D002_P2_01",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D002_P2",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 2",
+      "khoan": "Khoản 3 điểm b",
+      "quote": "b) Kể từ ngày 01 tháng 01 năm 2026, hội đồng trường của nhà trẻ, trường mẫu giáo, trường mầm non và cơ sở giáo dục phổ thông công lập kết thúc hoạt động, có trách nhiệm bàn giao toàn bộ hồ sơ, tài liệu liên quan cho hiệu trưởng; hiệu trưởng có trách nhiệm thông báo cho cơ quan quản lý trực tiếp trong thời gian 06 tháng kể từ thời điểm kết thúc hoạt động;"
+    },
+    "question_type": "thoi_han",
+    "question": "Theo điểm b khoản 3 Điều 2, hội đồng trường của cơ sở giáo dục mầm non và phổ thông công lập kết thúc hoạt động từ ngày nào và hiệu trưởng phải thông báo cho cơ quan quản lý trực tiếp trong thời hạn bao lâu?",
+    "options": [
+      "A. Kết thúc từ 01/01/2026; thông báo trong thời gian 06 tháng kể từ thời điểm kết thúc hoạt động",
+      "B. Kết thúc từ 01/07/2026; thông báo trong thời gian 03 tháng",
+      "C. Kết thúc từ 01/01/2026; thông báo trong thời gian 12 tháng",
+      "D. Kết thúc từ 01/09/2026; thông báo trong thời gian 30 ngày"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm mới rất quan trọng tại điểm b khoản 3 Điều 2: từ 01/01/2026, hội đồng trường của nhà trẻ, trường mẫu giáo, trường mầm non và cơ sở GDPT công lập kết thúc hoạt động, bàn giao hồ sơ cho hiệu trưởng; hiệu trưởng thông báo cho cơ quan quản lý trực tiếp trong thời gian 06 tháng."
+  },
+  {
+    "id": "03_LSGD25_D002_P2_02",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D002_P2",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 2",
+      "khoan": "Khoản 3 điểm đ",
+      "quote": "đ) Bằng tốt nghiệp trung học cơ sở được cấp trước ngày 01 tháng 01 năm 2026 tiếp tục có giá trị pháp lý để sử dụng trong học tập, tuyển dụng và các giao dịch dân sự khác theo quy định của pháp luật;"
+    },
+    "question_type": "tinh_huong",
+    "question": "Anh C có bằng tốt nghiệp trung học cơ sở được cấp năm 2018. Khi Luật số 123/2025/QH15 bỏ cấp bằng tốt nghiệp THCS từ 01/01/2026, giá trị pháp lý của bằng tốt nghiệp THCS của anh C như thế nào?",
+    "options": [
+      "A. Hết giá trị pháp lý từ ngày 01/01/2026, phải xin xác nhận lại học bạ",
+      "B. Tiếp tục có giá trị pháp lý để sử dụng trong học tập, tuyển dụng và các giao dịch dân sự khác",
+      "C. Chỉ có giá trị trong học tập, không có giá trị trong tuyển dụng",
+      "D. Chỉ có giá trị đến hết ngày 01/07/2026"
+    ],
+    "correct_index": 1,
+    "explanation": "Quy định chuyển tiếp khẳng định bằng tốt nghiệp trung học cơ sở được cấp trước ngày 01/01/2026 tiếp tục có giá trị pháp lý để sử dụng trong học tập, tuyển dụng và các giao dịch dân sự khác."
+  },
+  {
+    "id": "03_LSGD25_D002_P2_03",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D002_P2",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 2",
+      "khoan": "Khoản 3 điểm e",
+      "quote": "e) Đối với các nhà đầu tư đã trực tiếp thành lập cơ sở giáo dục tư thục theo điểm b khoản 3 Điều 54 của Luật Giáo dục số 43/2019/QH14 mà có từ hai nhà đầu tư trở lên thì phải thành lập tổ chức kinh tế theo quy định của Chính phủ trong thời hạn tối đa 12 tháng kể từ ngày 01 tháng 01 năm 2026."
+    },
+    "question_type": "thoi_han",
+    "question": "Các nhà đầu tư đã trực tiếp thành lập cơ sở giáo dục tư thục trước đây mà có từ hai nhà đầu tư trở lên phải thành lập tổ chức kinh tế trong thời hạn tối đa bao lâu kể từ ngày 01/01/2026?",
+    "options": [
+      "A. Tối đa 06 tháng",
+      "B. Tối đa 12 tháng",
+      "C. Tối đa 18 tháng",
+      "D. Tối đa 24 tháng"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm e khoản 3 Điều 2 quy định thời hạn tối đa 12 tháng kể từ ngày 01 tháng 01 năm 2026 để thành lập tổ chức kinh tế."
+  },
+  {
+    "id": "03_LSGD25_D002_P2_04",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D002_P2",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 2",
+      "khoan": "Khoản 3 điểm a",
+      "quote": "Giấy chứng nhận cơ sở giáo dục đạt kiểm định chất lượng giáo dục đối với cơ sở giáo dục mầm non, giáo dục phổ thông và giáo dục thường xuyên được cấp trước ngày Luật này có hiệu lực thi hành tiếp tục có giá trị đến hết thời hạn ghi trên Giấy chứng nhận."
+    },
+    "question_type": "dieu_kien",
+    "question": "Giấy chứng nhận cơ sở giáo dục đạt kiểm định chất lượng giáo dục đối với cơ sở giáo dục mầm non, phổ thông, GDTX được cấp trước ngày 01/01/2026 được xử lý chuyển tiếp như thế nào?",
+    "options": [
+      "A. Bị thu hồi ngay từ ngày 01/01/2026",
+      "B. Tiếp tục có giá trị đến hết thời hạn ghi trên Giấy chứng nhận",
+      "C. Tự động gia hạn vĩnh viễn không có thời hạn",
+      "D. Chỉ có giá trị đến ngày 01/07/2026"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm a khoản 3 Điều 2 quy định Giấy chứng nhận đạt kiểm định chất lượng giáo dục cấp trước ngày Luật có hiệu lực tiếp tục có giá trị đến hết thời hạn ghi trên Giấy chứng nhận."
+  },
+  {
+    "id": "03_LSGD25_D002_P2_05",
+    "doc_id": "03_luat_sua_doi_gd_123_2025",
+    "chunk_id": "03_luat_sua_doi_gd_123_2025__D002_P2",
+    "source_ref": {
+      "chuong": "",
+      "dieu": "Điều 2",
+      "khoan": "Khoản 3",
+      "quote": "Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, Kỳ họp thứ 10 thông qua ngày 10 tháng 12 năm 2025."
+    },
+    "question_type": "thoi_han",
+    "question": "Luật Sửa đổi, bổ sung một số điều của Luật Giáo dục số 123/2025/QH15 được Quốc hội khóa XV thông qua tại Kỳ họp thứ 10 vào ngày nào?",
+    "options": [
+      "A. Ngày 10 tháng 12 năm 2025",
+      "B. Ngày 01 tháng 01 năm 2026",
+      "C. Ngày 20 tháng 11 năm 2025",
+      "D. Ngày 14 tháng 06 năm 2025"
+    ],
+    "correct_index": 0,
+    "explanation": "Phần kết của Luật ghi rõ: Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, Kỳ họp thứ 10 thông qua ngày 10 tháng 12 năm 2025."
+  }
+]

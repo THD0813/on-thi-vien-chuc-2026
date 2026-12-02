@@ -1,0 +1,2123 @@
+[
+  {
+    "id": "06_ND233_D001_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D001",
+    "source_ref": {
+      "chuong": "Chương I: Quy định chung",
+      "dieu": "Điều 1",
+      "khoan": "",
+      "quote": "Nghị định này quy định về khung tiêu chí, nguyên tắc, thẩm quyền, trình tự, thủ tục đánh giá, xếp loại chất lượng đối với đơn vị sự nghiệp công lập và viên chức."
+    },
+    "question_type": "ghi_nho",
+    "question": "Nghị định số 233/2026/NĐ-CP quy định về nội dung nào sau đây?",
+    "options": [
+      "A. Tuyển dụng, bổ nhiệm và quy hoạch cán bộ, công chức hành chính",
+      "B. Chế độ tiền lương, phụ cấp ưu đãi và phụ cấp thâm niên của viên chức ngành giáo dục",
+      "C. Khung tiêu chí, nguyên tắc, thẩm quyền, trình tự, thủ tục đánh giá, xếp loại chất lượng đối với đơn vị sự nghiệp công lập và viên chức",
+      "D. Trình tự xử lý kỷ luật đối với người lao động hợp đồng trong doanh nghiệp nhà nước"
+    ],
+    "correct_index": 2,
+    "explanation": "Điều 1 Nghị định 233/2026/NĐ-CP quy định về khung tiêu chí, nguyên tắc, thẩm quyền, trình tự, thủ tục đánh giá, xếp loại chất lượng đối với đơn vị sự nghiệp công lập và viên chức."
+  },
+  {
+    "id": "06_ND233_D001_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D001",
+    "source_ref": {
+      "chuong": "Chương I: Quy định chung",
+      "dieu": "Điều 1",
+      "khoan": "",
+      "quote": "Nghị định này quy định về khung tiêu chí, nguyên tắc, thẩm quyền, trình tự, thủ tục đánh giá, xếp loại chất lượng đối với đơn vị sự nghiệp công lập và viên chức."
+    },
+    "question_type": "phu_dinh",
+    "question": "Nội dung nào sau đây KHÔNG thuộc phạm vi điều chỉnh được nêu tại Điều 1 Nghị định 233/2026/NĐ-CP?",
+    "options": [
+      "A. Tiêu chuẩn thi tuyển và nâng ngạch công chức hành chính",
+      "B. Thẩm quyền, trình tự, thủ tục đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "C. Nguyên tắc đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập và viên chức",
+      "D. Khung tiêu chí đánh giá, xếp loại chất lượng viên chức"
+    ],
+    "correct_index": 0,
+    "explanation": "Điều 1 Nghị định 233/2026/NĐ-CP chỉ điều chỉnh việc đánh giá, xếp loại chất lượng đối với đơn vị sự nghiệp công lập và viên chức."
+  },
+  {
+    "id": "06_ND233_D002_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D002",
+    "source_ref": {
+      "chuong": "Chương I: Quy định chung",
+      "dieu": "Điều 2",
+      "khoan": "Khoản 1",
+      "quote": "a) Đơn vị sự nghiệp công lập thuộc phạm vi quản lý của bộ, cơ quan ngang bộ (sau đây gọi chung là bộ), gồm: Đơn vị sự nghiệp công lập thuộc bộ (bao gồm: Đơn vị sự nghiệp công lập thuộc cơ cấu tổ chức của bộ, đơn vị sự nghiệp công lập trực thuộc bộ và đơn vị sự nghiệp công lập ở nước ngoài);"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo điểm a khoản 1 Điều 2 Nghị định 233/2026/NĐ-CP, đơn vị sự nghiệp công lập ở nước ngoài thuộc phạm vi quản lý của bộ có thuộc đối tượng áp dụng của Nghị định không?",
+    "options": [
+      "A. Chỉ áp dụng nếu có sự đồng ý của Bộ Ngoại giao",
+      "B. Chỉ áp dụng cho viên chức biệt phái, không áp dụng cho đơn vị",
+      "C. Không thuộc đối tượng áp dụng của Nghị định",
+      "D. Có, thuộc nhóm đơn vị sự nghiệp công lập thuộc bộ"
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm a khoản 1 Điều 2 quy định đơn vị sự nghiệp công lập thuộc bộ bao gồm đơn vị sự nghiệp công lập thuộc cơ cấu tổ chức của bộ, trực thuộc bộ và đơn vị sự nghiệp công lập ở nước ngoài."
+  },
+  {
+    "id": "06_ND233_D002_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D002",
+    "source_ref": {
+      "chuong": "Chương I: Quy định chung",
+      "dieu": "Điều 2",
+      "khoan": "Khoản 1",
+      "quote": "c) Đơn vị sự nghiệp công lập thuộc Ủy ban nhân dân xã, phường, đặc khu (sau đây gọi chung là cấp xã). d) Đơn vị cấu thành của các đơn vị sự nghiệp công lập quy định tại điểm a, điểm b và điểm c khoản này."
+    },
+    "question_type": "dieu_kien",
+    "question": "Đơn vị sự nghiệp công lập thuộc cấp hành chính nào sau đây thuộc đối tượng áp dụng tại khoản 1 Điều 2 Nghị định 233/2026/NĐ-CP?",
+    "options": [
+      "A. Chỉ các trường học công lập từ mầm non đến đại học",
+      "B. Chỉ cấp bộ và cấp tỉnh",
+      "C. Bộ, cơ quan ngang bộ; UBND cấp tỉnh; UBND cấp xã (xã, phường, đặc khu) và các đơn vị cấu thành",
+      "D. Chỉ các đơn vị sự nghiệp công lập tự chủ hoàn toàn chi thường xuyên"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 1 Điều 2 quy định áp dụng đối với đơn vị sự nghiệp công lập thuộc bộ/cơ quan ngang bộ, UBND cấp tỉnh, UBND cấp xã (xã, phường, đặc khu) và đơn vị cấu thành của các đơn vị này."
+  },
+  {
+    "id": "06_ND233_D002_03",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D002",
+    "source_ref": {
+      "chuong": "Chương I: Quy định chung",
+      "dieu": "Điều 2",
+      "khoan": "Khoản 2",
+      "quote": "2. Nghị định này áp dụng đối với viên chức trong các đơn vị sự nghiệp công lập quy định tại khoản 1 Điều này."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 2 Điều 2 Nghị định 233/2026/NĐ-CP, đối tượng cá nhân nào chịu sự điều chỉnh trực tiếp của Nghị định?",
+    "options": [
+      "A. Công chức làm việc trong cơ quan hành chính nhà nước",
+      "B. Cán bộ chuyên trách cấp xã",
+      "C. Giáo viên làm việc tại các cơ sở giáo dục tư thục",
+      "D. Viên chức trong các đơn vị sự nghiệp công lập quy định tại khoản 1 Điều 2"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 2 Điều 2 quy định Nghị định này áp dụng đối với viên chức trong các đơn vị sự nghiệp công lập quy định tại khoản 1 Điều 2."
+  },
+  {
+    "id": "06_ND233_D002_04",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D002",
+    "source_ref": {
+      "chuong": "Chương I: Quy định chung",
+      "dieu": "Điều 2",
+      "khoan": "Khoản 1",
+      "quote": "b) Đơn vị sự nghiệp công lập thuộc phạm vi quản lý của Ủy ban nhân dân tỉnh, thành phố (sau đây gọi chung là cấp tỉnh), gồm: Đơn vị sự nghiệp công lập thuộc Ủy ban nhân dân cấp tỉnh; Đơn vị sự nghiệp công lập thuộc cơ quan chuyên môn thuộc Ủy ban nhân dân cấp tỉnh (sau đây gọi chung là sở); Đơn vị sự nghiệp công lập thuộc chi cục và tương đương thuộc sở; Đơn vị sự nghiệp công lập thuộc tổ chức hành chính khác thuộc Ủy ban nhân dân cấp tỉnh."
+    },
+    "question_type": "phu_dinh",
+    "question": "Đơn vị nào sau đây KHÔNG thuộc nhóm đơn vị sự nghiệp công lập thuộc phạm vi quản lý của UBND cấp tỉnh tại điểm b khoản 1 Điều 2?",
+    "options": [
+      "A. Đơn vị sự nghiệp công lập thuộc chi cục và tương đương thuộc sở",
+      "B. Đơn vị sự nghiệp công lập thuộc Văn phòng thuộc bộ",
+      "C. Đơn vị sự nghiệp công lập thuộc tổ chức hành chính khác thuộc UBND cấp tỉnh",
+      "D. Đơn vị sự nghiệp công lập thuộc sở"
+    ],
+    "correct_index": 1,
+    "explanation": "Đơn vị sự nghiệp công lập thuộc Văn phòng thuộc bộ thuộc phạm vi quản lý của bộ (điểm a khoản 1 Điều 2), không thuộc điểm b."
+  },
+  {
+    "id": "06_ND233_D003_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D003",
+    "source_ref": {
+      "chuong": "Chương I: Quy định chung",
+      "dieu": "Điều 3",
+      "khoan": "Khoản 5",
+      "quote": "5. Theo dõi, đánh giá viên chức là việc cấp có thẩm quyền giao nhiệm vụ, ghi nhận, xác nhận và chấm điểm viên chức theo tiêu chí chung và tiêu chí kết quả thực hiện nhiệm vụ, được tiến hành thường xuyên, liên tục theo tháng hoặc theo quý."
+    },
+    "question_type": "thoi_han",
+    "question": "Theo khoản 5 Điều 3 Nghị định 233/2026/NĐ-CP, hoạt động 'theo dõi, đánh giá viên chức' được tiến hành với tần suất như thế nào?",
+    "options": [
+      "A. Định kỳ 06 tháng một lần",
+      "B. Chỉ tiến hành một lần vào cuối năm công tác",
+      "C. Thường xuyên, liên tục theo tháng hoặc theo quý",
+      "D. Theo từng nhiệm kỳ 05 năm"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 5 Điều 3 định nghĩa theo dõi, đánh giá viên chức được tiến hành thường xuyên, liên tục theo tháng hoặc theo quý."
+  },
+  {
+    "id": "06_ND233_D003_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D003",
+    "source_ref": {
+      "chuong": "Chương I: Quy định chung",
+      "dieu": "Điều 3",
+      "khoan": "Khoản 6",
+      "quote": "6. Xếp loại chất lượng viên chức là việc cấp có thẩm quyền quyết định mức độ hoàn thành nhiệm vụ hằng năm của viên chức trên cơ sở kết quả theo dõi, đánh giá hằng tháng hoặc hằng quý."
+    },
+    "question_type": "ghi_nho",
+    "question": "'Xếp loại chất lượng viên chức' được thực hiện trên cơ sở nào theo khoản 6 Điều 3?",
+    "options": [
+      "A. Thâm niên công tác và bằng cấp chuyên môn của viên chức",
+      "B. Kết quả theo dõi, đánh giá hằng tháng hoặc hằng quý",
+      "C. Đề xuất tự nguyện của viên chức",
+      "D. Kết quả bỏ phiếu tín nhiệm của đồng nghiệp vào cuối năm"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 6 Điều 3 quy định xếp loại chất lượng viên chức là việc cấp có thẩm quyền quyết định mức độ hoàn thành nhiệm vụ hằng năm của viên chức trên cơ sở kết quả theo dõi, đánh giá hằng tháng hoặc hằng quý."
+  },
+  {
+    "id": "06_ND233_D003_03",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D003",
+    "source_ref": {
+      "chuong": "Chương I: Quy định chung",
+      "dieu": "Điều 3",
+      "khoan": "Khoản 1",
+      "quote": "1. Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập và viên chức là hệ thống các tiêu chí chung, tiêu chí kết quả thực hiện nhiệm vụ của đơn vị sự nghiệp công lập và viên chức, làm cơ sở để đơn vị sự nghiệp công lập xây dựng quy chế đánh giá của đơn vị."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 1 Điều 3, Khung tiêu chí đánh giá, xếp loại chất lượng có vai trò gì đối với đơn vị sự nghiệp công lập?",
+    "options": [
+      "A. Thay thế hoàn toàn hợp đồng làm việc của viên chức",
+      "B. Làm căn cứ để giải thể các đơn vị sự nghiệp công lập",
+      "C. Dùng để xếp lương bậc khởi điểm khi tuyển dụng viên chức",
+      "D. Làm cơ sở để đơn vị sự nghiệp công lập xây dựng quy chế đánh giá của đơn vị"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 1 Điều 3 nêu khung tiêu chí là hệ thống các tiêu chí chung, tiêu chí kết quả thực hiện nhiệm vụ, làm cơ sở để đơn vị sự nghiệp công lập xây dựng quy chế đánh giá của đơn vị."
+  },
+  {
+    "id": "06_ND233_D003_04",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D003",
+    "source_ref": {
+      "chuong": "Chương I: Quy định chung",
+      "dieu": "Điều 3",
+      "khoan": "Khoản 3",
+      "quote": "3. Đơn vị trực tiếp sử dụng viên chức là đơn vị trực tiếp thực hiện phân công, bố trí, theo dõi, đánh giá việc thực hiện nhiệm vụ, quyền hạn của viên chức thuộc phạm vi sử dụng."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 3 Điều 3, 'Đơn vị trực tiếp sử dụng viên chức' là đơn vị thực hiện chức năng nào?",
+    "options": [
+      "A. Trực tiếp thực hiện phân công, bố trí, theo dõi, đánh giá việc thực hiện nhiệm vụ, quyền hạn của viên chức thuộc phạm vi sử dụng",
+      "B. Chỉ thực hiện chi trả lương qua tài khoản cho viên chức",
+      "C. Tổ chức thi tuyển viên chức cho toàn tỉnh",
+      "D. Ban hành văn bản quy phạm pháp luật về viên chức"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 3 Điều 3 định nghĩa đơn vị trực tiếp sử dụng viên chức là đơn vị trực tiếp thực hiện phân công, bố trí, theo dõi, đánh giá việc thực hiện nhiệm vụ, quyền hạn của viên chức thuộc phạm vi sử dụng."
+  },
+  {
+    "id": "06_ND233_D004_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D004",
+    "source_ref": {
+      "chuong": "Chương I: Quy định chung",
+      "dieu": "Điều 4",
+      "khoan": "Khoản 1",
+      "quote": "1. Bảo đảm dân chủ, công khai, công bằng, minh bạch, khách quan, đúng thẩm quyền, trách nhiệm, trình tự, thủ tục; thực hiện theo hướng xuyên suốt, liên tục, đa chiều, có tiêu chí và thông qua sản phẩm, công việc cụ thể; ứng dụng khoa học, công nghệ, chuyển đổi số trong việc đánh giá, xếp loại chất lượng viên chức."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 1 Điều 4 Nghị định 233/2026/NĐ-CP, việc đánh giá, xếp loại chất lượng viên chức được thực hiện theo hướng nào?",
+    "options": [
+      "A. Định kỳ cuối năm, một chiều từ cấp trên, không cần sản phẩm cụ thể",
+      "B. Đánh giá bí mật, không công khai kết quả trong đơn vị",
+      "C. Xuyên suốt, liên tục, đa chiều, có tiêu chí và thông qua sản phẩm, công việc cụ thể; ứng dụng khoa học, công nghệ, chuyển đổi số",
+      "D. Chỉ dựa trên cảm nhận chủ quan của người đứng đầu"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 1 Điều 4 quy định thực hiện theo hướng xuyên suốt, liên tục, đa chiều, có tiêu chí và thông qua sản phẩm, công việc cụ thể; ứng dụng khoa học, công nghệ, chuyển đổi số."
+  },
+  {
+    "id": "06_ND233_D004_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D004",
+    "source_ref": {
+      "chuong": "Chương I: Quy định chung",
+      "dieu": "Điều 4",
+      "khoan": "Khoản 3",
+      "quote": "3. Việc đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập và viên chức phải gắn với chức năng, nhiệm vụ, mục tiêu, kế hoạch công tác và nhiệm vụ được giao của đơn vị; kết hợp giữa tiêu chí định tính và tiêu chí định lượng, trong đó tập trung vào kết quả thực hiện nhiệm vụ."
+    },
+    "question_type": "dieu_kien",
+    "question": "Khi kết hợp giữa tiêu chí định tính và tiêu chí định lượng trong đánh giá, xếp loại chất lượng, nguyên tắc tại khoản 3 Điều 4 yêu cầu tập trung vào yếu tố nào?",
+    "options": [
+      "A. Tập trung vào thâm niên công tác",
+      "B. Tập trung vào bằng cấp, chứng chỉ ngoại ngữ",
+      "C. Tập trung vào số lượng cuộc họp tham dự",
+      "D. Tập trung vào kết quả thực hiện nhiệm vụ"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 3 Điều 4 quy định kết hợp giữa tiêu chí định tính và tiêu chí định lượng, trong đó tập trung vào kết quả thực hiện nhiệm vụ."
+  },
+  {
+    "id": "06_ND233_D004_03",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D004",
+    "source_ref": {
+      "chuong": "Chương I: Quy định chung",
+      "dieu": "Điều 4",
+      "khoan": "Khoản 5",
+      "quote": "Thực hiện xem xét hủy bỏ kết quả đánh giá, xếp loại và thực hiện đánh giá, xếp loại lại chất lượng trong trường hợp phát hiện có sai sót, vi phạm, không bảo đảm quy định về mức xếp loại hoặc thiếu trung thực làm cho kết quả không chính xác."
+    },
+    "question_type": "tinh_huong",
+    "question": "Sau khi công bố kết quả xếp loại chất lượng cuối năm, cơ quan có thẩm quyền phát hiện viên chức X có hành vi thiếu trung thực làm cho kết quả đánh giá không chính xác. Theo khoản 5 Điều 4, cần xử lý như thế nào?",
+    "options": [
+      "A. Chỉ hạ một bậc xếp loại mà không cần đánh giá lại",
+      "B. Giữ nguyên kết quả cũ vì đã công bố và rút kinh nghiệm năm sau",
+      "C. Chờ đến kỳ đánh giá năm tiếp theo để trừ điểm",
+      "D. Xem xét hủy bỏ kết quả đánh giá, xếp loại và thực hiện đánh giá, xếp loại lại chất lượng"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 5 Điều 4 quy định thực hiện xem xét hủy bỏ kết quả đánh giá, xếp loại và thực hiện đánh giá, xếp loại lại chất lượng trong trường hợp phát hiện có sai sót, vi phạm, không bảo đảm quy định hoặc thiếu trung thực."
+  },
+  {
+    "id": "06_ND233_D004_04",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D004",
+    "source_ref": {
+      "chuong": "Chương I: Quy định chung",
+      "dieu": "Điều 4",
+      "khoan": "Khoản 4",
+      "quote": "4. Tiêu chí đánh giá đối với viên chức phải phù hợp với quy định của bộ quản lý ngành, lĩnh vực liên quan đến chuẩn nghề nghiệp (nếu có) và chế độ làm việc của ngành, lĩnh vực, địa phương,"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 4 Điều 4, tiêu chí đánh giá đối với viên chức (như giáo viên) phải phù hợp với quy định nào của bộ quản lý ngành, lĩnh vực?",
+    "options": [
+      "A. Chuẩn nghề nghiệp (nếu có) và chế độ làm việc của ngành, lĩnh vực, địa phương",
+      "B. Quy chế tuyển sinh đại học hằng năm",
+      "C. Quy chế quản lý tài sản công",
+      "D. Quy định về đấu thầu mua sắm công"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 4 Điều 4 quy định tiêu chí đánh giá đối với viên chức phải phù hợp với quy định của bộ quản lý ngành, lĩnh vực liên quan đến chuẩn nghề nghiệp (nếu có) và chế độ làm việc của ngành, lĩnh vực, địa phương."
+  },
+  {
+    "id": "06_ND233_D005_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D005",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 5",
+      "khoan": "",
+      "quote": "Khung tiêu chí chung được chấm tối đa là 30 điểm (trong thang điểm 100), bao gồm các tiêu chí sau:"
+    },
+    "question_type": "thoi_han",
+    "question": "Theo Điều 5 Nghị định 233/2026/NĐ-CP, Khung tiêu chí chung đối với đơn vị sự nghiệp công lập được chấm tối đa bao nhiêu điểm trong thang điểm 100?",
+    "options": [
+      "A. 50 điểm",
+      "B. 20 điểm",
+      "C. 30 điểm",
+      "D. 40 điểm"
+    ],
+    "correct_index": 2,
+    "explanation": "Điều 5 quy định Khung tiêu chí chung đối với đơn vị sự nghiệp công lập được chấm tối đa là 30 điểm (trong thang điểm 100)."
+  },
+  {
+    "id": "06_ND233_D005_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D005",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 5",
+      "khoan": "Khoản 1",
+      "quote": "1. Việc chấp hành đường lối, chủ trương của Đảng, chính sách, pháp luật của Nhà nước; thực hiện sự chỉ đạo, điều hành của cấp trên; khả năng xây dựng và tổ chức thực hiện chiến lược, kế hoạch phát triển của đơn vị; năng lực nhận diện, dự báo xu hướng phát triển, chủ động thích ứng với thay đổi môi trường."
+    },
+    "question_type": "ghi_nho",
+    "question": "Khung tiêu chí chung đối với đơn vị sự nghiệp công lập tại Điều 5 bao gồm mấy nhóm tiêu chí?",
+    "options": [
+      "A. 3 nhóm tiêu chí",
+      "B. 4 nhóm tiêu chí",
+      "C. 2 nhóm tiêu chí",
+      "D. 5 nhóm tiêu chí"
+    ],
+    "correct_index": 0,
+    "explanation": "Điều 5 gồm 3 khoản (3 nhóm tiêu chí): (1) Chấp hành đường lối, chỉ đạo, chiến lược phát triển; (2) Hiệu quả quản lý tổ chức bộ máy và viên chức, kỷ luật, kỷ cương; (3) Cải cách hành chính, ứng dụng CNTT, chuyển đổi số, khắc phục tồn tại."
+  },
+  {
+    "id": "06_ND233_D005_03",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D005",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 5",
+      "khoan": "Khoản 2",
+      "quote": "2. Hiệu quả quản lý tổ chức bộ máy và viên chức theo vị trí việc làm; xây dựng môi trường làm việc chuyên nghiệp, hiện đại, minh bạch, tạo điều kiện cho viên chức phát huy năng lực; hiệu quả phối hợp công tác và xây dựng đoàn kết nội bộ; mức độ chấp hành kỷ luật, kỷ cương."
+    },
+    "question_type": "dieu_kien",
+    "question": "Nội dung về 'xây dựng môi trường làm việc chuyên nghiệp, hiện đại, minh bạch, tạo điều kiện cho viên chức phát huy năng lực' thuộc nhóm tiêu chí nào tại Điều 5?",
+    "options": [
+      "A. Khoản 1 Điều 5",
+      "B. Không nằm trong khung tiêu chí chung",
+      "C. Khoản 2 Điều 5",
+      "D. Khoản 3 Điều 5"
+    ],
+    "correct_index": 2,
+    "explanation": "Nội dung này được quy định tại khoản 2 Điều 5 về hiệu quả quản lý tổ chức bộ máy và viên chức theo vị trí việc làm."
+  },
+  {
+    "id": "06_ND233_D005_04",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D005",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 5",
+      "khoan": "Khoản 3",
+      "quote": "3. Kết quả thực hiện các giải pháp cải cách hành chính, ứng dụng công nghệ thông tin, chuyển đổi số trong hoạt động nội bộ và cung cấp dịch vụ công; mức độ thường xuyên rà soát, cải tiến các quy chế làm việc, quy trình nội bộ, bảo đảm hoạt động hiệu năng, hiệu lực; việc xây dựng và tổ chức thực hiện các biện pháp khắc phục những tồn tại, hạn chế về tổ chức, quản lý, quy trình nội bộ đã được chỉ ra qua đánh giá, kiểm tra, thanh tra, kiểm toán (nếu có)."
+    },
+    "question_type": "tinh_huong",
+    "question": "Sau đợt thanh tra, Trường THPT công lập M được chỉ ra một số tồn tại về quy trình quản lý nội bộ. Việc trường M xây dựng và thực hiện biện pháp khắc phục các tồn tại này được chấm điểm trong nội dung nào?",
+    "options": [
+      "A. Khung tiêu chí kết quả thực hiện nhiệm vụ (Điều 6)",
+      "B. Khung tiêu chí chung đối với đơn vị sự nghiệp công lập (khoản 3 Điều 5)",
+      "C. Không được tính vào điểm đánh giá đơn vị",
+      "D. Chỉ tính vào điểm cá nhân của kế toán trường"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 3 Điều 5 quy định việc xây dựng và tổ chức thực hiện các biện pháp khắc phục những tồn tại, hạn chế đã được chỉ ra qua đánh giá, kiểm tra, thanh tra, kiểm toán nằm trong Khung tiêu chí chung."
+  },
+  {
+    "id": "06_ND233_D005_05",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D005",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 5",
+      "khoan": "",
+      "quote": "Khung tiêu chí chung được chấm tối đa là 30 điểm (trong thang điểm 100)"
+    },
+    "question_type": "phu_dinh",
+    "question": "Nội dung nào sau đây KHÔNG thuộc Khung tiêu chí chung đối với đơn vị sự nghiệp công lập tại Điều 5?",
+    "options": [
+      "A. Kết quả thực hiện giải pháp cải cách hành chính, ứng dụng CNTT, chuyển đổi số",
+      "B. Việc chấp hành đường lối, chủ trương của Đảng, chính sách, pháp luật của Nhà nước",
+      "C. Mức độ hoàn thành các mục tiêu, nhiệm vụ theo chương trình, kế hoạch công tác hằng năm",
+      "D. Hiệu quả quản lý tổ chức bộ máy và viên chức theo vị trí việc làm"
+    ],
+    "correct_index": 2,
+    "explanation": "Mức độ hoàn thành các mục tiêu, nhiệm vụ theo chương trình, kế hoạch công tác hằng năm thuộc Khung tiêu chí kết quả thực hiện nhiệm vụ (Điều 6), không phải Khung tiêu chí chung (Điều 5)."
+  },
+  {
+    "id": "06_ND233_D006_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D006",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 6",
+      "khoan": "",
+      "quote": "Khung tiêu chí kết quả thực hiện nhiệm vụ được chấm tối đa là 70 điểm (trong thang điểm 100), bao gồm các tiêu chí sau:"
+    },
+    "question_type": "thoi_han",
+    "question": "Khung tiêu chí kết quả thực hiện nhiệm vụ đối với đơn vị sự nghiệp công lập tại Điều 6 được chấm tối đa bao nhiêu điểm trong thang điểm 100?",
+    "options": [
+      "A. 80 điểm",
+      "B. 60 điểm",
+      "C. 70 điểm",
+      "D. 50 điểm"
+    ],
+    "correct_index": 2,
+    "explanation": "Điều 6 quy định Khung tiêu chí kết quả thực hiện nhiệm vụ được chấm tối đa là 70 điểm (trong thang điểm 100)."
+  },
+  {
+    "id": "06_ND233_D006_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D006",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 6",
+      "khoan": "Khoản 1–4",
+      "quote": "1. Tiêu chí về kết quả thực hiện chức năng, nhiệm vụ được giao ... 2. Tiêu chí về chất lượng sản phẩm, dịch vụ ... 3. Tiêu chí về hiệu quả sử dụng nguồn lực ... 4. Tiêu chí về đổi mới và phát triển"
+    },
+    "question_type": "ghi_nho",
+    "question": "Khung tiêu chí kết quả thực hiện nhiệm vụ đối với đơn vị sự nghiệp công lập tại Điều 6 gồm những nhóm tiêu chí nào?",
+    "options": [
+      "A. Chỉ gồm Kết quả thực hiện nhiệm vụ và Mức độ hài lòng của người dân",
+      "B. Kết quả thực hiện chức năng, nhiệm vụ; Chất lượng sản phẩm, dịch vụ; Hiệu quả sử dụng nguồn lực; Đổi mới và phát triển",
+      "C. Kỷ luật lao động; Đào tạo bồi dưỡng; Thi đua khen thưởng",
+      "D. Chỉ gồm Doanh thu tài chính và Số lượng biên chế tiết kiệm được"
+    ],
+    "correct_index": 1,
+    "explanation": "Điều 6 quy định 4 nhóm tiêu chí: (1) Kết quả thực hiện chức năng, nhiệm vụ được giao; (2) Chất lượng sản phẩm, dịch vụ; (3) Hiệu quả sử dụng nguồn lực; (4) Đổi mới và phát triển."
+  },
+  {
+    "id": "06_ND233_D006_03",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D006",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 6",
+      "khoan": "Khoản 3",
+      "quote": "3. Tiêu chí về hiệu quả sử dụng nguồn lực: a) Hiệu quả quản lý, sử dụng ngân sách nhà nước và các nguồn lực hợp pháp khác được giao; b) Hiệu quả sử dụng cơ sở vật chất, trang thiết bị; c) Hiệu quả sử dụng nguồn nhân lực."
+    },
+    "question_type": "phu_dinh",
+    "question": "Yếu tố nào sau đây KHÔNG nằm trong nhóm 'Tiêu chí về hiệu quả sử dụng nguồn lực' tại khoản 3 Điều 6?",
+    "options": [
+      "A. Hiệu quả sử dụng cơ sở vật chất, trang thiết bị",
+      "B. Hiệu quả quản lý, sử dụng ngân sách nhà nước và các nguồn lực hợp pháp khác được giao",
+      "C. Mức độ hài lòng của đối tượng thụ hưởng sản phẩm, dịch vụ",
+      "D. Hiệu quả sử dụng nguồn nhân lực"
+    ],
+    "correct_index": 2,
+    "explanation": "Mức độ hài lòng của đối tượng thụ hưởng sản phẩm, dịch vụ thuộc khoản 2 (Tiêu chí về chất lượng sản phẩm, dịch vụ)."
+  },
+  {
+    "id": "06_ND233_D006_04",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D006",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 6",
+      "khoan": "Khoản 4",
+      "quote": "c) Các sáng kiến, giải pháp đổi mới quản lý hoặc chuyên môn được áp dụng và mang lại hiệu quả trong hoạt động của đơn vị."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo điểm c khoản 4 Điều 6, để các sáng kiến, giải pháp đổi mới quản lý hoặc chuyên môn được tính vào tiêu chí 'đổi mới và phát triển' của đơn vị thì cần điều kiện gì?",
+    "options": [
+      "A. Phải được đăng tải trên tạp chí khoa học quốc tế",
+      "B. Phải đạt giải thưởng cấp quốc gia",
+      "C. Chỉ cần được viết thành văn bản đề xuất",
+      "D. Phải được áp dụng và mang lại hiệu quả trong hoạt động của đơn vị"
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm c khoản 4 Điều 6 quy định các sáng kiến, giải pháp đổi mới quản lý hoặc chuyên môn được áp dụng và mang lại hiệu quả trong hoạt động của đơn vị."
+  },
+  {
+    "id": "06_ND233_D007_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D007",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 7",
+      "khoan": "Khoản 2, 3, 4",
+      "quote": "2. Hoàn thành tốt nhiệm vụ: Đạt từ 70 đến dưới 90 điểm, đồng thời hoàn thành 100% các nhiệm vụ được giao, đúng thời hạn, bảo đảm chất lượng, hiệu quả. 3. Hoàn thành nhiệm vụ: Đạt từ 50 đến dưới 70 điểm, đồng thời hoàn thành 100% các nhiệm vụ được giao, số nhiệm vụ chưa bảo đảm tiến độ không vượt quá 20%."
+    },
+    "question_type": "thoi_han",
+    "question": "Đơn vị sự nghiệp công lập được xếp loại 'Hoàn thành nhiệm vụ' khi đạt khung điểm nào và tỷ lệ nhiệm vụ chưa bảo đảm tiến độ tối đa là bao nhiêu?",
+    "options": [
+      "A. Đạt từ 60 đến dưới 75 điểm, hoàn thành ít nhất 80% nhiệm vụ được giao",
+      "B. Đạt từ 50 đến dưới 70 điểm, hoàn thành 100% nhiệm vụ được giao, số nhiệm vụ chưa bảo đảm tiến độ không vượt quá 20%",
+      "C. Đạt từ 40 đến dưới 60 điểm, hoàn thành 100% nhiệm vụ",
+      "D. Đạt từ 50 đến dưới 70 điểm, số nhiệm vụ chưa bảo đảm tiến độ không vượt quá 30%"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 3 Điều 7 quy định mức Hoàn thành nhiệm vụ là đạt từ 50 đến dưới 70 điểm, đồng thời hoàn thành 100% các nhiệm vụ được giao, số nhiệm vụ chưa bảo đảm tiến độ không vượt quá 20%."
+  },
+  {
+    "id": "06_ND233_D007_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D007",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 7",
+      "khoan": "Khoản 4",
+      "quote": "4. Không hoàn thành nhiệm vụ: Có tổng điểm đánh giá dưới 50 điểm hoặc thuộc một trong các trường hợp sau: a) Bị cấp có thẩm quyền kết luận có sai phạm trong công tác cán bộ, mất đoàn kết nội bộ, bè phái, chạy chức, chạy quyền; b) Hoàn thành dưới 70% nhiệm vụ theo chương trình, kế hoạch trong năm."
+    },
+    "question_type": "dieu_kien",
+    "question": "Trường hợp nào sau đây khiến đơn vị sự nghiệp công lập bị xếp loại 'Không hoàn thành nhiệm vụ' theo khoản 4 Điều 7?",
+    "options": [
+      "A. Có tổng điểm đánh giá là 65 điểm và hoàn thành 100% nhiệm vụ",
+      "B. Có tổng điểm đánh giá dưới 50 điểm hoặc hoàn thành dưới 70% nhiệm vụ theo chương trình, kế hoạch trong năm",
+      "C. Có tổng điểm đánh giá là 80 điểm",
+      "D. Có 10% nhiệm vụ chậm tiến độ nhưng đạt 75 điểm"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 4 Điều 7 quy định đơn vị bị xếp loại Không hoàn thành nhiệm vụ khi tổng điểm dưới 50 điểm, hoặc bị kết luận sai phạm công tác cán bộ/mất đoàn kết nội bộ, hoặc hoàn thành dưới 70% nhiệm vụ theo kế hoạch năm."
+  },
+  {
+    "id": "06_ND233_D007_03",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D007",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 7",
+      "khoan": "Khoản 7",
+      "quote": "a) Tỷ lệ đơn vị sự nghiệp công lập được xếp loại “Hoàn thành xuất sắc nhiệm vụ” không vượt quá 20% trong tổng số đơn vị được xếp loại “Hoàn thành tốt nhiệm vụ” trong phạm vi quản lý của cấp có thẩm quyền công nhận đánh giá, xếp loại chất lượng."
+    },
+    "question_type": "thoi_han",
+    "question": "Theo quy định chung tại điểm a khoản 7 Điều 7, tỷ lệ đơn vị sự nghiệp công lập được xếp loại 'Hoàn thành xuất sắc nhiệm vụ' không vượt quá bao nhiêu phần trăm?",
+    "options": [
+      "A. 15% tổng số đơn vị trực thuộc",
+      "B. 30% trong tổng số đơn vị được xếp loại 'Hoàn thành tốt nhiệm vụ'",
+      "C. 25% tổng số đơn vị được đánh giá",
+      "D. 20% trong tổng số đơn vị được xếp loại 'Hoàn thành tốt nhiệm vụ'"
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm a khoản 7 Điều 7 quy định tỷ lệ đơn vị xếp loại Hoàn thành xuất sắc nhiệm vụ không vượt quá 20% trong tổng số đơn vị được xếp loại Hoàn thành tốt nhiệm vụ."
+  },
+  {
+    "id": "06_ND233_D007_04",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D007",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 7",
+      "khoan": "Khoản 7",
+      "quote": "b) Trường hợp đơn vị sự nghiệp công lập có thành tích xuất sắc, nổi trội, tạo sự chuyển biến tích cực, hoàn thành vượt kế hoạch các công việc được giao, mang lại giá trị, hiệu quả thiết thực thì cấp có thẩm quyền quyết định tỷ lệ đơn vị hoàn thành xuất sắc nhiệm vụ cao hơn quy định tại điểm a khoản này nhưng không vượt quá 25% tổng số đơn vị được xếp loại “Hoàn thành tốt nhiệm vụ”."
+    },
+    "question_type": "thoi_han",
+    "question": "Trong trường hợp có thành tích xuất sắc, nổi trội, tạo chuyển biến tích cực, cấp có thẩm quyền có thể quyết định tỷ lệ đơn vị 'Hoàn thành xuất sắc nhiệm vụ' tối đa không vượt quá bao nhiêu?",
+    "options": [
+      "A. Không vượt quá 25% tổng số đơn vị được xếp loại 'Hoàn thành tốt nhiệm vụ'",
+      "B. Không vượt quá 30% tổng số đơn vị được xếp loại 'Hoàn thành tốt nhiệm vụ'",
+      "C. Không giới hạn tỷ lệ",
+      "D. Không vượt quá 22%"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm b khoản 7 Điều 7 quy định cấp có thẩm quyền quyết định tỷ lệ cao hơn nhưng không vượt quá 25% tổng số đơn vị được xếp loại Hoàn thành tốt nhiệm vụ."
+  },
+  {
+    "id": "06_ND233_D007_05",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D007",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 7",
+      "khoan": "Khoản 7",
+      "quote": "c) Trường hợp đơn vị có dưới 05 đơn vị sự nghiệp công lập trực thuộc thì có tối đa 01 đơn vị được xếp loại “Hoàn thành xuất sắc nhiệm vụ”."
+    },
+    "question_type": "tinh_huong",
+    "question": "Một cơ quan quản lý có tất cả 04 đơn vị sự nghiệp công lập trực thuộc và cả 4 đơn vị đều đạt trên 90 điểm. Theo điểm c khoản 7 Điều 7, có tối đa bao nhiêu đơn vị được xếp loại 'Hoàn thành xuất sắc nhiệm vụ'?",
+    "options": [
+      "A. Cả 04 đơn vị",
+      "B. 0 đơn vị (vì 20% của 4 nhỏ hơn 1)",
+      "C. Tối đa 01 đơn vị",
+      "D. Tối đa 02 đơn vị"
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm c khoản 7 Điều 7 quy định trường hợp đơn vị có dưới 05 đơn vị sự nghiệp công lập trực thuộc thì có tối đa 01 đơn vị được xếp loại Hoàn thành xuất sắc nhiệm vụ."
+  },
+  {
+    "id": "06_ND233_D008_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D008",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 8",
+      "khoan": "Khoản 1, 2, 7",
+      "quote": "1. Bộ trưởng, Thủ trưởng cơ quan ngang bộ công nhận kết quả đánh giá, xếp loại chất lượng đối với đơn vị sự nghiệp công lập thuộc bộ. 2. Chủ tịch Ủy ban nhân dân cấp tỉnh công nhận kết quả đánh giá, xếp loại chất lượng đối với đơn vị sự nghiệp công lập thuộc Ủy ban nhân dân cấp tỉnh. ... 7. Chủ tịch Ủy ban nhân dân cấp xã công nhận kết quả đánh giá, xếp loại chất lượng đối với đơn vị sự nghiệp công lập thuộc Ủy ban nhân dân cấp xã."
+    },
+    "question_type": "tham_quyen",
+    "question": "Ai có thẩm quyền công nhận kết quả đánh giá, xếp loại chất lượng đối với đơn vị sự nghiệp công lập thuộc Ủy ban nhân dân cấp xã?",
+    "options": [
+      "A. Giám đốc Sở Giáo dục và Đào tạo",
+      "B. Chủ tịch Ủy ban nhân dân cấp xã",
+      "C. Chủ tịch Ủy ban nhân dân cấp tỉnh",
+      "D. Giám đốc Sở Nội vụ"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 7 Điều 8 quy định Chủ tịch Ủy ban nhân dân cấp xã công nhận kết quả đánh giá, xếp loại chất lượng đối với đơn vị sự nghiệp công lập thuộc Ủy ban nhân dân cấp xã."
+  },
+  {
+    "id": "06_ND233_D008_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D008",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 8",
+      "khoan": "Khoản 5",
+      "quote": "5. Người đứng đầu cơ quan chuyên môn và tổ chức hành chính khác thuộc Ủy ban nhân dân cấp tỉnh công nhận kết quả đánh giá, xếp loại chất lượng đối với đơn vị sự nghiệp công lập thuộc cơ quan chuyên môn thuộc Ủy ban nhân dân cấp tỉnh, đơn vị sự nghiệp công lập thuộc tổ chức hành chính khác thuộc Ủy ban nhân dân cấp tỉnh."
+    },
+    "question_type": "tinh_huong",
+    "question": "Trường THPT công lập X là đơn vị sự nghiệp công lập trực thuộc Sở Giáo dục và Đào tạo (cơ quan chuyên môn thuộc UBND cấp tỉnh). Ai là người có thẩm quyền công nhận kết quả đánh giá, xếp loại chất lượng của Trường THPT X?",
+    "options": [
+      "A. Chủ tịch Ủy ban nhân dân cấp xã nơi trường đóng trụ sở",
+      "B. Giám đốc Sở Giáo dục và Đào tạo (người đứng đầu cơ quan chuyên môn thuộc UBND cấp tỉnh)",
+      "C. Hiệu trưởng Trường THPT X tự công nhận",
+      "D. Bộ trưởng Bộ Giáo dục và Đào tạo"
+    ],
+    "correct_index": 1,
+    "explanation": "Theo khoản 5 Điều 8, người đứng đầu cơ quan chuyên môn thuộc UBND cấp tỉnh (ở đây là Giám đốc Sở GD&ĐT) công nhận kết quả đánh giá, xếp loại chất lượng đối với đơn vị sự nghiệp công lập thuộc cơ quan chuyên môn đó."
+  },
+  {
+    "id": "06_ND233_D008_03",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D008",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 8",
+      "khoan": "Khoản 8",
+      "quote": "8. Người đứng đầu đơn vị sự nghiệp công lập công nhận kết quả đánh giá, xếp loại chất lượng đối với các đơn vị cấu thành."
+    },
+    "question_type": "tham_quyen",
+    "question": "Ai có thẩm quyền công nhận kết quả đánh giá, xếp loại chất lượng đối với các đơn vị cấu thành của đơn vị sự nghiệp công lập?",
+    "options": [
+      "A. Người đứng đầu đơn vị sự nghiệp công lập",
+      "B. Bộ trưởng Bộ Nội vụ",
+      "C. Chủ tịch Ủy ban nhân dân cấp tỉnh",
+      "D. Trưởng đơn vị cấu thành tự công nhận"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 8 Điều 8 quy định người đứng đầu đơn vị sự nghiệp công lập công nhận kết quả đánh giá, xếp loại chất lượng đối với các đơn vị cấu thành."
+  },
+  {
+    "id": "06_ND233_D008_04",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D008",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 8",
+      "khoan": "Khoản 3, 4, 6",
+      "quote": "3. Chánh văn phòng bộ, người đứng đầu cục và tương đương công nhận kết quả đánh giá, xếp loại chất lượng đối với đơn vị sự nghiệp công lập thuộc Văn phòng thuộc bộ, đơn vị sự nghiệp công lập thuộc cục và tương đương."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 3 Điều 8, đối với đơn vị sự nghiệp công lập thuộc Văn phòng thuộc bộ thì ai có thẩm quyền công nhận kết quả đánh giá, xếp loại chất lượng?",
+    "options": [
+      "A. Chánh văn phòng bộ",
+      "B. Vụ trưởng Vụ Tổ chức cán bộ của bộ",
+      "C. Bộ trưởng Bộ Nội vụ",
+      "D. Bộ trưởng"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 3 Điều 8 quy định Chánh văn phòng bộ công nhận kết quả đánh giá, xếp loại chất lượng đối với đơn vị sự nghiệp công lập thuộc Văn phòng thuộc bộ."
+  },
+  {
+    "id": "06_ND233_D009_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D009",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 9",
+      "khoan": "Khoản 1",
+      "quote": "a) Việc đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập được thực hiện theo năm công tác. Thời điểm đánh giá, xếp loại chất lượng được tiến hành trước ngày 15 tháng 12 hằng năm, trường hợp đặc biệt theo quy định của cấp có thẩm quyền quản lý đơn vị sự nghiệp công lập thì hoàn thành trước ngày 15 tháng 01 năm sau."
+    },
+    "question_type": "thoi_han",
+    "question": "Theo điểm a khoản 1 Điều 9 Nghị định 233/2026/NĐ-CP, thời điểm đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập thông thường được tiến hành trước ngày nào hằng năm?",
+    "options": [
+      "A. Trước ngày 15 tháng 01 năm sau",
+      "B. Trước ngày 15 tháng 12 hằng năm",
+      "C. Trước ngày 30 tháng 11 hằng năm",
+      "D. Trước ngày 31 tháng 12 hằng năm"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm a khoản 1 Điều 9 quy định thời điểm đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập được tiến hành trước ngày 15 tháng 12 hằng năm (trường hợp đặc biệt hoàn thành trước ngày 15/01 năm sau)."
+  },
+  {
+    "id": "06_ND233_D009_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D009",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 9",
+      "khoan": "Khoản 1",
+      "quote": "Đối với đơn vị sự nghiệp công lập lĩnh vực giáo dục, thời điểm đánh giá, xếp loại được thực hiện theo quy định của Bộ Giáo dục và Đào tạo."
+    },
+    "question_type": "dieu_kien",
+    "question": "Đối với đơn vị sự nghiệp công lập lĩnh vực giáo dục, thời điểm đánh giá, xếp loại chất lượng đơn vị được thực hiện theo quy định của cơ quan nào?",
+    "options": [
+      "A. Bộ Giáo dục và Đào tạo",
+      "B. Bộ Nội vụ",
+      "C. Tổng Liên đoàn Lao động Việt Nam",
+      "D. Ủy ban nhân dân cấp xã"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm a khoản 1 Điều 9 quy định đối với đơn vị sự nghiệp công lập lĩnh vực giáo dục, thời điểm đánh giá, xếp loại được thực hiện theo quy định của Bộ Giáo dục và Đào tạo."
+  },
+  {
+    "id": "06_ND233_D009_03",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D009",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 9",
+      "khoan": "Khoản 1",
+      "quote": "Việc đánh giá, xếp loại chất lượng đơn vị cấu thành của đơn vị sự nghiệp công lập được thực hiện trước khi đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập."
+    },
+    "question_type": "ghi_nho",
+    "question": "Trình tự thời gian giữa việc đánh giá đơn vị cấu thành và đánh giá đơn vị sự nghiệp công lập được quy định như thế nào?",
+    "options": [
+      "A. Không cần đánh giá đơn vị cấu thành nếu đã đánh giá đơn vị chủ quản",
+      "B. Đánh giá, xếp loại chất lượng đơn vị cấu thành trước khi đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "C. Đánh giá đơn vị sự nghiệp công lập trước, sau đó mới đánh giá đơn vị cấu thành",
+      "D. Bắt buộc tiến hành trong cùng một ngày"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm a khoản 1 Điều 9 quy định việc đánh giá, xếp loại chất lượng đơn vị cấu thành được thực hiện trước khi đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập."
+  },
+  {
+    "id": "06_ND233_D009_04",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D009",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 9",
+      "khoan": "Khoản 1",
+      "quote": "Đối với những đơn vị sự nghiệp công lập mới thành lập thì đánh giá, xếp loại chất lượng trên cơ sở kết quả thực hiện chức năng, nhiệm vụ từ thời điểm thành lập đến thời điểm đánh giá, xếp loại;"
+    },
+    "question_type": "tinh_huong",
+    "question": "Trường Mầm non công lập Y mới được thành lập và đi vào hoạt động từ tháng 9 của năm đánh giá. Việc đánh giá, xếp loại chất lượng đơn vị đối với Trường Mầm non Y được thực hiện ra sao?",
+    "options": [
+      "A. Không đánh giá trong năm đó vì chưa hoạt động đủ 12 tháng",
+      "B. Đánh giá, xếp loại chất lượng trên cơ sở kết quả thực hiện chức năng, nhiệm vụ từ thời điểm thành lập đến thời điểm đánh giá, xếp loại",
+      "C. Cộng dồn với kết quả của một trường lân cận",
+      "D. Mặc định xếp loại Hoàn thành nhiệm vụ"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm b khoản 1 Điều 9 quy định đối với đơn vị sự nghiệp công lập mới thành lập thì đánh giá, xếp loại chất lượng trên cơ sở kết quả thực hiện chức năng, nhiệm vụ từ thời điểm thành lập đến thời điểm đánh giá, xếp loại."
+  },
+  {
+    "id": "06_ND233_D009_05",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D009",
+    "source_ref": {
+      "chuong": "Chương II: Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "dieu": "Điều 9",
+      "khoan": "Khoản 2",
+      "quote": "c) Trường hợp có đơn, thư khiếu nại, tố cáo, phản ánh tiêu cực hoặc dấu hiệu mất đoàn kết nội bộ, người có thẩm quyền công nhận xếp loại chất lượng chỉ đạo kiểm tra, xác minh trước khi quyết định xếp loại."
+    },
+    "question_type": "dieu_kien",
+    "question": "Khi có đơn, thư khiếu nại, tố cáo, phản ánh tiêu cực hoặc dấu hiệu mất đoàn kết nội bộ tại đơn vị sự nghiệp công lập, người có thẩm quyền công nhận xếp loại phải làm gì?",
+    "options": [
+      "A. Tự động xếp loại đơn vị ở mức Không hoàn thành nhiệm vụ ngay lập tức",
+      "B. Giao lại cho chính đơn vị bị tố cáo tự xác minh và quyết định",
+      "C. Bỏ qua đơn thư để bảo đảm đúng tiến độ công bố kết quả",
+      "D. Chỉ đạo kiểm tra, xác minh trước khi quyết định xếp loại"
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm c khoản 2 Điều 9 quy định trường hợp có đơn, thư khiếu nại, tố cáo, phản ánh tiêu cực hoặc dấu hiệu mất đoàn kết nội bộ, người có thẩm quyền công nhận xếp loại chỉ đạo kiểm tra, xác minh trước khi quyết định xếp loại."
+  },
+  {
+    "id": "06_ND233_D010_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D010",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 10",
+      "khoan": "",
+      "quote": "Khung tiêu chí chung được chấm tối đa là 30 điểm (trong thang điểm 100) theo quy định tại Phụ lục I ban hành kèm theo Nghị định này."
+    },
+    "question_type": "thoi_han",
+    "question": "Theo Điều 10 Nghị định 233/2026/NĐ-CP, Khung tiêu chí chung đối với viên chức được chấm tối đa bao nhiêu điểm trong thang điểm 100?",
+    "options": [
+      "A. 50 điểm",
+      "B. 30 điểm",
+      "C. 40 điểm",
+      "D. 20 điểm"
+    ],
+    "correct_index": 1,
+    "explanation": "Điều 10 quy định Khung tiêu chí chung đối với viên chức được chấm tối đa là 30 điểm (trong thang điểm 100)."
+  },
+  {
+    "id": "06_ND233_D010_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D010",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 10",
+      "khoan": "",
+      "quote": "Khung tiêu chí chung được chấm tối đa là 30 điểm (trong thang điểm 100) theo quy định tại Phụ lục I ban hành kèm theo Nghị định này."
+    },
+    "question_type": "ghi_nho",
+    "question": "Chi tiết Khung tiêu chí chung đối với viên chức được quy định tại phụ lục nào ban hành kèm theo Nghị định 233/2026/NĐ-CP?",
+    "options": [
+      "A. Không có phụ lục kèm theo",
+      "B. Phụ lục III",
+      "C. Phụ lục I",
+      "D. Phụ lục II"
+    ],
+    "correct_index": 2,
+    "explanation": "Điều 10 dẫn chiếu Khung tiêu chí chung được quy định tại Phụ lục I ban hành kèm theo Nghị định 233/2026/NĐ-CP."
+  },
+  {
+    "id": "06_ND233_D010_03",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D010",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 10",
+      "khoan": "",
+      "quote": "Khung tiêu chí chung được chấm tối đa là 30 điểm (trong thang điểm 100) theo quy định tại Phụ lục I ban hành kèm theo Nghị định này."
+    },
+    "question_type": "thoi_han",
+    "question": "Thang điểm tổng hợp dùng để đánh giá, xếp loại chất lượng viên chức theo Điều 10 và Điều 11 Nghị định 233/2026/NĐ-CP là thang điểm bao nhiêu?",
+    "options": [
+      "A. Thang điểm 100",
+      "B. Thang điểm 50",
+      "C. Thang điểm 120",
+      "D. Thang điểm 10"
+    ],
+    "correct_index": 0,
+    "explanation": "Điều 10 quy định chấm tối đa 30 điểm trong thang điểm 100 (cùng với tối đa 70 điểm ở Điều 11)."
+  },
+  {
+    "id": "06_ND233_D011_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D011",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 11",
+      "khoan": "Khoản 1",
+      "quote": "1. Khung tiêu chí kết quả thực hiện nhiệm vụ của viên chức được chấm tối đa là 70 điểm (trong thang điểm 100)."
+    },
+    "question_type": "thoi_han",
+    "question": "Khung tiêu chí kết quả thực hiện nhiệm vụ của viên chức theo khoản 1 Điều 11 được chấm tối đa bao nhiêu điểm?",
+    "options": [
+      "A. 50 điểm",
+      "B. 80 điểm",
+      "C. 70 điểm",
+      "D. 60 điểm"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 1 Điều 11 quy định Khung tiêu chí kết quả thực hiện nhiệm vụ của viên chức được chấm tối đa là 70 điểm (trong thang điểm 100)."
+  },
+  {
+    "id": "06_ND233_D011_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D011",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 11",
+      "khoan": "Khoản 2",
+      "quote": "2. Khung tiêu chí đánh giá kết quả thực hiện nhiệm vụ đối với viên chức không giữ chức vụ quản lý bao gồm các tiêu chí về số lượng, chất lượng và tiến độ kết quả thực hiện nhiệm vụ của viên chức,"
+    },
+    "question_type": "ghi_nho",
+    "question": "Khung tiêu chí đánh giá kết quả thực hiện nhiệm vụ đối với viên chức không giữ chức vụ quản lý gồm 3 tiêu chí nào?",
+    "options": [
+      "A. Số lượng, chất lượng và tiến độ kết quả thực hiện nhiệm vụ",
+      "B. Năng lực lãnh đạo, đoàn kết nội bộ và tổ chức triển khai",
+      "C. Bằng cấp, thâm niên và khen thưởng",
+      "D. Số giờ giảng dạy, số sáng kiến và số lần đi học bồi dưỡng"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 2 Điều 11 quy định khung tiêu chí đối với viên chức không giữ chức vụ quản lý gồm các tiêu chí về số lượng, chất lượng và tiến độ kết quả thực hiện nhiệm vụ."
+  },
+  {
+    "id": "06_ND233_D011_03",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D011",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 11",
+      "khoan": "Khoản 3",
+      "quote": "3. Khung tiêu chí đánh giá kết quả thực hiện nhiệm vụ đối với viên chức giữ chức vụ quản lý bao gồm: a) Các tiêu chí về số lượng, chất lượng và tiến độ ... b) Tiêu chí về kết quả hoạt động của đơn vị thuộc phạm vi quản lý hoặc lĩnh vực được giao quản lý, phụ trách; c) Tiêu chí về khả năng tổ chức triển khai thực hiện nhiệm vụ; d) Tiêu chí về năng lực tập hợp, đoàn kết viên chức, người lao động thuộc thẩm quyền quản lý."
+    },
+    "question_type": "dieu_kien",
+    "question": "So với viên chức không giữ chức vụ quản lý, viên chức giữ chức vụ quản lý được đánh giá thêm các tiêu chí kết quả thực hiện nhiệm vụ nào?",
+    "options": [
+      "A. Kết quả hoạt động của đơn vị/lĩnh vực phụ trách; khả năng tổ chức triển khai thực hiện nhiệm vụ; năng lực tập hợp, đoàn kết viên chức, người lao động",
+      "B. Chỉ thêm tiêu chí về trình độ lý luận chính trị",
+      "C. Chỉ thêm tiêu chí về số lượng văn bản ban hành",
+      "D. Không có sự khác biệt nào giữa hai đối tượng"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 3 Điều 11 bổ sung 3 nhóm tiêu chí đối với viên chức giữ chức vụ quản lý tại các điểm b, c, d bên cạnh các tiêu chí về số lượng, chất lượng, tiến độ."
+  },
+  {
+    "id": "06_ND233_D011_04",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D011",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 11",
+      "khoan": "Khoản 2",
+      "quote": "b) Tiêu chí về chất lượng thể hiện mức độ đáp ứng tiêu chuẩn, mục đích, yêu cầu, hiệu quả của sản phẩm, dịch vụ;"
+    },
+    "question_type": "ghi_nho",
+    "question": "Trong khoản 2 Điều 11, 'tiêu chí về chất lượng' thể hiện điều gì?",
+    "options": [
+      "A. Khả năng sử dụng ngân sách của viên chức",
+      "B. Mức độ bảo đảm về thời gian trong quá trình thực hiện nhiệm vụ",
+      "C. Mức độ đáp ứng tiêu chuẩn, mục đích, yêu cầu, hiệu quả của sản phẩm, dịch vụ",
+      "D. Tổng số lượng sản phẩm được giao trong năm"
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm b khoản 2 Điều 11 quy định tiêu chí về chất lượng thể hiện mức độ đáp ứng tiêu chuẩn, mục đích, yêu cầu, hiệu quả của sản phẩm, dịch vụ."
+  },
+  {
+    "id": "06_ND233_D011_05",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D011",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 11",
+      "khoan": "Khoản 2",
+      "quote": "c) Tiêu chí về tiến độ thể hiện mức độ bảo đảm về thời gian trong quá trình thực hiện nhiệm vụ."
+    },
+    "question_type": "phu_dinh",
+    "question": "Tiêu chí nào sau đây KHÔNG thuộc khung tiêu chí kết quả thực hiện nhiệm vụ của viên chức không giữ chức vụ quản lý tại khoản 2 Điều 11?",
+    "options": [
+      "A. Tiêu chí về số lượng",
+      "B. Tiêu chí về chất lượng",
+      "C. Tiêu chí về tiến độ",
+      "D. Tiêu chí về năng lực tập hợp, đoàn kết viên chức thuộc thẩm quyền quản lý"
+    ],
+    "correct_index": 3,
+    "explanation": "Tiêu chí về năng lực tập hợp, đoàn kết viên chức thuộc thẩm quyền quản lý chỉ áp dụng cho viên chức giữ chức vụ quản lý (điểm d khoản 3 Điều 11)."
+  },
+  {
+    "id": "06_ND233_D012_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D012",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 12",
+      "khoan": "Khoản 1, 2, 3, 4",
+      "quote": "1. Hoàn thành xuất sắc nhiệm vụ: Đạt từ 90 điểm trở lên. 2. Hoàn thành tốt nhiệm vụ: Đạt từ 70 điểm đến dưới 90 điểm. 3. Hoàn thành nhiệm vụ: Đạt từ 50 điểm đến dưới 70 điểm."
+    },
+    "question_type": "thoi_han",
+    "question": "Theo Điều 12 Nghị định 233/2026/NĐ-CP, mức điểm để viên chức được xếp loại 'Hoàn thành xuất sắc nhiệm vụ' và 'Hoàn thành tốt nhiệm vụ' lần lượt là bao nhiêu?",
+    "options": [
+      "A. Từ 90 điểm trở lên và từ 70 đến dưới 90 điểm",
+      "B. Từ 85 điểm trở lên và từ 65 đến dưới 85 điểm",
+      "C. Từ 95 điểm trở lên và từ 80 đến dưới 95 điểm",
+      "D. Từ 80 điểm trở lên và từ 60 đến dưới 80 điểm"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 1 và khoản 2 Điều 12 quy định Hoàn thành xuất sắc nhiệm vụ đạt từ 90 điểm trở lên; Hoàn thành tốt nhiệm vụ đạt từ 70 điểm đến dưới 90 điểm."
+  },
+  {
+    "id": "06_ND233_D012_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D012",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 12",
+      "khoan": "Khoản 4",
+      "quote": "c) Có hành vi vi phạm liên quan đến thực hiện nhiệm vụ bị kỷ luật bằng hình thức từ khiển trách trở lên trong năm đánh giá;"
+    },
+    "question_type": "tinh_huong",
+    "question": "Giáo viên A đạt tổng điểm theo dõi, đánh giá cả năm là 82 điểm, nhưng trong năm đánh giá có hành vi vi phạm liên quan đến thực hiện nhiệm vụ và bị kỷ luật bằng hình thức Khiển trách. Giáo viên A được xếp loại chất lượng ở mức nào?",
+    "options": [
+      "A. Không thực hiện xếp loại trong năm đó",
+      "B. Không hoàn thành nhiệm vụ",
+      "C. Hoàn thành tốt nhiệm vụ (vì đạt 82 điểm)",
+      "D. Hoàn thành nhiệm vụ (hạ 1 bậc)"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm c khoản 4 Điều 12 quy định viên chức có hành vi vi phạm liên quan đến thực hiện nhiệm vụ bị kỷ luật bằng hình thức từ khiển trách trở lên trong năm đánh giá thì xếp loại Không hoàn thành nhiệm vụ."
+  },
+  {
+    "id": "06_ND233_D012_03",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D012",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 12",
+      "khoan": "Khoản 6",
+      "quote": "a) Tỷ lệ viên chức xếp loại “Hoàn thành xuất sắc nhiệm vụ” không vượt quá 20% tổng số viên chức được xếp loại “Hoàn thành tốt nhiệm vụ” trong phạm vi cùng một cơ quan, đơn vị và trong từng nhóm viên chức có nhiệm vụ tương đồng."
+    },
+    "question_type": "thoi_han",
+    "question": "Theo quy định chung tại điểm a khoản 6 Điều 12, tỷ lệ viên chức xếp loại 'Hoàn thành xuất sắc nhiệm vụ' không vượt quá bao nhiêu phần trăm?",
+    "options": [
+      "A. 20% tổng số viên chức được xếp loại 'Hoàn thành tốt nhiệm vụ'",
+      "B. 15% tổng số viên chức của đơn vị",
+      "C. 25% tổng số viên chức của đơn vị",
+      "D. 30% tổng số viên chức được xếp loại 'Hoàn thành tốt nhiệm vụ'"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm a khoản 6 Điều 12 quy định tỷ lệ viên chức xếp loại Hoàn thành xuất sắc nhiệm vụ không vượt quá 20% tổng số viên chức được xếp loại Hoàn thành tốt nhiệm vụ (hoặc tối đa 25% nếu đơn vị được công nhận Hoàn thành xuất sắc nhiệm vụ)."
+  },
+  {
+    "id": "06_ND233_D012_04",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D012",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 12",
+      "khoan": "Khoản 7",
+      "quote": "7. Mức xếp loại chất lượng của người đứng đầu không cao hơn mức xếp loại chất lượng của đơn vị."
+    },
+    "question_type": "dieu_kien",
+    "question": "Mối quan hệ giữa mức xếp loại chất lượng của người đứng đầu đơn vị sự nghiệp công lập và mức xếp loại của đơn vị được quy định như thế nào tại khoản 7 Điều 12?",
+    "options": [
+      "A. Mức xếp loại chất lượng của người đứng đầu không cao hơn mức xếp loại chất lượng của đơn vị",
+      "B. Người đứng đầu luôn thấp hơn đơn vị 01 bậc",
+      "C. Độc lập hoàn toàn, người đứng đầu có thể cao hơn đơn vị",
+      "D. Đơn vị luôn lấy mức xếp loại của người đứng đầu làm mức chung"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 7 Điều 12 quy định mức xếp loại chất lượng của người đứng đầu không cao hơn mức xếp loại chất lượng của đơn vị."
+  },
+  {
+    "id": "06_ND233_D012_05",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D012",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 12",
+      "khoan": "Khoản 5",
+      "quote": "Việc xác định số điểm đối với từng tiêu chí quy định tại Điều 10 và Điều 11 Nghị định này thực hiện theo quy chế đánh giá của đơn vị do người đứng đầu đơn vị sự nghiệp công lập ban hành."
+    },
+    "question_type": "tham_quyen",
+    "question": "Ai là người ban hành quy chế đánh giá của đơn vị để xác định số điểm cụ thể đối với từng tiêu chí của viên chức?",
+    "options": [
+      "A. Bộ trưởng Bộ Nội vụ",
+      "B. Tập thể viên chức bỏ phiếu ban hành",
+      "C. Người đứng đầu đơn vị sự nghiệp công lập",
+      "D. Chủ tịch Công đoàn cơ sở"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 5 Điều 12 quy định việc xác định số điểm đối với từng tiêu chí tại Điều 10 và Điều 11 thực hiện theo quy chế đánh giá của đơn vị do người đứng đầu đơn vị sự nghiệp công lập ban hành."
+  },
+  {
+    "id": "06_ND233_D013_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D013",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 13",
+      "khoan": "Khoản 2, 3",
+      "quote": "2. a) Người đứng đầu cơ quan quản lý đơn vị sự nghiệp công lập theo dõi, đánh giá đối với người đứng đầu đơn vị sự nghiệp công lập thuộc phạm vi quản lý. ... 3. a) Người đứng đầu cơ quan quản lý đơn vị sự nghiệp công lập xếp loại chất lượng đối với viên chức quy định tại điểm a khoản 2 Điều này."
+    },
+    "question_type": "tham_quyen",
+    "question": "Ai có thẩm quyền theo dõi, đánh giá và xếp loại chất lượng đối với người đứng đầu đơn vị sự nghiệp công lập (ví dụ: Hiệu trưởng trường công lập)?",
+    "options": [
+      "A. Cấp phó của người đứng đầu đơn vị sự nghiệp công lập",
+      "B. Hội đồng trường tự xếp loại cho Hiệu trưởng",
+      "C. Chủ tịch Công đoàn cơ sở",
+      "D. Người đứng đầu cơ quan quản lý đơn vị sự nghiệp công lập"
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm a khoản 2 và điểm a khoản 3 Điều 13 quy định người đứng đầu cơ quan quản lý đơn vị sự nghiệp công lập theo dõi, đánh giá và xếp loại chất lượng đối với người đứng đầu đơn vị sự nghiệp công lập thuộc phạm vi quản lý."
+  },
+  {
+    "id": "06_ND233_D013_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D013",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 13",
+      "khoan": "Khoản 2, 3",
+      "quote": "2. c) Người đứng đầu đơn vị cấu thành theo dõi, đánh giá đối với cấp phó của mình và viên chức thuộc phạm vi sử dụng. 3. b) Người đứng đầu đơn vị sự nghiệp công lập xếp loại chất lượng đối với viên chức quy định tại điểm b và điểm c khoản 2 Điều này."
+    },
+    "question_type": "tinh_huong",
+    "question": "Tại một trường đại học công lập có các khoa/trường trực thuộc (đơn vị cấu thành), ai là người trực tiếp theo dõi, đánh giá giảng viên trong khoa và ai là người quyết định xếp loại chất lượng cuối năm cho giảng viên đó?",
+    "options": [
+      "A. Trưởng khoa theo dõi, đánh giá; Hiệu trưởng trường đại học xếp loại chất lượng",
+      "B. Bộ trưởng Bộ Giáo dục và Đào tạo xếp loại chất lượng",
+      "C. Trưởng khoa thực hiện cả việc theo dõi và quyết định xếp loại cuối năm",
+      "D. Hiệu trưởng trực tiếp làm cả hai khâu theo dõi hằng tháng và xếp loại"
+    ],
+    "correct_index": 0,
+    "explanation": "Theo điểm c khoản 2 và điểm b khoản 3 Điều 13, người đứng đầu đơn vị cấu thành theo dõi, đánh giá đối với viên chức thuộc phạm vi sử dụng; người đứng đầu đơn vị sự nghiệp công lập xếp loại chất lượng đối với các viên chức này."
+  },
+  {
+    "id": "06_ND233_D013_03",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D013",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 13",
+      "khoan": "Khoản 1",
+      "quote": "1. Căn cứ chức năng, nhiệm vụ của cơ quan, tổ chức, đơn vị, kế hoạch công tác (tháng, quý, năm) và nhiệm vụ được cấp có thẩm quyền giao, người đứng đầu đơn vị trực tiếp sử dụng viên chức phân công, giao nhiệm vụ cho viên chức thuộc phạm vi quản lý, bảo đảm nguyên tắc có số lượng, chất lượng, tiến độ cụ thể và phù hợp với vị trí việc làm."
+    },
+    "question_type": "dieu_kien",
+    "question": "Khi phân công, giao nhiệm vụ cho viên chức, người đứng đầu đơn vị trực tiếp sử dụng viên chức phải bảo đảm nguyên tắc nào?",
+    "options": [
+      "A. Giao đều nhiệm vụ như nhau không phân biệt vị trí việc làm",
+      "B. Giao nhiệm vụ chung chung để viên chức tự lựa chọn",
+      "C. Bảo đảm có số lượng, chất lượng, tiến độ cụ thể và phù hợp với vị trí việc làm",
+      "D. Chỉ giao nhiệm vụ theo năm, không giao theo tháng, quý"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 1 Điều 13 quy định việc phân công, giao nhiệm vụ phải bảo đảm nguyên tắc có số lượng, chất lượng, tiến độ cụ thể và phù hợp với vị trí việc làm."
+  },
+  {
+    "id": "06_ND233_D014_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D014",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 14",
+      "khoan": "Khoản 1",
+      "quote": "1. Viên chức có thời gian làm việc trong năm chưa đủ 06 tháng không xếp loại chất lượng, trừ trường hợp quy định tại khoản 2 Điều này."
+    },
+    "question_type": "thoi_han",
+    "question": "Theo khoản 1 Điều 14 Nghị định 233/2026/NĐ-CP, viên chức có thời gian làm việc trong năm chưa đủ bao nhiêu tháng thì không thực hiện xếp loại chất lượng (trừ trường hợp nghỉ ốm, nghỉ thai sản theo quy định)?",
+    "options": [
+      "A. Chưa đủ 12 tháng",
+      "B. Chưa đủ 06 tháng",
+      "C. Chưa đủ 09 tháng",
+      "D. Chưa đủ 03 tháng"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 1 Điều 14 quy định viên chức có thời gian làm việc trong năm chưa đủ 06 tháng không xếp loại chất lượng, trừ trường hợp quy định tại khoản 2 Điều này."
+  },
+  {
+    "id": "06_ND233_D014_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D014",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 14",
+      "khoan": "Khoản 2",
+      "quote": "2. Viên chức nghỉ việc riêng không hưởng lương nhưng bảo đảm thời gian làm việc từ 06 tháng trở lên; nghỉ ốm hoặc nghỉ thai sản theo quy định của pháp luật về bảo hiểm xã hội thì kết quả xếp loại chất lượng trong năm là kết quả xếp loại chất lượng của thời gian làm việc thực tế của năm đó."
+    },
+    "question_type": "tinh_huong",
+    "question": "Cô giáo B nghỉ thai sản 06 tháng trong năm và có 06 tháng làm việc thực tế trong năm đó. Theo khoản 2 Điều 14, việc xếp loại chất lượng năm của cô giáo B được thực hiện thế nào?",
+    "options": [
+      "A. Kết quả xếp loại chất lượng trong năm là kết quả xếp loại chất lượng của thời gian làm việc thực tế của năm đó",
+      "B. Không xếp loại chất lượng vì thời gian làm việc thực tế chỉ vừa tròn 6 tháng",
+      "C. Mặc định xếp loại Hoàn thành nhiệm vụ",
+      "D. Chỉ được xếp loại tối đa là Hoàn thành tốt nhiệm vụ"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 2 Điều 14 quy định viên chức nghỉ ốm hoặc nghỉ thai sản theo quy định của pháp luật về BHXH thì kết quả xếp loại chất lượng trong năm là kết quả xếp loại chất lượng của thời gian làm việc thực tế của năm đó."
+  },
+  {
+    "id": "06_ND233_D014_03",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D014",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 14",
+      "khoan": "Khoản 3",
+      "quote": "Trường hợp bị xử lý kỷ luật đảng và kỷ luật hành chính về cùng một hành vi vi phạm nhưng quyết định kỷ luật đảng và quyết định kỷ luật hành chính không có hiệu lực trong cùng năm đánh giá thì chỉ tính làm căn cứ để xếp loại chất lượng ở một năm đánh giá."
+    },
+    "question_type": "dieu_kien",
+    "question": "Viên chức bị xử lý kỷ luật đảng và kỷ luật hành chính về cùng một hành vi vi phạm nhưng hai quyết định có hiệu lực ở hai năm khác nhau thì tính xếp loại chất lượng như thế nào?",
+    "options": [
+      "A. Cộng điểm trừ chia đều cho hai năm",
+      "B. Tính vào năm sau khi quyết định hành chính có hiệu lực và bỏ qua quyết định đảng",
+      "C. Xếp loại Không hoàn thành nhiệm vụ ở cả hai năm",
+      "D. Chỉ tính làm căn cứ để xếp loại chất lượng ở một năm đánh giá"
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm a khoản 3 Điều 14 quy định nếu quyết định kỷ luật đảng và hành chính về cùng một hành vi vi phạm không có hiệu lực trong cùng năm đánh giá thì chỉ tính làm căn cứ để xếp loại chất lượng ở một năm đánh giá."
+  },
+  {
+    "id": "06_ND233_D014_04",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D014",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 14",
+      "khoan": "Khoản 3",
+      "quote": "c) Trường hợp viên chức có khuyết điểm, vi phạm xảy ra ở tổ chức cũ nhưng bị xử lý kỷ luật và thi hành kỷ luật ở tổ chức mới chuyển đến thì tính vào kết quả đánh giá, xếp loại của tổ chức cũ."
+    },
+    "question_type": "tinh_huong",
+    "question": "Viên chức M có vi phạm xảy ra tại trường A, sau đó chuyển công tác sang trường B và bị xử lý kỷ luật, thi hành kỷ luật tại trường B. Kết quả kỷ luật này được tính vào kết quả đánh giá, xếp loại của tổ chức nào?",
+    "options": [
+      "A. Tính vào kết quả đánh giá, xếp loại của trường A (tổ chức cũ nơi xảy ra vi phạm)",
+      "B. Tính vào kết quả đánh giá, xếp loại của trường B (nơi thi hành kỷ luật)",
+      "C. Chia đôi trách nhiệm cho cả trường A và trường B",
+      "D. Không tính vào kết quả đánh giá của tổ chức nào"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm c khoản 3 Điều 14 quy định trường hợp viên chức có khuyết điểm, vi phạm xảy ra ở tổ chức cũ nhưng bị xử lý và thi hành kỷ luật ở tổ chức mới chuyển đến thì tính vào kết quả đánh giá, xếp loại của tổ chức cũ."
+  },
+  {
+    "id": "06_ND233_D014_05",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D014",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 14",
+      "khoan": "Khoản 3",
+      "quote": "b) Trường hợp có hành vi vi phạm và chưa có quyết định xử lý kỷ luật của cấp có thẩm quyền nhưng đã được dùng làm căn cứ để xếp loại chất lượng ở mức không hoàn thành nhiệm vụ trong năm đánh giá thì quyết định xử lý kỷ luật ban hành sau năm đánh giá đối với hành vi vi phạm đó (nếu có) không tính làm căn cứ để xếp loại chất lượng ở năm có quyết định xử lý kỷ luật."
+    },
+    "question_type": "ghi_nho",
+    "question": "Nếu hành vi vi phạm của viên chức đã được dùng làm căn cứ xếp loại 'Không hoàn thành nhiệm vụ' trong năm đánh giá (khi chưa có quyết định kỷ luật), thì khi quyết định kỷ luật được ban hành ở năm sau sẽ xử lý thế nào?",
+    "options": [
+      "A. Không tính làm căn cứ để xếp loại chất lượng ở năm có quyết định xử lý kỷ luật",
+      "B. Tiếp tục tính làm căn cứ xếp loại Không hoàn thành nhiệm vụ ở năm có quyết định kỷ luật",
+      "C. Hủy bỏ kết quả xếp loại của năm trước",
+      "D. Hạ bậc xếp loại ở năm sau xuống mức Hoàn thành nhiệm vụ"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm b khoản 3 Điều 14 quy định quyết định xử lý kỷ luật ban hành sau năm đánh giá đối với hành vi vi phạm đã dùng để xếp loại không hoàn thành nhiệm vụ ở năm trước thì không tính làm căn cứ xếp loại ở năm có quyết định kỷ luật."
+  },
+  {
+    "id": "06_ND233_D015_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D015_P1",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 15",
+      "khoan": "Khoản 1",
+      "quote": "a) Việc xếp loại chất lượng viên chức được thực hiện theo năm công tác, sau khi thực hiện đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo điểm a khoản 1 Điều 15, việc xếp loại chất lượng viên chức được thực hiện vào thời điểm nào so với việc đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập?",
+    "options": [
+      "A. Sau khi hoàn thành đánh giá chất lượng đảng viên",
+      "B. Sau khi thực hiện đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "C. Trước khi đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập",
+      "D. Độc lập, không liên quan đến thời điểm đánh giá đơn vị"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm a khoản 1 Điều 15 quy định việc xếp loại chất lượng viên chức được thực hiện theo năm công tác, sau khi thực hiện đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập."
+  },
+  {
+    "id": "06_ND233_D015_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D015_P1",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 15",
+      "khoan": "Khoản 1",
+      "quote": "Đối với viên chức chuyển công tác thì tổ chức, đơn vị mới nơi công tác tại thời điểm xếp loại chất lượng viên chức có trách nhiệm thực hiện. Tổ chức, đơn vị cũ có trách nhiệm gửi kết quả theo dõi, đánh giá hằng tháng hoặc hằng quý của viên chức tới tổ chức, đơn vị mới để làm căn cứ tính điểm trung bình, xếp loại chất lượng cuối năm."
+    },
+    "question_type": "tinh_huong",
+    "question": "Thầy giáo H chuyển công tác từ Trường THCS A sang Trường THCS B vào tháng 10 trong năm. Đến cuối năm, đơn vị nào có trách nhiệm thực hiện xếp loại chất lượng cho thầy H?",
+    "options": [
+      "A. Cả hai trường cùng ra hai quyết định xếp loại riêng biệt",
+      "B. Thầy H không được xếp loại chất lượng trong năm chuyển công tác",
+      "C. Trường THCS B (đơn vị mới nơi công tác tại thời điểm xếp loại), trên cơ sở kết hợp kết quả theo dõi từ Trường THCS A gửi sang",
+      "D. Trường THCS A (đơn vị cũ)"
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm a khoản 1 Điều 15 quy định đối với viên chức chuyển công tác thì tổ chức, đơn vị mới nơi công tác tại thời điểm xếp loại chất lượng có trách nhiệm thực hiện, dựa trên kết quả theo dõi hằng tháng/quý do đơn vị cũ gửi tới."
+  },
+  {
+    "id": "06_ND233_D015_03",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D015_P1",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 15",
+      "khoan": "Khoản 1",
+      "quote": "b) Thời điểm xếp loại chất lượng viên chức được tiến hành trước ngày 15 tháng 12 hằng năm, trước khi thực hiện việc đánh giá, xếp loại chất lượng đảng viên và tổng kết công tác bình xét thi đua, khen thưởng hằng năm của cơ quan, tổ chức, đơn vị."
+    },
+    "question_type": "thoi_han",
+    "question": "Theo điểm b khoản 1 Điều 15, thời điểm xếp loại chất lượng viên chức thông thường được tiến hành trước ngày nào hằng năm?",
+    "options": [
+      "A. Trước ngày 31 tháng 12 hằng năm",
+      "B. Trước ngày 30 tháng 11 hằng năm",
+      "C. Trước ngày 15 tháng 12 hằng năm",
+      "D. Trước ngày 15 tháng 01 năm sau"
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm b khoản 1 Điều 15 quy định thời điểm xếp loại chất lượng viên chức được tiến hành trước ngày 15 tháng 12 hằng năm (trường hợp đặc thù hoàn thành trước 15/01 năm sau; lĩnh vực giáo dục theo quy định của Bộ GD&ĐT)."
+  },
+  {
+    "id": "06_ND233_D015_04",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D015_P1",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 15",
+      "khoan": "Khoản 1",
+      "quote": "Đối với đơn vị sự nghiệp công lập lĩnh vực giáo dục, thời điểm đánh giá, xếp loại được thực hiện theo quy định của Bộ Giáo dục và Đào tạo."
+    },
+    "question_type": "tham_quyen",
+    "question": "Đối với đơn vị sự nghiệp công lập lĩnh vực giáo dục, thời điểm đánh giá, xếp loại chất lượng viên chức được thực hiện theo quy định của ai/cơ quan nào?",
+    "options": [
+      "A. Bộ Nội vụ",
+      "B. Chủ tịch Ủy ban nhân dân cấp xã",
+      "C. Bộ Giáo dục và Đào tạo",
+      "D. Hiệu trưởng từng trường tự chọn ngày"
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm b khoản 1 Điều 15 quy định đối với đơn vị sự nghiệp công lập lĩnh vực giáo dục, thời điểm đánh giá, xếp loại được thực hiện theo quy định của Bộ Giáo dục và Đào tạo."
+  },
+  {
+    "id": "06_ND233_D015_05",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D015_P1",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 15",
+      "khoan": "Khoản 1",
+      "quote": "c) Trường hợp tại thời điểm xếp loại chất lượng, viên chức vắng mặt có lý do chính đáng hoặc đang nghỉ ốm, nghỉ chế độ thai sản theo quy định của pháp luật thì việc xếp loại được thực hiện căn cứ trên kết quả theo dõi, đánh giá đối với khoảng thời gian thực tế viên chức công tác trong năm."
+    },
+    "question_type": "dieu_kien",
+    "question": "Tại thời điểm xếp loại chất lượng cuối năm, nếu viên chức vắng mặt có lý do chính đáng hoặc đang nghỉ ốm, nghỉ thai sản thì việc xếp loại được thực hiện như thế nào?",
+    "options": [
+      "A. Thực hiện xếp loại căn cứ trên kết quả theo dõi, đánh giá đối với khoảng thời gian thực tế viên chức công tác trong năm",
+      "B. Không thực hiện xếp loại đối với viên chức vắng mặt",
+      "C. Tạm hoãn xếp loại cho đến khi viên chức đi làm trở lại",
+      "D. Tự động xếp loại Hoàn thành nhiệm vụ"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm c khoản 1 Điều 15 quy định việc xếp loại được thực hiện căn cứ trên kết quả theo dõi, đánh giá đối với khoảng thời gian thực tế viên chức công tác trong năm."
+  },
+  {
+    "id": "06_ND233_D015_06",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D015_P2",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 15",
+      "khoan": "Khoản 2",
+      "quote": "c) Lấy ý kiến nhận xét, đánh giá của cấp ủy đảng đơn vị nơi viên chức công tác."
+    },
+    "question_type": "dieu_kien",
+    "question": "Trong trình tự, thủ tục xếp loại chất lượng đối với viên chức quản lý là người đứng đầu và cấp phó của người đứng đầu tại khoản 2 Điều 15, ngoài cuộc họp đơn vị, cần thực hiện bước lấy ý kiến nào?",
+    "options": [
+      "A. Lấy ý kiến của Sở Tài chính",
+      "B. Lấy ý kiến khảo sát của toàn thể nhân dân trên địa bàn xã",
+      "C. Lấy ý kiến của Ban đại diện cha mẹ học sinh",
+      "D. Lấy ý kiến nhận xét, đánh giá của cấp ủy đảng đơn vị nơi viên chức công tác"
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm c khoản 2 Điều 15 quy định trình tự xếp loại đối với viên chức quản lý (người đứng đầu và cấp phó) có bước lấy ý kiến nhận xét, đánh giá của cấp ủy đảng đơn vị nơi viên chức công tác."
+  },
+  {
+    "id": "06_ND233_D015_07",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D015_P2",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 15",
+      "khoan": "Khoản 2",
+      "quote": "Trường hợp đơn vị có đơn vị cấu thành thì thành phần bao gồm tập thể lãnh đạo đơn vị, đại diện cấp ủy đảng, các tổ chức chính trị - xã hội cùng cấp và người đứng đầu các đơn vị cấu thành; đối với đơn vị có quy mô lớn thì người đứng đầu các đơn vị cấu thành có thể tham gia ý kiến bằng văn bản."
+    },
+    "question_type": "ghi_nho",
+    "question": "Đối với đơn vị sự nghiệp công lập có đơn vị cấu thành và có quy mô lớn, người đứng đầu các đơn vị cấu thành có thể tham gia ý kiến nhận xét, đánh giá đối với lãnh đạo đơn vị bằng hình thức nào?",
+    "options": [
+      "A. Bắt buộc phải có mặt trực tiếp 100%, không chấp nhận văn bản",
+      "B. Ủy quyền cho nhân viên văn thư phát biểu thay",
+      "C. Có thể tham gia ý kiến bằng văn bản",
+      "D. Không cần tham gia ý kiến"
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm b khoản 2 Điều 15 quy định đối với đơn vị có quy mô lớn thì người đứng đầu các đơn vị cấu thành có thể tham gia ý kiến bằng văn bản."
+  },
+  {
+    "id": "06_ND233_D015_08",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D015_P2",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 15",
+      "khoan": "Khoản 2",
+      "quote": "đ) Cấp có thẩm quyền xếp loại chất lượng viên chức thông báo bằng văn bản cho viên chức về kết quả xếp loại chất lượng; quyết định hình thức công khai trong cơ quan, tổ chức, đơn vị nơi viên chức công tác, trong đó ưu tiên áp dụng hình thức công khai trên môi trường điện tử."
+    },
+    "question_type": "ghi_nho",
+    "question": "Khi công khai kết quả xếp loại chất lượng viên chức trong cơ quan, tổ chức, đơn vị, Nghị định 233/2026/NĐ-CP ưu tiên áp dụng hình thức nào?",
+    "options": [
+      "A. Đọc trực tiếp qua loa phát thanh của địa phương",
+      "B. Gửi thư bảo đảm qua bưu điện đến từng gia đình viên chức",
+      "C. Chỉ lưu nội bộ, không công khai",
+      "D. Công khai trên môi trường điện tử"
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm đ khoản 2 Điều 15 (và điểm d khoản 3 Điều 15) quy định ưu tiên áp dụng hình thức công khai trên môi trường điện tử."
+  },
+  {
+    "id": "06_ND233_D015_09",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D015_P2",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 15",
+      "khoan": "Khoản 2",
+      "quote": "Viên chức làm báo cáo tự đánh giá, mức xếp loại kết quả công tác theo chức trách, nhiệm vụ được giao theo mẫu phiếu tại Phụ lục II ban hành kèm theo Nghị định này."
+    },
+    "question_type": "ghi_nho",
+    "question": "Khi tự đánh giá, xếp loại chất lượng, viên chức sử dụng mẫu phiếu tại phụ lục nào của Nghị định 233/2026/NĐ-CP?",
+    "options": [
+      "A. Phụ lục III",
+      "B. Mẫu phiếu tự thiết kế của từng cá nhân",
+      "C. Phụ lục II",
+      "D. Phụ lục I"
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm a khoản 2 Điều 15 quy định viên chức làm báo cáo tự đánh giá, mức xếp loại kết quả công tác theo mẫu phiếu tại Phụ lục II ban hành kèm theo Nghị định."
+  },
+  {
+    "id": "06_ND233_D015_10",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D015_P3",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 15",
+      "khoan": "Khoản 3",
+      "quote": "Thành phần tham dự cuộc họp bao gồm toàn thể viên chức của đơn vị hoặc toàn thể viên chức của đơn vị cấu thành nơi viên chức công tác trong trường hợp đơn vị có đơn vị cấu thành."
+    },
+    "question_type": "dieu_kien",
+    "question": "Trong cuộc họp nhận xét, đánh giá đối với viên chức không giữ chức vụ quản lý tại đơn vị có đơn vị cấu thành, thành phần tham dự gồm những ai?",
+    "options": [
+      "A. Đại diện cấp ủy đảng và các trưởng khoa, không cần viên chức khác",
+      "B. Toàn thể viên chức của đơn vị cấu thành nơi viên chức công tác",
+      "C. Chỉ gồm Hiệu trưởng và Trưởng phòng Tổ chức cán bộ",
+      "D. Toàn thể viên chức của tất cả các đơn vị cấu thành khác trong trường"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm b khoản 3 Điều 15 quy định thành phần tham dự cuộc họp bao gồm toàn thể viên chức của đơn vị hoặc toàn thể viên chức của đơn vị cấu thành nơi viên chức công tác."
+  },
+  {
+    "id": "06_ND233_D015_11",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D015_P3",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 15",
+      "khoan": "Khoản 3",
+      "quote": "Viên chức trình bày tóm tắt báo cáo đánh giá kết quả công tác và tự nhận mức xếp loại chất lượng tại cuộc họp, các thành viên tham dự cuộc họp đóng góp ý kiến, các ý kiến phải được ghi vào biên bản và thông qua tại cuộc họp."
+    },
+    "question_type": "ghi_nho",
+    "question": "Các ý kiến đóng góp tại cuộc họp nhận xét, đánh giá viên chức phải được xử lý như thế nào?",
+    "options": [
+      "A. Gửi riêng cho người đứng đầu mà không cần thông qua tại cuộc họp",
+      "B. Chỉ ghi lại các ý kiến phê bình, bỏ qua ý kiến khen ngợi",
+      "C. Chỉ ghi nhận bằng trí nhớ của người chủ trì cuộc họp",
+      "D. Phải được ghi vào biên bản và thông qua tại cuộc họp"
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm b khoản 3 Điều 15 quy định các ý kiến đóng góp tại cuộc họp phải được ghi vào biên bản và thông qua tại cuộc họp."
+  },
+  {
+    "id": "06_ND233_D015_12",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D015_P3",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 15",
+      "khoan": "Khoản 4",
+      "quote": "4. Viên chức đã được xếp loại chất lượng nhưng sau đó phát hiện có khuyết điểm, không bảo đảm quy định về mức xếp loại hoặc thiếu trung thực làm cho kết quả không chính xác thì cấp có thẩm quyền xếp loại chất lượng tại Điều 13 Nghị định này ban hành quyết định xếp loại chất lượng mới thay thế quyết định đã ban hành trước đó."
+    },
+    "question_type": "tham_quyen",
+    "question": "Khi phát hiện viên chức đã xếp loại chất lượng có khuyết điểm hoặc thiếu trung thực làm kết quả không chính xác, ai ban hành quyết định xếp loại chất lượng mới thay thế quyết định cũ?",
+    "options": [
+      "A. Công đoàn cơ sở",
+      "B. Cấp có thẩm quyền xếp loại chất lượng tại Điều 13 Nghị định này",
+      "C. Tập thể cuộc họp đơn vị cấu thành tự ra quyết định mới",
+      "D. Thanh tra Bộ Nội vụ"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 4 Điều 15 quy định cấp có thẩm quyền xếp loại chất lượng tại Điều 13 Nghị định này ban hành quyết định xếp loại chất lượng mới thay thế quyết định đã ban hành trước đó."
+  },
+  {
+    "id": "06_ND233_D015_13",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D015_P3",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 15",
+      "khoan": "Khoản 3",
+      "quote": "d) Cấp có thẩm quyền xếp loại chất lượng viên chức thông báo bằng văn bản cho viên chức và thông báo công khai trong cơ quan, tổ chức, đơn vị nơi viên chức công tác về kết quả xếp loại chất lượng viên chức;"
+    },
+    "question_type": "phu_dinh",
+    "question": "Bước nào sau đây KHÔNG nằm trong trình tự xếp loại chất lượng đối với viên chức không giữ chức vụ quản lý tại khoản 3 Điều 15?",
+    "options": [
+      "A. Thông báo bằng văn bản cho viên chức và thông báo công khai trong cơ quan, đơn vị",
+      "B. Bắt buộc lấy ý kiến nhận xét của toàn thể học sinh và phụ huynh bằng phiếu kín",
+      "C. Viên chức làm báo cáo tự đánh giá theo mẫu phiếu tại Phụ lục II",
+      "D. Tổ chức cuộc họp tại đơn vị hoặc đơn vị cấu thành để nhận xét, đánh giá"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 3 Điều 15 không quy định bước lấy phiếu kín của học sinh và phụ huynh."
+  },
+  {
+    "id": "06_ND233_D016_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D016",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 16",
+      "khoan": "Khoản 1",
+      "quote": "1. Kết quả theo dõi, đánh giá viên chức hằng quý được sử dụng để làm căn cứ: ... d) Xác định tiền thu nhập tăng thêm, tiền thưởng từ quỹ tiền thưởng hằng năm của đơn vị (nếu có)."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo Điều 16 Nghị định 233/2026/NĐ-CP, kết quả theo dõi, đánh giá viên chức hằng quý có thể được sử dụng làm căn cứ để thực hiện việc nào sau đây?",
+    "options": [
+      "A. Đánh giá, xếp loại chất lượng đảng viên cuối năm",
+      "B. Bổ nhiệm lại chức danh lãnh đạo quản lý",
+      "C. Xét tặng danh hiệu Nhà giáo nhân dân",
+      "D. Xác định tiền thu nhập tăng thêm, tiền thưởng từ quỹ tiền thưởng hằng năm của đơn vị (nếu có)"
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm d khoản 1 Điều 16 quy định kết quả theo dõi, đánh giá hằng quý được sử dụng để xác định tiền thu nhập tăng thêm, tiền thưởng từ quỹ tiền thưởng hằng năm của đơn vị (nếu có)."
+  },
+  {
+    "id": "06_ND233_D016_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D016",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 16",
+      "khoan": "Khoản 2",
+      "quote": "2. Kết quả theo dõi, đánh giá viên chức 06 tháng được sử dụng để làm căn cứ: ... c) Xem xét bố trí, thay đổi bậc nghề nghiệp, vị trí việc làm phù hợp;"
+    },
+    "question_type": "dieu_kien",
+    "question": "Nội dung 'Xem xét bố trí, thay đổi bậc nghề nghiệp, vị trí việc làm phù hợp' là mục đích sử dụng của kết quả đánh giá nào tại Điều 16?",
+    "options": [
+      "A. Kết quả theo dõi, đánh giá hằng quý",
+      "B. Chỉ sử dụng kết quả đánh giá theo tháng",
+      "C. Không dùng kết quả đánh giá cho việc thay đổi vị trí việc làm",
+      "D. Kết quả theo dõi, đánh giá 06 tháng và kết quả xếp loại chất lượng hằng năm"
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm c khoản 2 (kết quả 06 tháng) và điểm d khoản 3 (kết quả hằng năm) Điều 16 đều quy định làm căn cứ xem xét bố trí, thay đổi bậc nghề nghiệp, vị trí việc làm phù hợp."
+  },
+  {
+    "id": "06_ND233_D016_03",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D016",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 16",
+      "khoan": "Khoản 3",
+      "quote": "3. Kết quả xếp loại chất lượng viên chức hằng năm được sử dụng để làm căn cứ: a) Đánh giá, xếp loại chất lượng đảng viên. ... c) Bố trí, sử dụng, đào tạo, bồi dưỡng, quy hoạch, bổ nhiệm, miễn nhiệm, điều động, luân chuyển, biệt phái, thi đua, khen thưởng, kỷ luật, thực hiện các chính sách khác đối với viên chức."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 3 Điều 16, kết quả xếp loại chất lượng viên chức hằng năm được sử dụng làm căn cứ cho công tác nào sau đây?",
+    "options": [
+      "A. Chỉ dùng để cấp chứng chỉ hành nghề",
+      "B. Đánh giá, xếp loại chất lượng đảng viên; quy hoạch, bổ nhiệm, miễn nhiệm, điều động, luân chuyển, biệt phái, thi đua, khen thưởng, kỷ luật",
+      "C. Chỉ dùng để xét nâng lương trước thời hạn",
+      "D. Chỉ dùng để lưu hồ sơ và không có giá trị trong công tác cán bộ"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 3 Điều 16 quy định kết quả xếp loại chất lượng viên chức hằng năm được dùng để đánh giá, xếp loại đảng viên và làm căn cứ bố trí, sử dụng, đào tạo, bồi dưỡng, quy hoạch, bổ nhiệm, miễn nhiệm, điều động, luân chuyển, biệt phái, thi đua, khen thưởng, kỷ luật..."
+  },
+  {
+    "id": "06_ND233_D016_04",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D016",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 16",
+      "khoan": "Khoản 1",
+      "quote": "1. Kết quả theo dõi, đánh giá viên chức hằng quý được sử dụng để làm căn cứ: a) Xử lý theo thẩm quyền hoặc báo cáo cấp có thẩm quyền xem xét, xử lý những vướng mắc, bất cập trong tổ chức, hoạt động của cơ quan, đơn vị; b) Phát hiện, khắc phục kịp thời những tồn tại, hạn chế trong quá trình thực hiện nhiệm vụ của viên chức; c) Đề xuất biện pháp nâng cao chất lượng thực hiện nhiệm vụ của viên chức;"
+    },
+    "question_type": "tinh_huong",
+    "question": "Thông qua kết quả theo dõi, đánh giá viên chức Quý I, Hiệu trưởng phát hiện một số giáo viên gặp vướng mắc trong việc áp dụng phần mềm sổ điểm điện tử. Việc sử dụng kết quả đánh giá Quý I để đề xuất tập huấn khắc phục kịp thời phù hợp với quy định nào?",
+    "options": [
+      "A. Điều 19 về hiệu lực thi hành",
+      "B. Khoản 3 Điều 16 về sử dụng kết quả xếp loại hằng năm",
+      "C. Khoản 1 Điều 16 về sử dụng kết quả theo dõi, đánh giá hằng quý",
+      "D. Không phù hợp vì phải chờ đến cuối năm mới được xử lý"
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm b và điểm c khoản 1 Điều 16 quy định kết quả theo dõi, đánh giá hằng quý dùng để phát hiện, khắc phục kịp thời tồn tại, hạn chế và đề xuất biện pháp nâng cao chất lượng thực hiện nhiệm vụ."
+  },
+  {
+    "id": "06_ND233_D016_05",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D016",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 16",
+      "khoan": "Khoản 1, 2, 3",
+      "quote": "Cơ quan quản lý và cơ quan sử dụng viên chức trong phạm vi thẩm quyền, sử dụng kết quả theo dõi, đánh giá, xếp loại chất lượng viên chức như sau:"
+    },
+    "question_type": "phu_dinh",
+    "question": "Mốc thời gian nào sau đây KHÔNG được tách thành khoản riêng quy định mục đích sử dụng kết quả theo dõi, đánh giá tại Điều 16?",
+    "options": [
+      "A. Kết quả theo dõi, đánh giá 06 tháng",
+      "B. Kết quả xếp loại chất lượng hằng năm",
+      "C. Kết quả theo dõi, đánh giá hằng quý",
+      "D. Kết quả đánh giá theo nhiệm kỳ 05 năm"
+    ],
+    "correct_index": 3,
+    "explanation": "Điều 16 chia làm 3 khoản: (1) hằng quý, (2) 06 tháng, (3) hằng năm; không có khoản riêng cho nhiệm kỳ 05 năm."
+  },
+  {
+    "id": "06_ND233_D017_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D017",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 17",
+      "khoan": "Khoản 1",
+      "quote": "1. Tài liệu kết quả đánh giá, xếp loại chất lượng được lưu giữ dưới dạng tài liệu điện tử và các tài liệu trên vật mang tin theo quy định của pháp luật về lưu trữ."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 1 Điều 17 Nghị định 233/2026/NĐ-CP, tài liệu kết quả đánh giá, xếp loại chất lượng viên chức được lưu giữ dưới dạng nào?",
+    "options": [
+      "A. Chỉ lưu giữ bản giấy đóng tập",
+      "B. Tiêu hủy ngay sau khi công bố kết quả",
+      "C. Chỉ lưu giữ trên máy tính cá nhân của người đứng đầu",
+      "D. Lưu giữ dưới dạng tài liệu điện tử và các tài liệu trên vật mang tin theo quy định của pháp luật về lưu trữ"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 1 Điều 17 quy định tài liệu kết quả đánh giá, xếp loại chất lượng được lưu giữ dưới dạng tài liệu điện tử và các tài liệu trên vật mang tin theo quy định của pháp luật về lưu trữ."
+  },
+  {
+    "id": "06_ND233_D017_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D017",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 17",
+      "khoan": "Khoản 2",
+      "quote": "2. Tài liệu xếp loại chất lượng viên chức, bao gồm: a) Biên bản cuộc họp xếp loại chất lượng cuối năm; b) Phiếu xếp loại chất lượng viên chức hằng năm; c) Nhận xét của cấp ủy nơi công tác (nếu có); d) Hồ sơ giải quyết kiến nghị về kết quả theo dõi, đánh giá, xếp loại chất lượng viên chức (nếu có); đ) Các văn bản khác liên quan (nếu có)."
+    },
+    "question_type": "phu_dinh",
+    "question": "Tài liệu nào sau đây KHÔNG nằm trong danh mục tài liệu xếp loại chất lượng viên chức được liệt kê tại khoản 2 Điều 17?",
+    "options": [
+      "A. Phiếu xếp loại chất lượng viên chức hằng năm",
+      "B. Nhận xét của cấp ủy nơi công tác (nếu có)",
+      "C. Biên bản cuộc họp xếp loại chất lượng cuối năm",
+      "D. Bảng kê khai tài sản, thu nhập cá nhân hằng năm"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 2 Điều 17 liệt kê: biên bản cuộc họp cuối năm, phiếu xếp loại hằng năm, nhận xét của cấp ủy (nếu có), hồ sơ giải quyết kiến nghị (nếu có) và văn bản khác liên quan."
+  },
+  {
+    "id": "06_ND233_D017_03",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D017",
+    "source_ref": {
+      "chuong": "Chương III: Khung tiêu chí đánh giá, xếp loại chất lượng viên chức",
+      "dieu": "Điều 17",
+      "khoan": "Khoản 3",
+      "quote": "3. Các tài liệu tại khoản 2 Điều này được chuyển đổi từ văn bản điện tử sang tài liệu giấy theo quy định của pháp luật về giao dịch điện tử."
+    },
+    "question_type": "dieu_kien",
+    "question": "Việc chuyển đổi các tài liệu xếp loại chất lượng viên chức từ văn bản điện tử sang tài liệu giấy phải tuân thủ quy định của pháp luật nào?",
+    "options": [
+      "A. Pháp luật về giao dịch điện tử",
+      "B. Pháp luật về đấu thầu",
+      "C. Pháp luật về báo chí",
+      "D. Pháp luật về kế toán"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 3 Điều 17 quy định các tài liệu tại khoản 2 được chuyển đổi từ văn bản điện tử sang tài liệu giấy theo quy định của pháp luật về giao dịch điện tử."
+  },
+  {
+    "id": "06_ND233_D018_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D018",
+    "source_ref": {
+      "chuong": "Chương IV: Điều khoản thi hành",
+      "dieu": "Điều 18",
+      "khoan": "Khoản 1",
+      "quote": "Thực hiện cập nhật, đồng bộ kết quả theo dõi, đánh giá và xếp loại chất lượng viên chức vào Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức chậm nhất 05 ngày sau khi có kết quả."
+    },
+    "question_type": "thoi_han",
+    "question": "Theo điểm b khoản 1 Điều 18 Nghị định 233/2026/NĐ-CP, việc cập nhật, đồng bộ kết quả theo dõi, đánh giá và xếp loại chất lượng viên chức vào Cơ sở dữ liệu quốc gia phải thực hiện chậm nhất bao nhiêu ngày sau khi có kết quả?",
+    "options": [
+      "A. Chậm nhất 03 ngày",
+      "B. Chậm nhất 05 ngày",
+      "C. Chậm nhất 15 ngày",
+      "D. Chậm nhất 10 ngày"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm b khoản 1 Điều 18 quy định cập nhật, đồng bộ kết quả vào Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức chậm nhất 05 ngày sau khi có kết quả."
+  },
+  {
+    "id": "06_ND233_D018_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D018",
+    "source_ref": {
+      "chuong": "Chương IV: Điều khoản thi hành",
+      "dieu": "Điều 18",
+      "khoan": "Khoản 3",
+      "quote": "a) Chậm nhất đến ngày 30 tháng 11 năm 2026 phải ban hành Quy chế đánh giá của đơn vị theo quy định tại Nghị định này."
+    },
+    "question_type": "thoi_han",
+    "question": "Các đơn vị sự nghiệp công lập phải ban hành Quy chế đánh giá của đơn vị theo quy định tại Nghị định 233/2026/NĐ-CP chậm nhất đến ngày nào?",
+    "options": [
+      "A. Ngày 30 tháng 11 năm 2026",
+      "B. Ngày 01 tháng 07 năm 2026",
+      "C. Ngày 31 tháng 12 năm 2026",
+      "D. Ngày 30 tháng 09 năm 2026"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm a khoản 3 Điều 18 quy định chậm nhất đến ngày 30 tháng 11 năm 2026 phải ban hành Quy chế đánh giá của đơn vị theo quy định tại Nghị định này."
+  },
+  {
+    "id": "06_ND233_D018_03",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D018",
+    "source_ref": {
+      "chuong": "Chương IV: Điều khoản thi hành",
+      "dieu": "Điều 18",
+      "khoan": "Khoản 3",
+      "quote": "Nội dung cơ bản của Quy chế đánh giá gồm: Phạm vi, đối tượng; nguyên tắc; tiêu chí đánh giá (gồm tiêu chí chung và tiêu chí đánh giá kết quả thực hiện nhiệm vụ); thang điểm đánh giá; theo dõi, đánh giá thường xuyên; trình tự, thủ tục đánh giá, xếp loại; sử dụng kết quả đánh giá, xếp loại."
+    },
+    "question_type": "ghi_nho",
+    "question": "Nội dung cơ bản của Quy chế đánh giá do đơn vị sự nghiệp công lập ban hành gồm những phần nào?",
+    "options": [
+      "A. Chỉ gồm bảng điểm thi đua và mức tiền thưởng cuối năm",
+      "B. Chỉ gồm tiêu chuẩn chức danh nghề nghiệp",
+      "C. Chỉ gồm danh sách hội đồng kỷ luật và mẫu đơn khiếu nại",
+      "D. Phạm vi, đối tượng; nguyên tắc; tiêu chí đánh giá; thang điểm đánh giá; theo dõi, đánh giá thường xuyên; trình tự, thủ tục đánh giá, xếp loại; sử dụng kết quả đánh giá, xếp loại"
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm a khoản 3 Điều 18 liệt kê đầy đủ 7 nội dung cơ bản của Quy chế đánh giá của đơn vị."
+  },
+  {
+    "id": "06_ND233_D018_04",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D018",
+    "source_ref": {
+      "chuong": "Chương IV: Điều khoản thi hành",
+      "dieu": "Điều 18",
+      "khoan": "Khoản 4",
+      "quote": "4. Bộ Nội vụ có trách nhiệm: a) Hướng dẫn, đôn đốc, kiểm tra việc tổ chức thực hiện Nghị định này; định kỳ báo cáo Chính phủ, Thủ tướng Chính phủ kết quả xếp loại chất lượng hằng năm đối với đơn vị, viên chức của các bộ, ngành, địa phương."
+    },
+    "question_type": "tham_quyen",
+    "question": "Cơ quan nào có trách nhiệm hướng dẫn, đôn đốc, kiểm tra việc tổ chức thực hiện Nghị định 233/2026/NĐ-CP và định kỳ báo cáo Chính phủ, Thủ tướng Chính phủ kết quả xếp loại chất lượng hằng năm?",
+    "options": [
+      "A. Bộ Giáo dục và Đào tạo",
+      "B. Văn phòng Chính phủ",
+      "C. Bộ Nội vụ",
+      "D. Thanh tra Chính phủ"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 4 Điều 18 quy định Bộ Nội vụ có trách nhiệm hướng dẫn, đôn đốc, kiểm tra việc tổ chức thực hiện Nghị định và định kỳ báo cáo Chính phủ, Thủ tướng Chính phủ."
+  },
+  {
+    "id": "06_ND233_D018_05",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D018",
+    "source_ref": {
+      "chuong": "Chương IV: Điều khoản thi hành",
+      "dieu": "Điều 18",
+      "khoan": "Khoản 3",
+      "quote": "c) Tổ chức triển khai việc theo dõi, đánh giá viên chức theo tháng hoặc theo quý."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo điểm c khoản 3 Điều 18, đơn vị sự nghiệp công lập có trách nhiệm tổ chức triển khai việc theo dõi, đánh giá viên chức theo chu kỳ nào?",
+    "options": [
+      "A. Theo tuần hoặc theo học kỳ",
+      "B. Theo tháng hoặc theo quý",
+      "C. Hai năm một lần",
+      "D. Chỉ theo năm học"
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm c khoản 3 Điều 18 quy định đơn vị sự nghiệp công lập tổ chức triển khai việc theo dõi, đánh giá viên chức theo tháng hoặc theo quý."
+  },
+  {
+    "id": "06_ND233_D019_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D019",
+    "source_ref": {
+      "chuong": "Chương IV: Điều khoản thi hành",
+      "dieu": "Điều 19",
+      "khoan": "Khoản 1",
+      "quote": "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026."
+    },
+    "question_type": "thoi_han",
+    "question": "Nghị định số 233/2026/NĐ-CP có hiệu lực thi hành từ ngày nào?",
+    "options": [
+      "A. Ngày 01 tháng 07 năm 2026",
+      "B. Ngày 01 tháng 01 năm 2027",
+      "C. Ngày 01 tháng 09 năm 2026",
+      "D. Ngày 01 tháng 01 năm 2026"
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 1 Điều 19 quy định Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026."
+  },
+  {
+    "id": "06_ND233_D019_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D019",
+    "source_ref": {
+      "chuong": "Chương IV: Điều khoản thi hành",
+      "dieu": "Điều 19",
+      "khoan": "Khoản 2",
+      "quote": "2. Nghị định số 90/2020/NĐ-CP ngày 13 tháng 8 năm 2020 của Chính phủ về đánh giá, xếp loại chất lượng cán bộ, công chức, viên chức (được sửa đổi, bổ sung tại Nghị định số 48/2023/NĐ-CP ngày 17 tháng 7 năm 2023) hết hiệu lực thi hành kể từ ngày Nghị định này có hiệu lực."
+    },
+    "question_type": "ghi_nho",
+    "question": "Văn bản nào hết hiệu lực thi hành kể từ ngày Nghị định 233/2026/NĐ-CP có hiệu lực?",
+    "options": [
+      "A. Nghị định số 112/2020/NĐ-CP",
+      "B. Nghị định số 93/2026/NĐ-CP",
+      "C. Nghị định số 115/2020/NĐ-CP",
+      "D. Nghị định số 90/2020/NĐ-CP (được sửa đổi, bổ sung tại Nghị định số 48/2023/NĐ-CP)"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 2 Điều 19 quy định Nghị định số 90/2020/NĐ-CP ngày 13/8/2020 (được sửa đổi, bổ sung tại Nghị định số 48/2023/NĐ-CP ngày 17/7/2023) hết hiệu lực kể từ ngày 01/7/2026."
+  },
+  {
+    "id": "06_ND233_D019_03",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D019",
+    "source_ref": {
+      "chuong": "Chương IV: Điều khoản thi hành",
+      "dieu": "Điều 19",
+      "khoan": "Khoản 1, 2",
+      "quote": "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026. 2. Nghị định số 90/2020/NĐ-CP ... hết hiệu lực thi hành kể từ ngày Nghị định này có hiệu lực."
+    },
+    "question_type": "tinh_huong",
+    "question": "Kể từ ngày 01/7/2026, việc đánh giá, xếp loại chất lượng viên chức nói chung áp dụng theo Nghị định nào (trừ trường hợp chuyển tiếp tại Điều 20)?",
+    "options": [
+      "A. Áp dụng Nghị định 233/2026/NĐ-CP",
+      "B. Tiếp tục áp dụng Nghị định 90/2020/NĐ-CP",
+      "C. Chưa có văn bản thay thế",
+      "D. Áp dụng Nghị định 48/2023/NĐ-CP"
+    ],
+    "correct_index": 0,
+    "explanation": "Theo Điều 19, Nghị định 233/2026/NĐ-CP có hiệu lực từ 01/7/2026 và thay thế Nghị định 90/2020/NĐ-CP (sửa đổi bởi Nghị định 48/2023/NĐ-CP)."
+  },
+  {
+    "id": "06_ND233_D020_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D020",
+    "source_ref": {
+      "chuong": "Chương IV: Điều khoản thi hành",
+      "dieu": "Điều 20",
+      "khoan": "Khoản 1",
+      "quote": "1. Đến thời điểm đánh giá, xếp loại chất lượng viên chức cuối năm 2026 mà đơn vị sự nghiệp công lập chưa ban hành Quy chế đánh giá của đơn vị theo quy định tại điểm a khoản 3 Điều 18 Nghị định này thì đơn vị căn cứ vào Quy chế đánh giá theo quy định tại Nghị định số 90/2020/NĐ-CP ngày 13 tháng 8 năm 2020 của Chính phủ ... (được sửa đổi, bổ sung tại Nghị định số 48/2023/NĐ-CP ...) để đánh giá, xếp loại chất lượng đối với viên chức thuộc phạm vi quản lý."
+    },
+    "question_type": "tinh_huong",
+    "question": "Đến thời điểm đánh giá, xếp loại chất lượng viên chức cuối năm 2026, Trường Tiểu học Z chưa kịp ban hành Quy chế đánh giá mới theo Nghị định 233/2026/NĐ-CP. Trường Z xử lý thế nào theo khoản 1 Điều 20?",
+    "options": [
+      "A. Không thực hiện đánh giá, xếp loại viên chức năm 2026",
+      "B. Hoãn đánh giá sang cuối năm 2027",
+      "C. Căn cứ vào Quy chế đánh giá theo quy định tại Nghị định 90/2020/NĐ-CP (sửa đổi bởi Nghị định 48/2023/NĐ-CP) để đánh giá, xếp loại",
+      "D. Tự xếp loại tất cả viên chức ở mức Hoàn thành nhiệm vụ"
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 1 Điều 20 quy định điều khoản chuyển tiếp: nếu đến thời điểm đánh giá cuối năm 2026 chưa ban hành Quy chế đánh giá mới thì căn cứ Quy chế theo Nghị định 90/2020/NĐ-CP (sửa đổi bởi Nghị định 48/2023/NĐ-CP)."
+  },
+  {
+    "id": "06_ND233_D020_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D020",
+    "source_ref": {
+      "chuong": "Chương IV: Điều khoản thi hành",
+      "dieu": "Điều 20",
+      "khoan": "Khoản 2",
+      "quote": "2. Người đứng đầu đơn vị sự nghiệp công lập quyết định việc áp dụng Nghị định này đối với việc theo dõi, đánh giá, xếp loại chất lượng đối với người làm việc theo chế độ hợp đồng lao động thuộc phạm vi quản lý."
+    },
+    "question_type": "tham_quyen",
+    "question": "Ai quyết định việc áp dụng Nghị định 233/2026/NĐ-CP để theo dõi, đánh giá, xếp loại chất lượng đối với người làm việc theo chế độ hợp đồng lao động trong đơn vị sự nghiệp công lập?",
+    "options": [
+      "A. Sở Lao động - Thương binh và Xã hội",
+      "B. Người đứng đầu đơn vị sự nghiệp công lập",
+      "C. Chủ tịch Công đoàn cơ sở",
+      "D. Bộ trưởng Bộ Nội vụ"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 2 Điều 20 quy định người đứng đầu đơn vị sự nghiệp công lập quyết định việc áp dụng Nghị định này đối với người làm việc theo chế độ hợp đồng lao động thuộc phạm vi quản lý."
+  },
+  {
+    "id": "06_ND233_D020_03",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D020",
+    "source_ref": {
+      "chuong": "Chương IV: Điều khoản thi hành",
+      "dieu": "Điều 20",
+      "khoan": "Khoản 3",
+      "quote": "3. Cơ quan có thẩm quyền của Đảng Cộng sản Việt Nam quyết định việc áp dụng quy định tại Nghị định này trong đơn vị sự nghiệp công lập của Đảng Cộng sản Việt Nam, Mặt trận Tổ quốc Việt Nam, các tổ chức chính trị - xã hội."
+    },
+    "question_type": "tham_quyen",
+    "question": "Việc áp dụng Nghị định 233/2026/NĐ-CP trong đơn vị sự nghiệp công lập của Đảng Cộng sản Việt Nam, Mặt trận Tổ quốc Việt Nam, các tổ chức chính trị - xã hội do ai quyết định?",
+    "options": [
+      "A. Bộ trưởng Bộ Nội vụ",
+      "B. Chủ tịch Ủy ban nhân dân cấp tỉnh",
+      "C. Thủ tướng Chính phủ",
+      "D. Cơ quan có thẩm quyền của Đảng Cộng sản Việt Nam"
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 3 Điều 20 quy định cơ quan có thẩm quyền của Đảng Cộng sản Việt Nam quyết định việc áp dụng Nghị định này trong các đơn vị sự nghiệp công lập của Đảng, Mặt trận Tổ quốc Việt Nam, các tổ chức chính trị - xã hội."
+  },
+  {
+    "id": "06_ND233_D020_04",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D020",
+    "source_ref": {
+      "chuong": "Chương IV: Điều khoản thi hành",
+      "dieu": "Điều 20",
+      "khoan": "Khoản 5",
+      "quote": "5. Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an quyết định việc áp dụng quy định tại Nghị định này trong đơn vị sự nghiệp thuộc phạm vi quản lý."
+    },
+    "question_type": "tham_quyen",
+    "question": "Ai quyết định việc áp dụng Nghị định 233/2026/NĐ-CP trong các đơn vị sự nghiệp thuộc phạm vi quản lý của Bộ Quốc phòng và Bộ Công an?",
+    "options": [
+      "A. Tổng tham mưu trưởng",
+      "B. Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an",
+      "C. Bộ trưởng Bộ Nội vụ",
+      "D. Thủ tướng Chính phủ"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 5 Điều 20 quy định Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an quyết định việc áp dụng quy định tại Nghị định này trong đơn vị sự nghiệp thuộc phạm vi quản lý."
+  },
+  {
+    "id": "06_ND233_D020_05",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D020",
+    "source_ref": {
+      "chuong": "Chương IV: Điều khoản thi hành",
+      "dieu": "Điều 20",
+      "khoan": "Khoản 4, 6, 7",
+      "quote": "4. Văn phòng Quốc hội, Văn phòng Chủ tịch nước, Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Kiểm toán nhà nước quyết định việc áp dụng quy định tại Nghị định này trong đơn vị sự nghiệp công lập thuộc phạm vi quản lý, phù hợp với đặc thù của đơn vị."
+    },
+    "question_type": "dieu_kien",
+    "question": "Khi Tòa án nhân dân tối cao hoặc Viện kiểm sát nhân dân tối cao quyết định áp dụng Nghị định 233/2026/NĐ-CP cho đơn vị sự nghiệp công lập thuộc phạm vi quản lý thì cần bảo đảm yêu cầu nào?",
+    "options": [
+      "A. Chỉ áp dụng cho viên chức quản lý, không áp dụng cho viên chức chuyên môn",
+      "B. Phù hợp với đặc thù của đơn vị",
+      "C. Phải xin phép UBND cấp tỉnh nơi đặt trụ sở",
+      "D. Chỉ áp dụng sau ngày 01/01/2028"
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 4 Điều 20 quy định các cơ quan này quyết định việc áp dụng quy định tại Nghị định phù hợp với đặc thù của đơn vị."
+  },
+  {
+    "id": "06_ND233_D021_01",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D021_P1",
+    "source_ref": {
+      "chuong": "Phụ lục I: Khung tiêu chí chung đánh giá viên chức",
+      "dieu": "Phụ lục I",
+      "khoan": "Mục 2",
+      "quote": "2. Năng lực chuyên môn, nghiệp vụ theo yêu cầu của vị trí việc làm; tinh thần trách nhiệm trong thực thi nhiệm vụ; thái độ phục vụ Nhân dân, doanh nghiệp; khả năng phối hợp trong công tác."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo Mục 2 Phụ lục I Nghị định 233/2026/NĐ-CP, nhóm tiêu chí chung này đánh giá viên chức trên những phương diện nào?",
+    "options": [
+      "A. Chỉ đánh giá thu nhập tăng thêm của viên chức",
+      "B. Chỉ đánh giá khả năng sử dụng ngoại ngữ và tin học văn phòng",
+      "C. Chỉ đánh giá số lượng ngày công làm việc trong năm",
+      "D. Năng lực chuyên môn, nghiệp vụ; khả năng đáp ứng nhiệm vụ thường xuyên, đột xuất; tinh thần trách nhiệm; thái độ phục vụ và khả năng phối hợp với đồng nghiệp"
+    ],
+    "correct_index": 3,
+    "explanation": "Mục 2 Phụ lục I gồm 4 điểm: a) Năng lực chuyên môn, nghiệp vụ; b) Khả năng đáp ứng yêu cầu thực thi nhiệm vụ thường xuyên, đột xuất; c) Tinh thần trách nhiệm; d) Thái độ phục vụ và khả năng phối hợp với đồng nghiệp."
+  },
+  {
+    "id": "06_ND233_D021_02",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D021_P1",
+    "source_ref": {
+      "chuong": "Phụ lục I: Khung tiêu chí chung đánh giá viên chức",
+      "dieu": "Phụ lục I",
+      "khoan": "Mục 2, điểm a",
+      "quote": "Có kỹ năng xử lý công việc độc lập, làm việc nhóm hiệu quả; sử dụng thành thạo công nghệ thông tin và các công cụ hỗ trợ phục vụ chuyên môn, nghiệp vụ."
+    },
+    "question_type": "dieu_kien",
+    "question": "Trong tiêu chí 'Năng lực chuyên môn, nghiệp vụ theo yêu cầu của vị trí việc làm' (Mục 2 Phụ lục I), yêu cầu về kỹ năng công nghệ của viên chức là gì?",
+    "options": [
+      "A. Sử dụng thành thạo công nghệ thông tin và các công cụ hỗ trợ phục vụ chuyên môn, nghiệp vụ",
+      "B. Có khả năng lập trình phần mềm hệ thống cho cơ quan",
+      "C. Chỉ cần biết soạn thảo văn bản cơ bản",
+      "D. Không yêu cầu kỹ năng công nghệ thông tin"
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm a Mục 2 Phụ lục I yêu cầu viên chức sử dụng thành thạo công nghệ thông tin và các công cụ hỗ trợ phục vụ chuyên môn, nghiệp vụ."
+  },
+  {
+    "id": "06_ND233_D021_03",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D021_P1",
+    "source_ref": {
+      "chuong": "Phụ lục I: Khung tiêu chí chung đánh giá viên chức",
+      "dieu": "Phụ lục I",
+      "khoan": "Mục 2, điểm b",
+      "quote": "Nhiệm vụ đột xuất: Chủ động đề xuất giải pháp, thực hiện hiệu quả các công việc phát sinh có tính chất chuyên môn cao; có khả năng phản ứng nhanh, chính xác với yêu cầu mới."
+    },
+    "question_type": "ghi_nho",
+    "question": "Đối với 'nhiệm vụ đột xuất' tại điểm b Mục 2 Phụ lục I, viên chức được đánh giá dựa trên biểu hiện nào?",
+    "options": [
+      "A. Chuyển giao nhiệm vụ phát sinh cho đồng nghiệp khác",
+      "B. Chỉ thực hiện khi có văn bản chỉ đạo nhắc nhở lần thứ hai",
+      "C. Chủ động đề xuất giải pháp, thực hiện hiệu quả các công việc phát sinh có tính chất chuyên môn cao; phản ứng nhanh, chính xác với yêu cầu mới",
+      "D. Từ chối nhiệm vụ phát sinh vì không nằm trong kế hoạch đầu năm"
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm b Mục 2 Phụ lục I nêu rõ yêu cầu đối với nhiệm vụ đột xuất là chủ động đề xuất giải pháp, thực hiện hiệu quả các công việc phát sinh và có khả năng phản ứng nhanh, chính xác với yêu cầu mới."
+  },
+  {
+    "id": "06_ND233_D021_04",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D021_P1",
+    "source_ref": {
+      "chuong": "Phụ lục I: Khung tiêu chí chung đánh giá viên chức",
+      "dieu": "Phụ lục I",
+      "khoan": "Mục 2, điểm d",
+      "quote": "Có thái độ chuẩn mực, chuyên nghiệp trong cung cấp dịch vụ sự nghiệp công; bảo đảm công bằng, minh bạch, đúng quy định trong quá trình thực hiện nhiệm vụ."
+    },
+    "question_type": "phu_dinh",
+    "question": "Yêu cầu nào sau đây KHÔNG đúng với tiêu chí về thái độ phục vụ và khả năng phối hợp tại điểm d Mục 2 Phụ lục I?",
+    "options": [
+      "A. Có thái độ chuẩn mực, chuyên nghiệp trong cung cấp dịch vụ sự nghiệp công",
+      "B. Bảo đảm công bằng, minh bạch, đúng quy định trong quá trình thực hiện nhiệm vụ",
+      "C. Ưu tiên giải quyết công việc cho người quen biết trước người khác",
+      "D. Có tinh thần hợp tác, phối hợp với đồng nghiệp và các đơn vị có liên quan"
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm d Mục 2 Phụ lục I yêu cầu bảo đảm công bằng, minh bạch, đúng quy định, trái ngược với việc ưu tiên người quen biết."
+  },
+  {
+    "id": "06_ND233_D021_05",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D021_P2",
+    "source_ref": {
+      "chuong": "Phụ lục I & Phụ lục II",
+      "dieu": "Phụ lục I",
+      "khoan": "Mục 3",
+      "quote": "3. Năng lực đổi mới, sáng tạo; dám nghĩ, dám làm, dám chịu trách nhiệm vì lợi ích chung trong thực hiện nhiệm vụ."
+    },
+    "question_type": "ghi_nho",
+    "question": "Mục 3 Phụ lục I Nghị định 233/2026/NĐ-CP đánh giá viên chức về năng lực nào?",
+    "options": [
+      "A. Năng lực ngoại ngữ và giao tiếp quốc tế",
+      "B. Năng lực tham gia các phong trào văn nghệ, thể thao",
+      "C. Năng lực quản lý tài chính và đấu thầu",
+      "D. Năng lực đổi mới, sáng tạo; dám nghĩ, dám làm, dám chịu trách nhiệm vì lợi ích chung trong thực hiện nhiệm vụ"
+    ],
+    "correct_index": 3,
+    "explanation": "Mục 3 Phụ lục I quy định về 'Năng lực đổi mới, sáng tạo; dám nghĩ, dám làm, dám chịu trách nhiệm vì lợi ích chung trong thực hiện nhiệm vụ'."
+  },
+  {
+    "id": "06_ND233_D021_06",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D021_P2",
+    "source_ref": {
+      "chuong": "Phụ lục I & Phụ lục II",
+      "dieu": "Phụ lục I",
+      "khoan": "Mục 3, điểm b",
+      "quote": "b) Có tinh thần chịu trách nhiệm trước kết quả công việc; chủ động nhận trách nhiệm khi có sai sót và có biện pháp khắc phục rõ ràng, cụ thể;"
+    },
+    "question_type": "tinh_huong",
+    "question": "Khi xảy ra sai sót trong quá trình giảng dạy hoặc xử lý hồ sơ chuyên môn, biểu hiện nào của viên chức đáp ứng đúng tiêu chí tại điểm b Mục 3 Phụ lục I?",
+    "options": [
+      "A. Đổ lỗi cho hoàn cảnh khách quan hoặc cho đồng nghiệp phối hợp",
+      "B. Im lặng che giấu sai sót để không bị trừ điểm cuối năm",
+      "C. Né tránh không tham gia các nhiệm vụ tương tự về sau",
+      "D. Chủ động nhận trách nhiệm khi có sai sót và có biện pháp khắc phục rõ ràng, cụ thể"
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm b Mục 3 Phụ lục I yêu cầu viên chức có tinh thần chịu trách nhiệm trước kết quả công việc; chủ động nhận trách nhiệm khi có sai sót và có biện pháp khắc phục rõ ràng, cụ thể."
+  },
+  {
+    "id": "06_ND233_D021_07",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D021_P2",
+    "source_ref": {
+      "chuong": "Phụ lục I & Phụ lục II",
+      "dieu": "Phụ lục II",
+      "khoan": "Mục I",
+      "quote": "PHIẾU XẾP LOẠI CHẤT LƯỢNG VIÊN CHỨC ... I. TỔNG HỢP KẾT QUẢ THEO DÕI, ĐÁNH GIÁ 1. Kết quả theo dõi, đánh giá theo tiêu chí chung (tối đa 30 điểm): 2. Kết quả theo dõi, đánh giá theo tiêu chí kết quả thực hiện nhiệm vụ (tối đa 70 điểm):"
+    },
+    "question_type": "thoi_han",
+    "question": "Trên Phiếu xếp loại chất lượng viên chức (Phụ lục II), Mục I tổng hợp kết quả theo dõi, đánh giá gồm hai phần với số điểm tối đa lần lượt là bao nhiêu?",
+    "options": [
+      "A. Tiêu chí chung tối đa 30 điểm; kết quả thực hiện nhiệm vụ tối đa 70 điểm",
+      "B. Tiêu chí chung tối đa 20 điểm; kết quả thực hiện nhiệm vụ tối đa 80 điểm",
+      "C. Tiêu chí chung tối đa 40 điểm; kết quả thực hiện nhiệm vụ tối đa 60 điểm",
+      "D. Tiêu chí chung tối đa 50 điểm; kết quả thực hiện nhiệm vụ tối đa 50 điểm"
+    ],
+    "correct_index": 0,
+    "explanation": "Mục I Phiếu xếp loại chất lượng viên chức ghi rõ: Kết quả theo dõi, đánh giá theo tiêu chí chung (tối đa 30 điểm) và theo tiêu chí kết quả thực hiện nhiệm vụ (tối đa 70 điểm)."
+  },
+  {
+    "id": "06_ND233_D021_08",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D021_P2",
+    "source_ref": {
+      "chuong": "Phụ lục I & Phụ lục II",
+      "dieu": "Phụ lục II",
+      "khoan": "Mục II, III",
+      "quote": "II. VIÊN CHỨC TỰ ĐÁNH GIÁ, XẾP LOẠI CHẤT LƯỢNG ... III. KẾT QUẢ XẾP LOẠI CHẤT LƯỢNG VIÊN CHỨC CỦA CẤP CÓ THẨM QUYỀN ... Hoàn thành xuất sắc nhiệm vụ / Hoàn thành tốt nhiệm vụ / Hoàn thành nhiệm vụ / Không hoàn thành nhiệm vụ"
+    },
+    "question_type": "ghi_nho",
+    "question": "Phiếu xếp loại chất lượng viên chức (Phụ lục II) có mấy mức xếp loại chất lượng để lựa chọn?",
+    "options": [
+      "A. 5 mức",
+      "B. 4 mức",
+      "C. 6 mức",
+      "D. 3 mức"
+    ],
+    "correct_index": 1,
+    "explanation": "Cả Mục II và Mục III trên Phiếu xếp loại chất lượng viên chức đều có 4 mức: Hoàn thành xuất sắc nhiệm vụ, Hoàn thành tốt nhiệm vụ, Hoàn thành nhiệm vụ, Không hoàn thành nhiệm vụ."
+  },
+  {
+    "id": "06_ND233_D021_09",
+    "doc_id": "06_nd_233_2026",
+    "chunk_id": "06_nd_233_2026__D021_P2",
+    "source_ref": {
+      "chuong": "Phụ lục I & Phụ lục II",
+      "dieu": "Phụ lục II",
+      "khoan": "Mục IV",
+      "quote": "IV. Ý KIẾN NHẬN XÉT CỦA CẤP CÓ THẨM QUYỀN VÀ ĐỀ XUẤT PHƯƠNG ÁN XỬ LÝ (1) ... (1) Việc đề xuất phương án xử lý căn cứ quy định tại Điều 16 Nghị định này."
+    },
+    "question_type": "dieu_kien",
+    "question": "Tại Mục IV của Phiếu xếp loại chất lượng viên chức (Phụ lục II), việc đề xuất phương án xử lý của cấp có thẩm quyền phải căn cứ vào quy định tại điều nào của Nghị định 233/2026/NĐ-CP?",
+    "options": [
+      "A. Điều 16",
+      "B. Điều 10",
+      "C. Điều 19",
+      "D. Điều 12"
+    ],
+    "correct_index": 0,
+    "explanation": "Chú thích (1) của Mục IV Phiếu xếp loại chất lượng viên chức ghi rõ: 'Việc đề xuất phương án xử lý căn cứ quy định tại Điều 16 Nghị định này'."
+  }
+]

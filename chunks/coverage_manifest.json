@@ -1,0 +1,4407 @@
+{
+  "total_docs": 12,
+  "total_chunks": 535,
+  "total_target_questions": 1851,
+  "documents": [
+    {
+      "doc_id": "01_luat_vien_chuc_129_2025",
+      "doc_short": "Luật Viên chức 2025",
+      "doc_title": "Luật Viên chức số 129/2025/QH15",
+      "num_articles": 43,
+      "num_chunks": 43,
+      "target_questions": 140,
+      "chunks": [
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D001",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 1",
+          "khoan": "",
+          "char_count": 280,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D002",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 2",
+          "khoan": "",
+          "char_count": 761,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D003",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 3",
+          "khoan": "",
+          "char_count": 776,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D004",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 4",
+          "khoan": "",
+          "char_count": 1982,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D005",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 5",
+          "khoan": "",
+          "char_count": 994,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D006",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 6",
+          "khoan": "",
+          "char_count": 620,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D007",
+          "chuong": "Chương II: NGHĨA VỤ, QUYỀN CỦA VIÊN CHỨC",
+          "dieu": "Điều 7",
+          "khoan": "",
+          "char_count": 485,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D008",
+          "chuong": "Chương II: NGHĨA VỤ, QUYỀN CỦA VIÊN CHỨC",
+          "dieu": "Điều 8",
+          "khoan": "",
+          "char_count": 1144,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D009",
+          "chuong": "Chương II: NGHĨA VỤ, QUYỀN CỦA VIÊN CHỨC",
+          "dieu": "Điều 9",
+          "khoan": "",
+          "char_count": 1217,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D010",
+          "chuong": "Chương II: NGHĨA VỤ, QUYỀN CỦA VIÊN CHỨC",
+          "dieu": "Điều 10",
+          "khoan": "",
+          "char_count": 1322,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D011",
+          "chuong": "Chương II: NGHĨA VỤ, QUYỀN CỦA VIÊN CHỨC",
+          "dieu": "Điều 11",
+          "khoan": "",
+          "char_count": 925,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D012",
+          "chuong": "Chương II: NGHĨA VỤ, QUYỀN CỦA VIÊN CHỨC",
+          "dieu": "Điều 12",
+          "khoan": "",
+          "char_count": 689,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D013",
+          "chuong": "Chương II: NGHĨA VỤ, QUYỀN CỦA VIÊN CHỨC",
+          "dieu": "Điều 13",
+          "khoan": "",
+          "char_count": 1600,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D014",
+          "chuong": "Chương II: NGHĨA VỤ, QUYỀN CỦA VIÊN CHỨC",
+          "dieu": "Điều 14",
+          "khoan": "",
+          "char_count": 898,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D015",
+          "chuong": "Chương III: TUYẾN DỤNG, SỬ DỤNG VIÊN CHỨC",
+          "dieu": "Điều 15",
+          "khoan": "",
+          "char_count": 217,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D016",
+          "chuong": "Chương III: TUYẾN DỤNG, SỬ DỤNG VIÊN CHỨC",
+          "dieu": "Điều 16",
+          "khoan": "",
+          "char_count": 506,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D017",
+          "chuong": "Chương III: TUYẾN DỤNG, SỬ DỤNG VIÊN CHỨC",
+          "dieu": "Điều 17",
+          "khoan": "",
+          "char_count": 1039,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D018",
+          "chuong": "Chương III: TUYẾN DỤNG, SỬ DỤNG VIÊN CHỨC",
+          "dieu": "Điều 18",
+          "khoan": "",
+          "char_count": 661,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D019",
+          "chuong": "Chương III: TUYẾN DỤNG, SỬ DỤNG VIÊN CHỨC",
+          "dieu": "Điều 19",
+          "khoan": "",
+          "char_count": 1394,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D020",
+          "chuong": "Chương III: TUYẾN DỤNG, SỬ DỤNG VIÊN CHỨC",
+          "dieu": "Điều 20",
+          "khoan": "",
+          "char_count": 616,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D021",
+          "chuong": "Chương III: TUYẾN DỤNG, SỬ DỤNG VIÊN CHỨC",
+          "dieu": "Điều 21",
+          "khoan": "",
+          "char_count": 1524,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D022",
+          "chuong": "Chương III: TUYẾN DỤNG, SỬ DỤNG VIÊN CHỨC",
+          "dieu": "Điều 22",
+          "khoan": "",
+          "char_count": 1333,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D023",
+          "chuong": "Chương III: TUYẾN DỤNG, SỬ DỤNG VIÊN CHỨC",
+          "dieu": "Điều 23",
+          "khoan": "",
+          "char_count": 888,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D024",
+          "chuong": "Chương III: TUYẾN DỤNG, SỬ DỤNG VIÊN CHỨC",
+          "dieu": "Điều 24",
+          "khoan": "",
+          "char_count": 376,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D025",
+          "chuong": "Chương III: TUYẾN DỤNG, SỬ DỤNG VIÊN CHỨC",
+          "dieu": "Điều 25",
+          "khoan": "",
+          "char_count": 2412,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D026",
+          "chuong": "Chương III: TUYẾN DỤNG, SỬ DỤNG VIÊN CHỨC",
+          "dieu": "Điều 26",
+          "khoan": "",
+          "char_count": 1179,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D027",
+          "chuong": "Chương III: TUYẾN DỤNG, SỬ DỤNG VIÊN CHỨC",
+          "dieu": "Điều 27",
+          "khoan": "",
+          "char_count": 857,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D028",
+          "chuong": "Chương III: TUYẾN DỤNG, SỬ DỤNG VIÊN CHỨC",
+          "dieu": "Điều 28",
+          "khoan": "",
+          "char_count": 683,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D029",
+          "chuong": "Chương III: TUYẾN DỤNG, SỬ DỤNG VIÊN CHỨC",
+          "dieu": "Điều 29",
+          "khoan": "",
+          "char_count": 610,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D030",
+          "chuong": "Chương III: TUYẾN DỤNG, SỬ DỤNG VIÊN CHỨC",
+          "dieu": "Điều 30",
+          "khoan": "",
+          "char_count": 970,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D031",
+          "chuong": "Chương III: TUYẾN DỤNG, SỬ DỤNG VIÊN CHỨC",
+          "dieu": "Điều 31",
+          "khoan": "",
+          "char_count": 306,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D032",
+          "chuong": "Chương III: TUYẾN DỤNG, SỬ DỤNG VIÊN CHỨC",
+          "dieu": "Điều 32",
+          "khoan": "",
+          "char_count": 817,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D033",
+          "chuong": "Chương IV: KHEN THƯỞNG, XỬ LÝ KỶ LUẬT",
+          "dieu": "Điều 33",
+          "khoan": "",
+          "char_count": 487,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D034",
+          "chuong": "Chương IV: KHEN THƯỞNG, XỬ LÝ KỶ LUẬT",
+          "dieu": "Điều 34",
+          "khoan": "",
+          "char_count": 801,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D035",
+          "chuong": "Chương IV: KHEN THƯỞNG, XỬ LÝ KỶ LUẬT",
+          "dieu": "Điều 35",
+          "khoan": "",
+          "char_count": 913,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D036",
+          "chuong": "Chương IV: KHEN THƯỞNG, XỬ LÝ KỶ LUẬT",
+          "dieu": "Điều 36",
+          "khoan": "",
+          "char_count": 1640,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D037",
+          "chuong": "Chương IV: KHEN THƯỞNG, XỬ LÝ KỶ LUẬT",
+          "dieu": "Điều 37",
+          "khoan": "",
+          "char_count": 1081,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D038",
+          "chuong": "Chương IV: KHEN THƯỞNG, XỬ LÝ KỶ LUẬT",
+          "dieu": "Điều 38",
+          "khoan": "",
+          "char_count": 364,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D039",
+          "chuong": "Chương V: QUẢN LÝ VIÊN CHỨC",
+          "dieu": "Điều 39",
+          "khoan": "",
+          "char_count": 1028,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D040",
+          "chuong": "Chương V: QUẢN LÝ VIÊN CHỨC",
+          "dieu": "Điều 40",
+          "khoan": "",
+          "char_count": 1178,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D041",
+          "chuong": "Chương V: QUẢN LÝ VIÊN CHỨC",
+          "dieu": "Điều 41",
+          "khoan": "",
+          "char_count": 582,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D042",
+          "chuong": "Chương VI: ĐIỀU KHOẢN THỊ HÀNH",
+          "dieu": "Điều 42",
+          "khoan": "",
+          "char_count": 781,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "01_luat_vien_chuc_129_2025__D043",
+          "chuong": "Chương VI: ĐIỀU KHOẢN THỊ HÀNH",
+          "dieu": "Điều 43",
+          "khoan": "",
+          "char_count": 1445,
+          "min_questions_target": 5
+        }
+      ]
+    },
+    {
+      "doc_id": "02_luat_giao_duc_43_2019",
+      "doc_short": "Luật Giáo dục 2019",
+      "doc_title": "Luật Giáo dục số 43/2019/QH14",
+      "num_articles": 115,
+      "num_chunks": 116,
+      "target_questions": 354,
+      "chunks": [
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D001",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 1",
+          "khoan": "",
+          "char_count": 227,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D002",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 2",
+          "khoan": "",
+          "char_count": 491,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D003",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 3",
+          "khoan": "",
+          "char_count": 384,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D004",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 4",
+          "khoan": "",
+          "char_count": 600,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D005",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 5",
+          "khoan": "",
+          "char_count": 2181,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D006",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 6",
+          "khoan": "",
+          "char_count": 1132,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D007",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 7",
+          "khoan": "",
+          "char_count": 664,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D008",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 8",
+          "khoan": "",
+          "char_count": 2178,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D009",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 9",
+          "khoan": "",
+          "char_count": 926,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D010",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 10",
+          "khoan": "",
+          "char_count": 889,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D011",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 11",
+          "khoan": "",
+          "char_count": 770,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D012",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 12",
+          "khoan": "",
+          "char_count": 998,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D013",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 13",
+          "khoan": "",
+          "char_count": 712,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D014",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 14",
+          "khoan": "",
+          "char_count": 644,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D015",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 15",
+          "khoan": "",
+          "char_count": 566,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D016",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 16",
+          "khoan": "",
+          "char_count": 765,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D017",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 17",
+          "khoan": "",
+          "char_count": 763,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D018",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 18",
+          "khoan": "",
+          "char_count": 452,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D019",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 19",
+          "khoan": "",
+          "char_count": 849,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D020",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 20",
+          "khoan": "",
+          "char_count": 260,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D021",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 21",
+          "khoan": "",
+          "char_count": 436,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D022",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 22",
+          "khoan": "",
+          "char_count": 559,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D023",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 23",
+          "khoan": "",
+          "char_count": 448,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D024",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 24",
+          "khoan": "",
+          "char_count": 824,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D025",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 25",
+          "khoan": "",
+          "char_count": 1444,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D026",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 26",
+          "khoan": "",
+          "char_count": 339,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D027",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 27",
+          "khoan": "",
+          "char_count": 471,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D028",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 28",
+          "khoan": "",
+          "char_count": 1942,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D029",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 29",
+          "khoan": "",
+          "char_count": 1309,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D030",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 30",
+          "khoan": "",
+          "char_count": 1757,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D031",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 31",
+          "khoan": "",
+          "char_count": 1824,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D032",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 32",
+          "khoan": "",
+          "char_count": 2363,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D033",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 33",
+          "khoan": "",
+          "char_count": 183,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D034",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 34",
+          "khoan": "",
+          "char_count": 2035,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D035",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 35",
+          "khoan": "",
+          "char_count": 264,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D036",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 36",
+          "khoan": "",
+          "char_count": 475,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D037",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 37",
+          "khoan": "",
+          "char_count": 192,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D038",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 38",
+          "khoan": "",
+          "char_count": 125,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D039",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 39",
+          "khoan": "",
+          "char_count": 577,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D040",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 40",
+          "khoan": "",
+          "char_count": 179,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D041",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 41",
+          "khoan": "",
+          "char_count": 370,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D042",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 42",
+          "khoan": "",
+          "char_count": 315,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D043",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 43",
+          "khoan": "",
+          "char_count": 1620,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D044",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 44",
+          "khoan": "",
+          "char_count": 1601,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D045",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 45",
+          "khoan": "",
+          "char_count": 1440,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D046",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 46",
+          "khoan": "",
+          "char_count": 1066,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D047",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 47",
+          "khoan": "",
+          "char_count": 1597,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D048",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 48",
+          "khoan": "",
+          "char_count": 1044,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D049",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 49",
+          "khoan": "",
+          "char_count": 1526,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D050",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 50",
+          "khoan": "",
+          "char_count": 1047,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D051",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 51",
+          "khoan": "",
+          "char_count": 1148,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D052",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 52",
+          "khoan": "",
+          "char_count": 2424,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D053",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 53",
+          "khoan": "",
+          "char_count": 862,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D054",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 54",
+          "khoan": "",
+          "char_count": 1902,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D055_P1",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 55",
+          "khoan": "Khoản 1–2",
+          "char_count": 1617,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D055_P2",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 55",
+          "khoan": "Khoản 3–4",
+          "char_count": 1578,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D056",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 56",
+          "khoan": "",
+          "char_count": 746,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D057",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 57",
+          "khoan": "",
+          "char_count": 253,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D058",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 58",
+          "khoan": "",
+          "char_count": 159,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D059",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 59",
+          "khoan": "",
+          "char_count": 186,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D060",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 60",
+          "khoan": "",
+          "char_count": 1948,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D061",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 61",
+          "khoan": "",
+          "char_count": 673,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D062",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 62",
+          "khoan": "",
+          "char_count": 893,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D063",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 63",
+          "khoan": "",
+          "char_count": 485,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D064",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 64",
+          "khoan": "",
+          "char_count": 432,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D065",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 65",
+          "khoan": "",
+          "char_count": 1391,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D066",
+          "chuong": "Chương IV: NHÀ GIÁO",
+          "dieu": "Điều 66",
+          "khoan": "",
+          "char_count": 512,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D067",
+          "chuong": "Chương IV: NHÀ GIÁO",
+          "dieu": "Điều 67",
+          "khoan": "",
+          "char_count": 280,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D068",
+          "chuong": "Chương IV: NHÀ GIÁO",
+          "dieu": "Điều 68",
+          "khoan": "",
+          "char_count": 357,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D069",
+          "chuong": "Chương IV: NHÀ GIÁO",
+          "dieu": "Điều 69",
+          "khoan": "",
+          "char_count": 540,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D070",
+          "chuong": "Chương IV: NHÀ GIÁO",
+          "dieu": "Điều 70",
+          "khoan": "",
+          "char_count": 410,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D071",
+          "chuong": "Chương IV: NHÀ GIÁO",
+          "dieu": "Điều 71",
+          "khoan": "",
+          "char_count": 678,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D072",
+          "chuong": "Chương IV: NHÀ GIÁO",
+          "dieu": "Điều 72",
+          "khoan": "",
+          "char_count": 1171,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D073",
+          "chuong": "Chương IV: NHÀ GIÁO",
+          "dieu": "Điều 73",
+          "khoan": "",
+          "char_count": 369,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D074",
+          "chuong": "Chương IV: NHÀ GIÁO",
+          "dieu": "Điều 74",
+          "khoan": "",
+          "char_count": 1117,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D075",
+          "chuong": "Chương IV: NHÀ GIÁO",
+          "dieu": "Điều 75",
+          "khoan": "",
+          "char_count": 84,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D076",
+          "chuong": "Chương IV: NHÀ GIÁO",
+          "dieu": "Điều 76",
+          "khoan": "",
+          "char_count": 165,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D077",
+          "chuong": "Chương IV: NHÀ GIÁO",
+          "dieu": "Điều 77",
+          "khoan": "",
+          "char_count": 735,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D078",
+          "chuong": "Chương IV: NHÀ GIÁO",
+          "dieu": "Điều 78",
+          "khoan": "",
+          "char_count": 241,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D079",
+          "chuong": "Chương IV: NHÀ GIÁO",
+          "dieu": "Điều 79",
+          "khoan": "",
+          "char_count": 690,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D080",
+          "chuong": "Chương V: NGƯỜI HỌC",
+          "dieu": "Điều 80",
+          "khoan": "",
+          "char_count": 558,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D081",
+          "chuong": "Chương V: NGƯỜI HỌC",
+          "dieu": "Điều 81",
+          "khoan": "",
+          "char_count": 520,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D082",
+          "chuong": "Chương V: NGƯỜI HỌC",
+          "dieu": "Điều 82",
+          "khoan": "",
+          "char_count": 572,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D083",
+          "chuong": "Chương V: NGƯỜI HỌC",
+          "dieu": "Điều 83",
+          "khoan": "",
+          "char_count": 1396,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D084",
+          "chuong": "Chương V: NGƯỜI HỌC",
+          "dieu": "Điều 84",
+          "khoan": "",
+          "char_count": 197,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D085",
+          "chuong": "Chương V: NGƯỜI HỌC",
+          "dieu": "Điều 85",
+          "khoan": "",
+          "char_count": 1570,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D086",
+          "chuong": "Chương V: NGƯỜI HỌC",
+          "dieu": "Điều 86",
+          "khoan": "",
+          "char_count": 273,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D087",
+          "chuong": "Chương V: NGƯỜI HỌC",
+          "dieu": "Điều 87",
+          "khoan": "",
+          "char_count": 1133,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D088",
+          "chuong": "Chương V: NGƯỜI HỌC",
+          "dieu": "Điều 88",
+          "khoan": "",
+          "char_count": 250,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D089",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 89",
+          "khoan": "",
+          "char_count": 459,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D090",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 90",
+          "khoan": "",
+          "char_count": 648,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D091",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 91",
+          "khoan": "",
+          "char_count": 429,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D092",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 92",
+          "khoan": "",
+          "char_count": 499,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D093",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 93",
+          "khoan": "",
+          "char_count": 1073,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D094",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 94",
+          "khoan": "",
+          "char_count": 285,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D095",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 95",
+          "khoan": "",
+          "char_count": 597,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D096",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 96",
+          "khoan": "",
+          "char_count": 822,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D097",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 97",
+          "khoan": "",
+          "char_count": 466,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D098",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 98",
+          "khoan": "",
+          "char_count": 501,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D099",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 99",
+          "khoan": "",
+          "char_count": 2426,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D100",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 100",
+          "khoan": "",
+          "char_count": 405,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D101",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 101",
+          "khoan": "",
+          "char_count": 1168,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D102",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 102",
+          "khoan": "",
+          "char_count": 628,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D103",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 103",
+          "khoan": "",
+          "char_count": 561,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D104",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 104",
+          "khoan": "",
+          "char_count": 2181,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D105",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 105",
+          "khoan": "",
+          "char_count": 2136,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D106",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 106",
+          "khoan": "",
+          "char_count": 194,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D107",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 107",
+          "khoan": "",
+          "char_count": 940,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D108",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 108",
+          "khoan": "",
+          "char_count": 1091,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D109",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 109",
+          "khoan": "",
+          "char_count": 1440,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D110",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 110",
+          "khoan": "",
+          "char_count": 991,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D111",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 111",
+          "khoan": "",
+          "char_count": 702,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D112",
+          "chuong": "Chương VI: TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI",
+          "dieu": "Điều 112",
+          "khoan": "",
+          "char_count": 1315,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D113",
+          "chuong": "Chương IX: ĐIỀU KHOẢN THỊ HÀNH",
+          "dieu": "Điều 113",
+          "khoan": "",
+          "char_count": 1807,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D114",
+          "chuong": "Chương IX: ĐIỀU KHOẢN THỊ HÀNH",
+          "dieu": "Điều 114",
+          "khoan": "",
+          "char_count": 337,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "02_luat_giao_duc_43_2019__D115",
+          "chuong": "Chương IX: ĐIỀU KHOẢN THỊ HÀNH",
+          "dieu": "Điều 115",
+          "khoan": "",
+          "char_count": 653,
+          "min_questions_target": 4
+        }
+      ]
+    },
+    {
+      "doc_id": "03_luat_sua_doi_gd_123_2025",
+      "doc_short": "Luật Sửa đổi GD 2025",
+      "doc_title": "Luật Sửa đổi, bổ sung một số điều của Luật Giáo dục số 123/2025/QH15",
+      "num_articles": 3,
+      "num_chunks": 19,
+      "target_questions": 75,
+      "chunks": [
+        {
+          "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P1",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "Khoản 1–4",
+          "char_count": 2478,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P2",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "Khoản 5–6",
+          "char_count": 2363,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P3",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "Khoản 7–1",
+          "char_count": 2310,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P4",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "Khoản 2–3",
+          "char_count": 2571,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P5",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "Khoản 11–15",
+          "char_count": 2500,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P6",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "Khoản 1–3",
+          "char_count": 2191,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P7",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "Khoản 4–2",
+          "char_count": 2312,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P8",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "Khoản 3–21",
+          "char_count": 2264,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P9",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "Khoản 1–2",
+          "char_count": 2465,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P10",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "Khoản 3–23",
+          "char_count": 2345,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P11",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "Khoản 2–1",
+          "char_count": 2096,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P12",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "Khoản 2–3",
+          "char_count": 1292,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P13",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "Khoản 4–25",
+          "char_count": 2303,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P14",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "Khoản 26–2",
+          "char_count": 2487,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P15",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "Khoản 3–4",
+          "char_count": 429,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "03_luat_sua_doi_gd_123_2025__D001_P16",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "Khoản 31",
+          "char_count": 2373,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "03_luat_sua_doi_gd_123_2025__D049",
+          "chuong": "",
+          "dieu": "Điều 49",
+          "khoan": "",
+          "char_count": 236,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "03_luat_sua_doi_gd_123_2025__D002_P1",
+          "chuong": "",
+          "dieu": "Điều 2",
+          "khoan": "Khoản 1–2",
+          "char_count": 522,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "03_luat_sua_doi_gd_123_2025__D002_P2",
+          "chuong": "",
+          "dieu": "Điều 2",
+          "khoan": "Khoản 3",
+          "char_count": 2501,
+          "min_questions_target": 5
+        }
+      ]
+    },
+    {
+      "doc_id": "04_luat_nha_giao_73_2025",
+      "doc_short": "Luật Nhà giáo 2025",
+      "doc_title": "Luật Nhà giáo số 73/2025/QH15",
+      "num_articles": 42,
+      "num_chunks": 42,
+      "target_questions": 133,
+      "chunks": [
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D001",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 1",
+          "khoan": "",
+          "char_count": 352,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D002",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 2",
+          "khoan": "",
+          "char_count": 335,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D003",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 3",
+          "khoan": "",
+          "char_count": 388,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D004",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 4",
+          "khoan": "",
+          "char_count": 2038,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D005",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 5",
+          "khoan": "",
+          "char_count": 562,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D006",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 6",
+          "khoan": "",
+          "char_count": 1322,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D007",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 7",
+          "khoan": "",
+          "char_count": 1809,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D008",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 8",
+          "khoan": "",
+          "char_count": 1493,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D009",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 9",
+          "khoan": "",
+          "char_count": 1128,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D010",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 10",
+          "khoan": "",
+          "char_count": 263,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D011",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 11",
+          "khoan": "",
+          "char_count": 1260,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D012",
+          "chuong": "Chương II: CHỨC DANH, CHUẢN NGHỆ NGHIỆP NHÀ GIÁO",
+          "dieu": "Điều 12",
+          "khoan": "",
+          "char_count": 608,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D013",
+          "chuong": "Chương II: CHỨC DANH, CHUẢN NGHỆ NGHIỆP NHÀ GIÁO",
+          "dieu": "Điều 13",
+          "khoan": "",
+          "char_count": 1010,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D014",
+          "chuong": "Chương IV: -TUYẾN DỤNG, SỬ DỤNG NHÀ GIÁO",
+          "dieu": "Điều 14",
+          "khoan": "",
+          "char_count": 2236,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D015",
+          "chuong": "Chương IV: -TUYẾN DỤNG, SỬ DỤNG NHÀ GIÁO",
+          "dieu": "Điều 15",
+          "khoan": "",
+          "char_count": 766,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D016",
+          "chuong": "Chương IV: -TUYẾN DỤNG, SỬ DỤNG NHÀ GIÁO",
+          "dieu": "Điều 16",
+          "khoan": "",
+          "char_count": 783,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D017",
+          "chuong": "Chương IV: -TUYẾN DỤNG, SỬ DỤNG NHÀ GIÁO",
+          "dieu": "Điều 17",
+          "khoan": "",
+          "char_count": 1619,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D018",
+          "chuong": "Chương IV: -TUYẾN DỤNG, SỬ DỤNG NHÀ GIÁO",
+          "dieu": "Điều 18",
+          "khoan": "",
+          "char_count": 154,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D019",
+          "chuong": "Chương IV: -TUYẾN DỤNG, SỬ DỤNG NHÀ GIÁO",
+          "dieu": "Điều 19",
+          "khoan": "",
+          "char_count": 938,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D020",
+          "chuong": "Chương IV: -TUYẾN DỤNG, SỬ DỤNG NHÀ GIÁO",
+          "dieu": "Điều 20",
+          "khoan": "",
+          "char_count": 762,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D021",
+          "chuong": "Chương IV: -TUYẾN DỤNG, SỬ DỤNG NHÀ GIÁO",
+          "dieu": "Điều 21",
+          "khoan": "",
+          "char_count": 404,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D022",
+          "chuong": "Chương IV: -TUYẾN DỤNG, SỬ DỤNG NHÀ GIÁO",
+          "dieu": "Điều 22",
+          "khoan": "",
+          "char_count": 818,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D023",
+          "chuong": "Chương IV: -TUYẾN DỤNG, SỬ DỤNG NHÀ GIÁO",
+          "dieu": "Điều 23",
+          "khoan": "",
+          "char_count": 1079,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D024",
+          "chuong": "Chương IV: -TUYẾN DỤNG, SỬ DỤNG NHÀ GIÁO",
+          "dieu": "Điều 24",
+          "khoan": "",
+          "char_count": 1822,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D025",
+          "chuong": "Chương IV: -TUYẾN DỤNG, SỬ DỤNG NHÀ GIÁO",
+          "dieu": "Điều 25",
+          "khoan": "",
+          "char_count": 961,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D026",
+          "chuong": "Chương IV: -TUYẾN DỤNG, SỬ DỤNG NHÀ GIÁO",
+          "dieu": "Điều 26",
+          "khoan": "",
+          "char_count": 541,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D027",
+          "chuong": "Chương IV: -TUYẾN DỤNG, SỬ DỤNG NHÀ GIÁO",
+          "dieu": "Điều 27",
+          "khoan": "",
+          "char_count": 985,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D028",
+          "chuong": "Chương V: ĐÀO TẠO, BÒI DƯỠNG VÀ HỢP TÁC QUÓC TẾ ĐÓI VỚI NHÀ GIÁO",
+          "dieu": "Điều 28",
+          "khoan": "",
+          "char_count": 1547,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D029",
+          "chuong": "Chương V: ĐÀO TẠO, BÒI DƯỠNG VÀ HỢP TÁC QUÓC TẾ ĐÓI VỚI NHÀ GIÁO",
+          "dieu": "Điều 29",
+          "khoan": "",
+          "char_count": 440,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D030",
+          "chuong": "Chương V: ĐÀO TẠO, BÒI DƯỠNG VÀ HỢP TÁC QUÓC TẾ ĐÓI VỚI NHÀ GIÁO",
+          "dieu": "Điều 30",
+          "khoan": "",
+          "char_count": 918,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D031",
+          "chuong": "Chương V: ĐÀO TẠO, BÒI DƯỠNG VÀ HỢP TÁC QUÓC TẾ ĐÓI VỚI NHÀ GIÁO",
+          "dieu": "Điều 31",
+          "khoan": "",
+          "char_count": 1997,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D032",
+          "chuong": "Chương V: ĐÀO TẠO, BÒI DƯỠNG VÀ HỢP TÁC QUÓC TẾ ĐÓI VỚI NHÀ GIÁO",
+          "dieu": "Điều 32",
+          "khoan": "",
+          "char_count": 85,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D033",
+          "chuong": "Chương V: ĐÀO TẠO, BÒI DƯỠNG VÀ HỢP TÁC QUÓC TẾ ĐÓI VỚI NHÀ GIÁO",
+          "dieu": "Điều 33",
+          "khoan": "",
+          "char_count": 248,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D034",
+          "chuong": "Chương V: ĐÀO TẠO, BÒI DƯỠNG VÀ HỢP TÁC QUÓC TẾ ĐÓI VỚI NHÀ GIÁO",
+          "dieu": "Điều 34",
+          "khoan": "",
+          "char_count": 620,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D035",
+          "chuong": "Chương V: ĐÀO TẠO, BÒI DƯỠNG VÀ HỢP TÁC QUÓC TẾ ĐÓI VỚI NHÀ GIÁO",
+          "dieu": "Điều 35",
+          "khoan": "",
+          "char_count": 820,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D036",
+          "chuong": "Chương V: ĐÀO TẠO, BÒI DƯỠNG VÀ HỢP TÁC QUÓC TẾ ĐÓI VỚI NHÀ GIÁO",
+          "dieu": "Điều 36",
+          "khoan": "",
+          "char_count": 934,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D037",
+          "chuong": "Chương V: ĐÀO TẠO, BÒI DƯỠNG VÀ HỢP TÁC QUÓC TẾ ĐÓI VỚI NHÀ GIÁO",
+          "dieu": "Điều 37",
+          "khoan": "",
+          "char_count": 597,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D038",
+          "chuong": "Chương V: ĐÀO TẠO, BÒI DƯỠNG VÀ HỢP TÁC QUÓC TẾ ĐÓI VỚI NHÀ GIÁO",
+          "dieu": "Điều 38",
+          "khoan": "",
+          "char_count": 1062,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D039",
+          "chuong": "Chương V: ĐÀO TẠO, BÒI DƯỠNG VÀ HỢP TÁC QUÓC TẾ ĐÓI VỚI NHÀ GIÁO",
+          "dieu": "Điều 39",
+          "khoan": "",
+          "char_count": 1313,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D040",
+          "chuong": "Chương IX",
+          "dieu": "Điều 40",
+          "khoan": "",
+          "char_count": 377,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D041",
+          "chuong": "Chương IX",
+          "dieu": "Điều 41",
+          "khoan": "",
+          "char_count": 243,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "04_luat_nha_giao_73_2025__D042",
+          "chuong": "Chương IX",
+          "dieu": "Điều 42",
+          "khoan": "",
+          "char_count": 720,
+          "min_questions_target": 4
+        }
+      ]
+    },
+    {
+      "doc_id": "05_nd_93_2026",
+      "doc_short": "NĐ 93/2026/NĐ-CP",
+      "doc_title": "Nghị định số 93/2026/NĐ-CP hướng dẫn Luật Nhà giáo",
+      "num_articles": 26,
+      "num_chunks": 35,
+      "target_questions": 132,
+      "chunks": [
+        {
+          "chunk_id": "05_nd_93_2026__D001",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 1",
+          "khoan": "",
+          "char_count": 317,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D002",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 2",
+          "khoan": "",
+          "char_count": 345,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D003",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 3",
+          "khoan": "",
+          "char_count": 712,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D004",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 4",
+          "khoan": "",
+          "char_count": 1401,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D005",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 5",
+          "khoan": "",
+          "char_count": 1121,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D006",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 6",
+          "khoan": "",
+          "char_count": 1612,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D007_P1",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 7",
+          "khoan": "Khoản 1",
+          "char_count": 2608,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D007_P2",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 7",
+          "khoan": "Khoản 2",
+          "char_count": 1343,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D008",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 8",
+          "khoan": "",
+          "char_count": 1446,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D009",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 9",
+          "khoan": "",
+          "char_count": 833,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D010_P1",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 10",
+          "khoan": "Khoản 1–2",
+          "char_count": 2413,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D010_P2",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 10",
+          "khoan": "Khoản 3–4",
+          "char_count": 946,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D011_P1",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 11",
+          "khoan": "Khoản 1",
+          "char_count": 1781,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D011_P2",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 11",
+          "khoan": "Khoản 2–3",
+          "char_count": 2327,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D011_P3",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 11",
+          "khoan": "Khoản 4",
+          "char_count": 1857,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D012_P1",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 12",
+          "khoan": "Khoản 1",
+          "char_count": 621,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D012_P2",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 12",
+          "khoan": "Khoản 2",
+          "char_count": 2166,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D012_P3",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 12",
+          "khoan": "Khoản 3",
+          "char_count": 2276,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D013_P1",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 13",
+          "khoan": "Khoản 1–2",
+          "char_count": 1951,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D013_P2",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 13",
+          "khoan": "Khoản 3",
+          "char_count": 1004,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D014",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 14",
+          "khoan": "",
+          "char_count": 1485,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D015",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 15",
+          "khoan": "",
+          "char_count": 1754,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D016",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 16",
+          "khoan": "",
+          "char_count": 1068,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D017",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 17",
+          "khoan": "",
+          "char_count": 2322,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D018",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 18",
+          "khoan": "",
+          "char_count": 1693,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D019",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 19",
+          "khoan": "",
+          "char_count": 932,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D020_P1",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 20",
+          "khoan": "Khoản 1–3",
+          "char_count": 1578,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D020_P2",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 20",
+          "khoan": "Khoản 4–7",
+          "char_count": 2556,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D020_P3",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 20",
+          "khoan": "Khoản 8",
+          "char_count": 376,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D021",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 21",
+          "khoan": "",
+          "char_count": 2043,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D022",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 22",
+          "khoan": "",
+          "char_count": 576,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D023",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 23",
+          "khoan": "",
+          "char_count": 1545,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D024",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 24",
+          "khoan": "",
+          "char_count": 694,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D025",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 25",
+          "khoan": "",
+          "char_count": 1519,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "05_nd_93_2026__D026",
+          "chuong": "Chương IV: ĐIỀU ĐỘN G, THUYỀN CHUYỀN, DẠY LIÊN TRƯỜNG,",
+          "dieu": "Điều 26",
+          "khoan": "Khoản 1",
+          "char_count": 3118,
+          "min_questions_target": 4
+        }
+      ]
+    },
+    {
+      "doc_id": "06_nd_233_2026",
+      "doc_short": "NĐ 233/2026/NĐ-CP",
+      "doc_title": "Nghị định số 233/2026/NĐ-CP về đánh giá, xếp loại chất lượng ĐVSNCL và viên chức",
+      "num_articles": 21,
+      "num_chunks": 24,
+      "target_questions": 101,
+      "chunks": [
+        {
+          "chunk_id": "06_nd_233_2026__D001",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "",
+          "char_count": 190,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D002",
+          "chuong": "",
+          "dieu": "Điều 2",
+          "khoan": "",
+          "char_count": 1239,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D003",
+          "chuong": "",
+          "dieu": "Điều 3",
+          "khoan": "",
+          "char_count": 1339,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D004",
+          "chuong": "",
+          "dieu": "Điều 4",
+          "khoan": "",
+          "char_count": 2079,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D005",
+          "chuong": "Chương II: KHUNG TIÊU CHÍ ĐÁNH GIÁ, XÉP. LOẠI CHẮT LƯỢNG",
+          "dieu": "Điều 5",
+          "khoan": "",
+          "char_count": 1203,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D006",
+          "chuong": "Chương II: KHUNG TIÊU CHÍ ĐÁNH GIÁ, XÉP. LOẠI CHẮT LƯỢNG",
+          "dieu": "Điều 6",
+          "khoan": "",
+          "char_count": 1199,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D007",
+          "chuong": "Chương II: KHUNG TIÊU CHÍ ĐÁNH GIÁ, XÉP. LOẠI CHẮT LƯỢNG",
+          "dieu": "Điều 7",
+          "khoan": "Khoản 2–8",
+          "char_count": 2482,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D008",
+          "chuong": "Chương II: KHUNG TIÊU CHÍ ĐÁNH GIÁ, XÉP. LOẠI CHẮT LƯỢNG",
+          "dieu": "Điều 8",
+          "khoan": "",
+          "char_count": 1514,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D009",
+          "chuong": "Chương II: KHUNG TIÊU CHÍ ĐÁNH GIÁ, XÉP. LOẠI CHẮT LƯỢNG",
+          "dieu": "Điều 9",
+          "khoan": "",
+          "char_count": 2430,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D010",
+          "chuong": "Chương II: KHUNG TIÊU CHÍ ĐÁNH GIÁ, XÉP. LOẠI CHẮT LƯỢNG",
+          "dieu": "Điều 10",
+          "khoan": "",
+          "char_count": 180,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D011",
+          "chuong": "Chương II: KHUNG TIÊU CHÍ ĐÁNH GIÁ, XÉP. LOẠI CHẮT LƯỢNG",
+          "dieu": "Điều 11",
+          "khoan": "",
+          "char_count": 1360,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D012",
+          "chuong": "Chương II: KHUNG TIÊU CHÍ ĐÁNH GIÁ, XÉP. LOẠI CHẮT LƯỢNG",
+          "dieu": "Điều 12",
+          "khoan": "",
+          "char_count": 2524,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D013",
+          "chuong": "Chương II: KHUNG TIÊU CHÍ ĐÁNH GIÁ, XÉP. LOẠI CHẮT LƯỢNG",
+          "dieu": "Điều 13",
+          "khoan": "",
+          "char_count": 1190,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D014",
+          "chuong": "Chương II: KHUNG TIÊU CHÍ ĐÁNH GIÁ, XÉP. LOẠI CHẮT LƯỢNG",
+          "dieu": "Điều 14",
+          "khoan": "",
+          "char_count": 1662,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D015_P1",
+          "chuong": "Chương II: KHUNG TIÊU CHÍ ĐÁNH GIÁ, XÉP. LOẠI CHẮT LƯỢNG",
+          "dieu": "Điều 15",
+          "khoan": "Khoản 1",
+          "char_count": 1495,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D015_P2",
+          "chuong": "Chương II: KHUNG TIÊU CHÍ ĐÁNH GIÁ, XÉP. LOẠI CHẮT LƯỢNG",
+          "dieu": "Điều 15",
+          "khoan": "Khoản 2",
+          "char_count": 1907,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D015_P3",
+          "chuong": "Chương II: KHUNG TIÊU CHÍ ĐÁNH GIÁ, XÉP. LOẠI CHẮT LƯỢNG",
+          "dieu": "Điều 15",
+          "khoan": "Khoản 3–4",
+          "char_count": 1798,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D016",
+          "chuong": "Chương II: KHUNG TIÊU CHÍ ĐÁNH GIÁ, XÉP. LOẠI CHẮT LƯỢNG",
+          "dieu": "Điều 16",
+          "khoan": "",
+          "char_count": 1813,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D017",
+          "chuong": "Chương II: KHUNG TIÊU CHÍ ĐÁNH GIÁ, XÉP. LOẠI CHẮT LƯỢNG",
+          "dieu": "Điều 17",
+          "khoan": "",
+          "char_count": 699,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D018",
+          "chuong": "Chương IV: ĐIỀU KHOẢN THỊ HÀNH",
+          "dieu": "Điều 18",
+          "khoan": "",
+          "char_count": 2449,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D019",
+          "chuong": "Chương IV: ĐIỀU KHOẢN THỊ HÀNH",
+          "dieu": "Điều 19",
+          "khoan": "",
+          "char_count": 364,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D020",
+          "chuong": "Chương IV: ĐIỀU KHOẢN THỊ HÀNH",
+          "dieu": "Điều 20",
+          "khoan": "",
+          "char_count": 1739,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D021_P1",
+          "chuong": "Chương IV: ĐIỀU KHOẢN THỊ HÀNH",
+          "dieu": "Điều 21",
+          "khoan": "Khoản 2",
+          "char_count": 1979,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "06_nd_233_2026__D021_P2",
+          "chuong": "Chương IV: ĐIỀU KHOẢN THỊ HÀNH",
+          "dieu": "Điều 21",
+          "khoan": "Khoản 3–2",
+          "char_count": 1653,
+          "min_questions_target": 5
+        }
+      ]
+    },
+    {
+      "doc_id": "07_nd_234_2026",
+      "doc_short": "NĐ 234/2026/NĐ-CP",
+      "doc_title": "Nghị định số 234/2026/NĐ-CP về xử lý kỷ luật viên chức",
+      "num_articles": 26,
+      "num_chunks": 34,
+      "target_questions": 124,
+      "chunks": [
+        {
+          "chunk_id": "07_nd_234_2026__D001",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "",
+          "char_count": 648,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D002_P1",
+          "chuong": "",
+          "dieu": "Điều 2",
+          "khoan": "Khoản 1–5",
+          "char_count": 1519,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D002_P2",
+          "chuong": "",
+          "dieu": "Điều 2",
+          "khoan": "Khoản 6–8",
+          "char_count": 1601,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D002_P3",
+          "chuong": "",
+          "dieu": "Điều 2",
+          "khoan": "Khoản 9–11",
+          "char_count": 2298,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D003",
+          "chuong": "",
+          "dieu": "Điều 3",
+          "khoan": "",
+          "char_count": 1210,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D004_P1",
+          "chuong": "",
+          "dieu": "Điều 4",
+          "khoan": "Khoản 1–2",
+          "char_count": 1660,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D004_P2",
+          "chuong": "",
+          "dieu": "Điều 4",
+          "khoan": "Khoản 3–4",
+          "char_count": 2211,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D005_P1",
+          "chuong": "",
+          "dieu": "Điều 5",
+          "khoan": "Khoản 1–5",
+          "char_count": 2234,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D005_P2",
+          "chuong": "",
+          "dieu": "Điều 5",
+          "khoan": "Khoản 6",
+          "char_count": 433,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D006",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 6",
+          "khoan": "",
+          "char_count": 1066,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D007",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 7",
+          "khoan": "",
+          "char_count": 679,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D008",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 8",
+          "khoan": "",
+          "char_count": 2221,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D009",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 9",
+          "khoan": "",
+          "char_count": 805,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D109",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 109",
+          "khoan": "",
+          "char_count": 709,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D011",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 11",
+          "khoan": "",
+          "char_count": 986,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D012",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 12",
+          "khoan": "",
+          "char_count": 1017,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D013",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 13",
+          "khoan": "",
+          "char_count": 1260,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D014_P1",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 14",
+          "khoan": "Khoản 1–3",
+          "char_count": 2601,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D014_P2",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 14",
+          "khoan": "Khoản 4",
+          "char_count": 607,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D015",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 15",
+          "khoan": "",
+          "char_count": 842,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D016_P1",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 16",
+          "khoan": "Khoản 1–5",
+          "char_count": 2489,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D016_P2",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 16",
+          "khoan": "Khoản 6",
+          "char_count": 297,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D017_P1",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 17",
+          "khoan": "Khoản 1",
+          "char_count": 1225,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D017_P2",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 17",
+          "khoan": "Khoản 2–3",
+          "char_count": 1704,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D018",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 18",
+          "khoan": "",
+          "char_count": 1401,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D019",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 19",
+          "khoan": "",
+          "char_count": 495,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D020",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 20",
+          "khoan": "",
+          "char_count": 784,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D021",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 21",
+          "khoan": "",
+          "char_count": 634,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D022_P1",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 22",
+          "khoan": "Khoản 1–3",
+          "char_count": 2241,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D022_P2",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 22",
+          "khoan": "Khoản 4",
+          "char_count": 517,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D023",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 23",
+          "khoan": "",
+          "char_count": 189,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D024",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 24",
+          "khoan": "",
+          "char_count": 1513,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D025",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 25",
+          "khoan": "",
+          "char_count": 511,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "07_nd_234_2026__D026",
+          "chuong": "Chương II: CÁC HÀNH VI VI PHẠM VÀ BÌNH THỨC KỶ LUẬT",
+          "dieu": "Điều 26",
+          "khoan": "",
+          "char_count": 854,
+          "min_questions_target": 3
+        }
+      ]
+    },
+    {
+      "doc_id": "08_nd_259_2026",
+      "doc_short": "NĐ 259/2026/NĐ-CP",
+      "doc_title": "Nghị định số 259/2026/NĐ-CP về tuyển dụng, sử dụng và quản lý viên chức",
+      "num_articles": 63,
+      "num_chunks": 106,
+      "target_questions": 408,
+      "chunks": [
+        {
+          "chunk_id": "08_nd_259_2026__D001",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "",
+          "char_count": 382,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D002",
+          "chuong": "",
+          "dieu": "Điều 2",
+          "khoan": "",
+          "char_count": 1559,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D003",
+          "chuong": "",
+          "dieu": "Điều 3",
+          "khoan": "",
+          "char_count": 1129,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D004",
+          "chuong": "",
+          "dieu": "Điều 4",
+          "khoan": "",
+          "char_count": 447,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D005",
+          "chuong": "",
+          "dieu": "Điều 5",
+          "khoan": "",
+          "char_count": 1580,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D006",
+          "chuong": "",
+          "dieu": "Điều 6",
+          "khoan": "",
+          "char_count": 729,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D007",
+          "chuong": "",
+          "dieu": "Điều 7",
+          "khoan": "",
+          "char_count": 835,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D008",
+          "chuong": "",
+          "dieu": "Điều 8",
+          "khoan": "",
+          "char_count": 1739,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D009_P1",
+          "chuong": "",
+          "dieu": "Điều 9",
+          "khoan": "Khoản 1–2",
+          "char_count": 1665,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D009_P2",
+          "chuong": "",
+          "dieu": "Điều 9",
+          "khoan": "Khoản 3–4",
+          "char_count": 1610,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D010",
+          "chuong": "",
+          "dieu": "Điều 10",
+          "khoan": "",
+          "char_count": 1428,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D011_P1",
+          "chuong": "",
+          "dieu": "Điều 11",
+          "khoan": "Khoản 2",
+          "char_count": 2630,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D011_P2",
+          "chuong": "",
+          "dieu": "Điều 11",
+          "khoan": "Khoản 3",
+          "char_count": 342,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D012",
+          "chuong": "",
+          "dieu": "Điều 12",
+          "khoan": "",
+          "char_count": 1980,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D013",
+          "chuong": "",
+          "dieu": "Điều 13",
+          "khoan": "",
+          "char_count": 1093,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D014",
+          "chuong": "",
+          "dieu": "Điều 14",
+          "khoan": "",
+          "char_count": 1487,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D015_P1",
+          "chuong": "",
+          "dieu": "Điều 15",
+          "khoan": "Khoản 1",
+          "char_count": 1014,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D015_P2",
+          "chuong": "",
+          "dieu": "Điều 15",
+          "khoan": "Khoản 2",
+          "char_count": 2432,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D015_P3",
+          "chuong": "",
+          "dieu": "Điều 15",
+          "khoan": "Khoản 3",
+          "char_count": 1000,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D016",
+          "chuong": "",
+          "dieu": "Điều 16",
+          "khoan": "",
+          "char_count": 943,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D017",
+          "chuong": "",
+          "dieu": "Điều 17",
+          "khoan": "",
+          "char_count": 2168,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D018_P1",
+          "chuong": "",
+          "dieu": "Điều 18",
+          "khoan": "Khoản 1–2",
+          "char_count": 1938,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D018_P2",
+          "chuong": "",
+          "dieu": "Điều 18",
+          "khoan": "Khoản 4–6",
+          "char_count": 1840,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D019",
+          "chuong": "",
+          "dieu": "Điều 19",
+          "khoan": "",
+          "char_count": 890,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D020_P1",
+          "chuong": "",
+          "dieu": "Điều 20",
+          "khoan": "Khoản 1–3",
+          "char_count": 1686,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D020_P2",
+          "chuong": "",
+          "dieu": "Điều 20",
+          "khoan": "Khoản 4",
+          "char_count": 1274,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D021",
+          "chuong": "",
+          "dieu": "Điều 21",
+          "khoan": "",
+          "char_count": 1093,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D022",
+          "chuong": "",
+          "dieu": "Điều 22",
+          "khoan": "",
+          "char_count": 458,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D023",
+          "chuong": "",
+          "dieu": "Điều 23",
+          "khoan": "",
+          "char_count": 1449,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D024",
+          "chuong": "",
+          "dieu": "Điều 24",
+          "khoan": "",
+          "char_count": 793,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D025_P1",
+          "chuong": "",
+          "dieu": "Điều 25",
+          "khoan": "Khoản 1–4",
+          "char_count": 2290,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D025_P2",
+          "chuong": "",
+          "dieu": "Điều 25",
+          "khoan": "Khoản 5–8",
+          "char_count": 2517,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D025_P3",
+          "chuong": "",
+          "dieu": "Điều 25",
+          "khoan": "Khoản 9",
+          "char_count": 159,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D026",
+          "chuong": "",
+          "dieu": "Điều 26",
+          "khoan": "",
+          "char_count": 1694,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D027_P1",
+          "chuong": "",
+          "dieu": "Điều 27",
+          "khoan": "Khoản 1–5",
+          "char_count": 1948,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D027_P2",
+          "chuong": "",
+          "dieu": "Điều 27",
+          "khoan": "Khoản 6–7",
+          "char_count": 1955,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D028",
+          "chuong": "",
+          "dieu": "Điều 28",
+          "khoan": "",
+          "char_count": 590,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D029_P1",
+          "chuong": "",
+          "dieu": "Điều 29",
+          "khoan": "Khoản 1–6",
+          "char_count": 2298,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D029_P2",
+          "chuong": "",
+          "dieu": "Điều 29",
+          "khoan": "Khoản 7–10",
+          "char_count": 1478,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D030",
+          "chuong": "",
+          "dieu": "Điều 30",
+          "khoan": "",
+          "char_count": 1206,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D031_P1",
+          "chuong": "",
+          "dieu": "Điều 31",
+          "khoan": "Khoản 1",
+          "char_count": 1761,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D031_P2",
+          "chuong": "",
+          "dieu": "Điều 31",
+          "khoan": "Khoản 2",
+          "char_count": 4977,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D031_P3",
+          "chuong": "",
+          "dieu": "Điều 31",
+          "khoan": "Khoản 3–4",
+          "char_count": 627,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D032",
+          "chuong": "",
+          "dieu": "Điều 32",
+          "khoan": "",
+          "char_count": 1467,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D033_P1",
+          "chuong": "",
+          "dieu": "Điều 33",
+          "khoan": "Khoản 1–2",
+          "char_count": 2125,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D033_P2",
+          "chuong": "",
+          "dieu": "Điều 33",
+          "khoan": "Khoản 3–5",
+          "char_count": 1101,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D034",
+          "chuong": "",
+          "dieu": "Điều 34",
+          "khoan": "",
+          "char_count": 2429,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D035_P1",
+          "chuong": "",
+          "dieu": "Điều 35",
+          "khoan": "Khoản 1–3",
+          "char_count": 2283,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D035_P2",
+          "chuong": "",
+          "dieu": "Điều 35",
+          "khoan": "Khoản 4–7",
+          "char_count": 1429,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D036",
+          "chuong": "",
+          "dieu": "Điều 36",
+          "khoan": "",
+          "char_count": 240,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D037",
+          "chuong": "",
+          "dieu": "Điều 37",
+          "khoan": "",
+          "char_count": 1425,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D038",
+          "chuong": "",
+          "dieu": "Điều 38",
+          "khoan": "",
+          "char_count": 2013,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D039",
+          "chuong": "",
+          "dieu": "Điều 39",
+          "khoan": "",
+          "char_count": 1188,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D040",
+          "chuong": "",
+          "dieu": "Điều 40",
+          "khoan": "",
+          "char_count": 425,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D041",
+          "chuong": "",
+          "dieu": "Điều 41",
+          "khoan": "",
+          "char_count": 536,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D042_P1",
+          "chuong": "",
+          "dieu": "Điều 42",
+          "khoan": "Khoản 1",
+          "char_count": 941,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D042_P2",
+          "chuong": "",
+          "dieu": "Điều 42",
+          "khoan": "Khoản 2–3",
+          "char_count": 2081,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D042_P3",
+          "chuong": "",
+          "dieu": "Điều 42",
+          "khoan": "Khoản 4–6",
+          "char_count": 1456,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D043_P1",
+          "chuong": "",
+          "dieu": "Điều 43",
+          "khoan": "Khoản 1",
+          "char_count": 1657,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D043_P2",
+          "chuong": "",
+          "dieu": "Điều 43",
+          "khoan": "Khoản 2",
+          "char_count": 1145,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D044",
+          "chuong": "",
+          "dieu": "Điều 44",
+          "khoan": "",
+          "char_count": 433,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D045_P1",
+          "chuong": "",
+          "dieu": "Điều 45",
+          "khoan": "Khoản 1",
+          "char_count": 2695,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D045_P2",
+          "chuong": "",
+          "dieu": "Điều 45",
+          "khoan": "Khoản 2–3",
+          "char_count": 320,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D046_P1",
+          "chuong": "",
+          "dieu": "Điều 46",
+          "khoan": "Khoản 1–4",
+          "char_count": 2424,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D046_P2",
+          "chuong": "",
+          "dieu": "Điều 46",
+          "khoan": "Khoản 5–8",
+          "char_count": 2345,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D046_P3",
+          "chuong": "",
+          "dieu": "Điều 46",
+          "khoan": "Khoản 9–11",
+          "char_count": 1711,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D047",
+          "chuong": "",
+          "dieu": "Điều 47",
+          "khoan": "",
+          "char_count": 1119,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D048",
+          "chuong": "",
+          "dieu": "Điều 48",
+          "khoan": "",
+          "char_count": 1805,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D049",
+          "chuong": "",
+          "dieu": "Điều 49",
+          "khoan": "",
+          "char_count": 1949,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D050",
+          "chuong": "",
+          "dieu": "Điều 50",
+          "khoan": "",
+          "char_count": 1143,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D051",
+          "chuong": "",
+          "dieu": "Điều 51",
+          "khoan": "",
+          "char_count": 1971,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D052",
+          "chuong": "",
+          "dieu": "Điều 52",
+          "khoan": "",
+          "char_count": 2369,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D053",
+          "chuong": "",
+          "dieu": "Điều 53",
+          "khoan": "",
+          "char_count": 1863,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D054",
+          "chuong": "",
+          "dieu": "Điều 54",
+          "khoan": "",
+          "char_count": 2143,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D055_P1",
+          "chuong": "",
+          "dieu": "Điều 55",
+          "khoan": "Khoản 1–2",
+          "char_count": 2233,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D055_P2",
+          "chuong": "",
+          "dieu": "Điều 55",
+          "khoan": "Khoản 3",
+          "char_count": 505,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D056",
+          "chuong": "",
+          "dieu": "Điều 56",
+          "khoan": "",
+          "char_count": 1152,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D057",
+          "chuong": "",
+          "dieu": "Điều 57",
+          "khoan": "",
+          "char_count": 891,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D058",
+          "chuong": "",
+          "dieu": "Điều 58",
+          "khoan": "",
+          "char_count": 1999,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D059",
+          "chuong": "",
+          "dieu": "Điều 59",
+          "khoan": "",
+          "char_count": 726,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D060",
+          "chuong": "",
+          "dieu": "Điều 60",
+          "khoan": "",
+          "char_count": 1295,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D061",
+          "chuong": "",
+          "dieu": "Điều 61",
+          "khoan": "",
+          "char_count": 861,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D062_P1",
+          "chuong": "",
+          "dieu": "Điều 62",
+          "khoan": "Khoản 1",
+          "char_count": 1362,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D062_P2",
+          "chuong": "",
+          "dieu": "Điều 62",
+          "khoan": "Khoản 2",
+          "char_count": 1593,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D062_P3",
+          "chuong": "",
+          "dieu": "Điều 62",
+          "khoan": "Khoản 3–7",
+          "char_count": 2524,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D062_P4",
+          "chuong": "",
+          "dieu": "Điều 62",
+          "khoan": "Khoản 8–10",
+          "char_count": 873,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D063_P1",
+          "chuong": "",
+          "dieu": "Điều 63",
+          "khoan": "Khoản 1–2",
+          "char_count": 688,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D063_P2",
+          "chuong": "",
+          "dieu": "Điều 63",
+          "khoan": "Khoản 3",
+          "char_count": 3184,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D063_P3",
+          "chuong": "",
+          "dieu": "Điều 63",
+          "khoan": "Khoản 1–2",
+          "char_count": 2125,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D063_P4",
+          "chuong": "",
+          "dieu": "Điều 63",
+          "khoan": "Khoản 3",
+          "char_count": 1994,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D001",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "",
+          "char_count": 241,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D002",
+          "chuong": "",
+          "dieu": "Điều 2",
+          "khoan": "",
+          "char_count": 183,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D003",
+          "chuong": "",
+          "dieu": "Điều 3",
+          "khoan": "",
+          "char_count": 216,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D016",
+          "chuong": "",
+          "dieu": "Điều 16",
+          "khoan": "",
+          "char_count": 1855,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D004",
+          "chuong": "",
+          "dieu": "Điều 4",
+          "khoan": "",
+          "char_count": 696,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D005",
+          "chuong": "",
+          "dieu": "Điều 5",
+          "khoan": "Khoản 1–11",
+          "char_count": 2356,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D001",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "",
+          "char_count": 608,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D002",
+          "chuong": "",
+          "dieu": "Điều 2",
+          "khoan": "",
+          "char_count": 96,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D003",
+          "chuong": "",
+          "dieu": "Điều 3",
+          "khoan": "",
+          "char_count": 205,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D016",
+          "chuong": "",
+          "dieu": "Điều 16",
+          "khoan": "",
+          "char_count": 1648,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D004",
+          "chuong": "",
+          "dieu": "Điều 4",
+          "khoan": "",
+          "char_count": 474,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D005",
+          "chuong": "",
+          "dieu": "Điều 5",
+          "khoan": "Khoản 1–12",
+          "char_count": 1996,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D002",
+          "chuong": "",
+          "dieu": "Điều 2",
+          "khoan": "",
+          "char_count": 48,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D003",
+          "chuong": "",
+          "dieu": "Điều 3",
+          "khoan": "",
+          "char_count": 1816,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D004",
+          "chuong": "",
+          "dieu": "Điều 4",
+          "khoan": "",
+          "char_count": 495,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "08_nd_259_2026__D005",
+          "chuong": "",
+          "dieu": "Điều 5",
+          "khoan": "",
+          "char_count": 1370,
+          "min_questions_target": 4
+        }
+      ]
+    },
+    {
+      "doc_id": "09_tt_15_2026",
+      "doc_short": "TT 15/2026/TT-BGDĐT",
+      "doc_title": "Thông tư số 15/2026/TT-BGDĐT ban hành Điều lệ trường THCS, THPT và trường phổ thông có nhiều cấp học",
+      "num_articles": 46,
+      "num_chunks": 57,
+      "target_questions": 201,
+      "chunks": [
+        {
+          "chunk_id": "09_tt_15_2026__D001",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "",
+          "char_count": 152,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D002",
+          "chuong": "",
+          "dieu": "Điều 2",
+          "khoan": "",
+          "char_count": 910,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D003",
+          "chuong": "",
+          "dieu": "Điều 3",
+          "khoan": "",
+          "char_count": 1236,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D001",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 1",
+          "khoan": "",
+          "char_count": 764,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D002",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 2",
+          "khoan": "",
+          "char_count": 317,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D003_P1",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 3",
+          "khoan": "Khoản 1–6",
+          "char_count": 2238,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D003_P2",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 3",
+          "khoan": "Khoản 7–11",
+          "char_count": 1407,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D004",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 4",
+          "khoan": "",
+          "char_count": 1556,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D005",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 5",
+          "khoan": "",
+          "char_count": 1578,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D006",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 6",
+          "khoan": "",
+          "char_count": 955,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D007",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 7",
+          "khoan": "",
+          "char_count": 428,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D008",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 8",
+          "khoan": "",
+          "char_count": 465,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D009",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 9",
+          "khoan": "",
+          "char_count": 662,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D010_P1",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 10",
+          "khoan": "Khoản 1",
+          "char_count": 3539,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D010_P2",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 10",
+          "khoan": "Khoản 2–4",
+          "char_count": 2121,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D011",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 11",
+          "khoan": "",
+          "char_count": 1565,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D012",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 12",
+          "khoan": "",
+          "char_count": 406,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D013",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 13",
+          "khoan": "",
+          "char_count": 1456,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D014",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 14",
+          "khoan": "",
+          "char_count": 1251,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D015",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 15",
+          "khoan": "",
+          "char_count": 204,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D016_P1",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 16",
+          "khoan": "Khoản 1–5",
+          "char_count": 2209,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D016_P2",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 16",
+          "khoan": "Khoản 6–7",
+          "char_count": 877,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D017",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 17",
+          "khoan": "",
+          "char_count": 2028,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D018",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 18",
+          "khoan": "",
+          "char_count": 1062,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D019",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 19",
+          "khoan": "",
+          "char_count": 1050,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D020",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 20",
+          "khoan": "",
+          "char_count": 1304,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D021",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 21",
+          "khoan": "",
+          "char_count": 1706,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D022_P1",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 22",
+          "khoan": "Khoản 1–5",
+          "char_count": 2160,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D022_P2",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 22",
+          "khoan": "Khoản 6",
+          "char_count": 523,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D023",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 23",
+          "khoan": "",
+          "char_count": 595,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D024",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 24",
+          "khoan": "",
+          "char_count": 815,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D025",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 25",
+          "khoan": "",
+          "char_count": 241,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D026_P1",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 26",
+          "khoan": "Khoản 1–2",
+          "char_count": 1475,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D026_P2",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 26",
+          "khoan": "Khoản 3",
+          "char_count": 1523,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D027",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 27",
+          "khoan": "",
+          "char_count": 1653,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D028",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 28",
+          "khoan": "",
+          "char_count": 803,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D029",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 29",
+          "khoan": "",
+          "char_count": 273,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D030",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 30",
+          "khoan": "",
+          "char_count": 387,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D031_P1",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 31",
+          "khoan": "Khoản 1–3",
+          "char_count": 1793,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D031_P2",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 31",
+          "khoan": "Khoản 4",
+          "char_count": 890,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D032",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 32",
+          "khoan": "",
+          "char_count": 869,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D033",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 33",
+          "khoan": "",
+          "char_count": 1335,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D034_P1",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 34",
+          "khoan": "Khoản 1–2",
+          "char_count": 1153,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D034_P2",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 34",
+          "khoan": "Khoản 3",
+          "char_count": 1844,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D035",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 35",
+          "khoan": "",
+          "char_count": 1638,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D036",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 36",
+          "khoan": "",
+          "char_count": 2400,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D037_P1",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 37",
+          "khoan": "Khoản 1–2",
+          "char_count": 1096,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D037_P2",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 37",
+          "khoan": "Khoản 3–4",
+          "char_count": 1724,
+          "min_questions_target": 5
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D038",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 38",
+          "khoan": "",
+          "char_count": 1323,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D039",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 39",
+          "khoan": "",
+          "char_count": 364,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D040",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 40",
+          "khoan": "",
+          "char_count": 133,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D041",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 41",
+          "khoan": "",
+          "char_count": 886,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D042",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 42",
+          "khoan": "",
+          "char_count": 817,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D043",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 43",
+          "khoan": "",
+          "char_count": 1118,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D044",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 44",
+          "khoan": "",
+          "char_count": 595,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D045",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 45",
+          "khoan": "",
+          "char_count": 699,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09_tt_15_2026__D046",
+          "chuong": "Chương III: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC",
+          "dieu": "Điều 46",
+          "khoan": "",
+          "char_count": 2509,
+          "min_questions_target": 4
+        }
+      ]
+    },
+    {
+      "doc_id": "09b_dinh_chinh_tt_15_2026",
+      "doc_short": "Đính chính TT 15/2026",
+      "doc_title": "Đính chính Thông tư số 15/2026/TT-BGDĐT",
+      "num_articles": 3,
+      "num_chunks": 3,
+      "target_questions": 9,
+      "chunks": [
+        {
+          "chunk_id": "09b_dinh_chinh_tt_15_2026__D001",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "",
+          "char_count": 416,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09b_dinh_chinh_tt_15_2026__D002",
+          "chuong": "",
+          "dieu": "Điều 2",
+          "khoan": "",
+          "char_count": 291,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "09b_dinh_chinh_tt_15_2026__D003",
+          "chuong": "",
+          "dieu": "Điều 3",
+          "khoan": "",
+          "char_count": 919,
+          "min_questions_target": 3
+        }
+      ]
+    },
+    {
+      "doc_id": "10_tt_01_2023",
+      "doc_short": "TT 01/2023/TT-BGDĐT",
+      "doc_title": "Thông tư số 01/2023/TT-BGDĐT về Quy chế tổ chức và hoạt động của Trung tâm GDNN-GDTX",
+      "num_articles": 37,
+      "num_chunks": 41,
+      "target_questions": 127,
+      "chunks": [
+        {
+          "chunk_id": "10_tt_01_2023__D001",
+          "chuong": "",
+          "dieu": "Điều 1",
+          "khoan": "",
+          "char_count": 127,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D002",
+          "chuong": "",
+          "dieu": "Điều 2",
+          "khoan": "",
+          "char_count": 1497,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D001",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 1",
+          "khoan": "",
+          "char_count": 510,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D002",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 2",
+          "khoan": "",
+          "char_count": 656,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D003",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 3",
+          "khoan": "",
+          "char_count": 831,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D004_P1",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 4",
+          "khoan": "Khoản 1–4",
+          "char_count": 2352,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D004_P2",
+          "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+          "dieu": "Điều 4",
+          "khoan": "Khoản 5–11",
+          "char_count": 1796,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D005",
+          "chuong": "Chương II: TÔ CHỨC, BỘ MÁY CỦA TRUNG TÂM",
+          "dieu": "Điều 5",
+          "khoan": "",
+          "char_count": 320,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D006_P1",
+          "chuong": "Chương II: TÔ CHỨC, BỘ MÁY CỦA TRUNG TÂM",
+          "dieu": "Điều 6",
+          "khoan": "Khoản 2–3",
+          "char_count": 695,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D006_P2",
+          "chuong": "Chương II: TÔ CHỨC, BỘ MÁY CỦA TRUNG TÂM",
+          "dieu": "Điều 6",
+          "khoan": "Khoản 4",
+          "char_count": 2073,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D007",
+          "chuong": "Chương II: TÔ CHỨC, BỘ MÁY CỦA TRUNG TÂM",
+          "dieu": "Điều 7",
+          "khoan": "",
+          "char_count": 751,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D008",
+          "chuong": "Chương II: TÔ CHỨC, BỘ MÁY CỦA TRUNG TÂM",
+          "dieu": "Điều 8",
+          "khoan": "",
+          "char_count": 1109,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D009",
+          "chuong": "Chương II: TÔ CHỨC, BỘ MÁY CỦA TRUNG TÂM",
+          "dieu": "Điều 9",
+          "khoan": "",
+          "char_count": 597,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D010",
+          "chuong": "Chương II: TÔ CHỨC, BỘ MÁY CỦA TRUNG TÂM",
+          "dieu": "Điều 10",
+          "khoan": "",
+          "char_count": 1534,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D011",
+          "chuong": "Chương II: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC TRONG TRUNG TÂM",
+          "dieu": "Điều 11",
+          "khoan": "",
+          "char_count": 861,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D012",
+          "chuong": "Chương II: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC TRONG TRUNG TÂM",
+          "dieu": "Điều 12",
+          "khoan": "",
+          "char_count": 1792,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D013",
+          "chuong": "Chương II: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC TRONG TRUNG TÂM",
+          "dieu": "Điều 13",
+          "khoan": "",
+          "char_count": 900,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D014",
+          "chuong": "Chương II: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC TRONG TRUNG TÂM",
+          "dieu": "Điều 14",
+          "khoan": "",
+          "char_count": 1971,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D015",
+          "chuong": "Chương II: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC TRONG TRUNG TÂM",
+          "dieu": "Điều 15",
+          "khoan": "",
+          "char_count": 1977,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D016",
+          "chuong": "Chương II: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC TRONG TRUNG TÂM",
+          "dieu": "Điều 16",
+          "khoan": "",
+          "char_count": 1230,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D017",
+          "chuong": "Chương II: TÔ CHỨC HOẠT ĐỘNG GIÁO DỤC TRONG TRUNG TÂM",
+          "dieu": "Điều 17",
+          "khoan": "",
+          "char_count": 290,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D018",
+          "chuong": "Chương IV: GIÁO VIÊN VÀ NHÂN VIÊN",
+          "dieu": "Điều 18",
+          "khoan": "",
+          "char_count": 279,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D019",
+          "chuong": "Chương IV: GIÁO VIÊN VÀ NHÂN VIÊN",
+          "dieu": "Điều 19",
+          "khoan": "",
+          "char_count": 724,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D020",
+          "chuong": "Chương IV: GIÁO VIÊN VÀ NHÂN VIÊN",
+          "dieu": "Điều 20",
+          "khoan": "",
+          "char_count": 1120,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D021",
+          "chuong": "Chương IV: GIÁO VIÊN VÀ NHÂN VIÊN",
+          "dieu": "Điều 21",
+          "khoan": "",
+          "char_count": 237,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D022",
+          "chuong": "Chương IV: GIÁO VIÊN VÀ NHÂN VIÊN",
+          "dieu": "Điều 22",
+          "khoan": "",
+          "char_count": 1099,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D023",
+          "chuong": "Chương V: HỌC VIÊN",
+          "dieu": "Điều 23",
+          "khoan": "",
+          "char_count": 119,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D024",
+          "chuong": "Chương V: HỌC VIÊN",
+          "dieu": "Điều 24",
+          "khoan": "",
+          "char_count": 459,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D025",
+          "chuong": "Chương V: HỌC VIÊN",
+          "dieu": "Điều 25",
+          "khoan": "",
+          "char_count": 942,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D026",
+          "chuong": "Chương V: HỌC VIÊN",
+          "dieu": "Điều 26",
+          "khoan": "",
+          "char_count": 271,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D027",
+          "chuong": "Chương VI: TÀI CHÍNH VÀ TÀI SẲN",
+          "dieu": "Điều 27",
+          "khoan": "",
+          "char_count": 591,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D028",
+          "chuong": "Chương VI: TÀI CHÍNH VÀ TÀI SẲN",
+          "dieu": "Điều 28",
+          "khoan": "",
+          "char_count": 1846,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D029",
+          "chuong": "Chương VI: TÀI CHÍNH VÀ TÀI SẲN",
+          "dieu": "Điều 29",
+          "khoan": "",
+          "char_count": 544,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D030",
+          "chuong": "Chương VI: QUAN HỆ GIỮA TRUNG TÂM VỚI CÁC CƠ QUAN, TỎ CHỨC KHÁC",
+          "dieu": "Điều 30",
+          "khoan": "",
+          "char_count": 557,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D031",
+          "chuong": "Chương VI: QUAN HỆ GIỮA TRUNG TÂM VỚI CÁC CƠ QUAN, TỎ CHỨC KHÁC",
+          "dieu": "Điều 31",
+          "khoan": "",
+          "char_count": 875,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D032",
+          "chuong": "Chương VI: QUAN HỆ GIỮA TRUNG TÂM VỚI CÁC CƠ QUAN, TỎ CHỨC KHÁC",
+          "dieu": "Điều 32",
+          "khoan": "",
+          "char_count": 484,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D033",
+          "chuong": "Chương VII: TÔ CHỨC THỰC HIỆN",
+          "dieu": "Điều 33",
+          "khoan": "",
+          "char_count": 643,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D034",
+          "chuong": "Chương VII: TÔ CHỨC THỰC HIỆN",
+          "dieu": "Điều 34",
+          "khoan": "",
+          "char_count": 750,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D035",
+          "chuong": "Chương VII: TÔ CHỨC THỰC HIỆN",
+          "dieu": "Điều 35",
+          "khoan": "",
+          "char_count": 1034,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D036",
+          "chuong": "Chương VII: TÔ CHỨC THỰC HIỆN",
+          "dieu": "Điều 36",
+          "khoan": "",
+          "char_count": 821,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "10_tt_01_2023__D037",
+          "chuong": "Chương VII: TÔ CHỨC THỰC HIỆN",
+          "dieu": "Điều 37",
+          "khoan": "",
+          "char_count": 410,
+          "min_questions_target": 2
+        }
+      ]
+    },
+    {
+      "doc_id": "11_tt_03_2026",
+      "doc_short": "TT 03/2026/TT-BGDĐT",
+      "doc_title": "Thông tư số 03/2026/TT-BGDĐT Quy định quy tắc ứng xử của nhà giáo",
+      "num_articles": 15,
+      "num_chunks": 15,
+      "target_questions": 47,
+      "chunks": [
+        {
+          "chunk_id": "11_tt_03_2026__D001",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 1",
+          "khoan": "",
+          "char_count": 520,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "11_tt_03_2026__D002",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 2",
+          "khoan": "",
+          "char_count": 714,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "11_tt_03_2026__D003",
+          "chuong": "Chương I: QUY ĐỊNH CHUNG",
+          "dieu": "Điều 3",
+          "khoan": "",
+          "char_count": 780,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "11_tt_03_2026__D004",
+          "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+          "dieu": "Điều 4",
+          "khoan": "",
+          "char_count": 2245,
+          "min_questions_target": 4
+        },
+        {
+          "chunk_id": "11_tt_03_2026__D005",
+          "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+          "dieu": "Điều 5",
+          "khoan": "",
+          "char_count": 1189,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "11_tt_03_2026__D006",
+          "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+          "dieu": "Điều 6",
+          "khoan": "",
+          "char_count": 512,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "11_tt_03_2026__D007",
+          "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+          "dieu": "Điều 7",
+          "khoan": "",
+          "char_count": 545,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "11_tt_03_2026__D008",
+          "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+          "dieu": "Điều 8",
+          "khoan": "",
+          "char_count": 683,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "11_tt_03_2026__D009",
+          "chuong": "Chương II: NỘI DUNG QUY TẮC ỨNG XỬ",
+          "dieu": "Điều 9",
+          "khoan": "",
+          "char_count": 1114,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "11_tt_03_2026__D010",
+          "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+          "dieu": "Điều 10",
+          "khoan": "",
+          "char_count": 313,
+          "min_questions_target": 2
+        },
+        {
+          "chunk_id": "11_tt_03_2026__D011",
+          "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+          "dieu": "Điều 11",
+          "khoan": "",
+          "char_count": 1164,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "11_tt_03_2026__D012",
+          "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+          "dieu": "Điều 12",
+          "khoan": "",
+          "char_count": 701,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "11_tt_03_2026__D013",
+          "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+          "dieu": "Điều 13",
+          "khoan": "",
+          "char_count": 918,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "11_tt_03_2026__D014",
+          "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+          "dieu": "Điều 14",
+          "khoan": "",
+          "char_count": 562,
+          "min_questions_target": 3
+        },
+        {
+          "chunk_id": "11_tt_03_2026__D015",
+          "chuong": "Chương III: TỔ CHỨC THỰC HIỆN",
+          "dieu": "Điều 15",
+          "khoan": "",
+          "char_count": 1405,
+          "min_questions_target": 5
+        }
+      ]
+    }
+  ]
+}

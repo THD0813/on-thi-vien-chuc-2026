@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-02T14:33:44.784918+00:00",
+  "total_documents": 12,
+  "total_questions": 1854,
+  "documents": [
+    {
+      "doc_id": "01_luat_vien_chuc_129_2025",
+      "doc_short": "Luật Viên chức 2025",
+      "doc_title": "Luật Viên chức số 129/2025/QH15",
+      "num_articles": 43,
+      "num_chunks": 43,
+      "question_count": 140,
+      "file": "01_luat_vien_chuc_129_2025.json"
+    },
+    {
+      "doc_id": "02_luat_giao_duc_43_2019",
+      "doc_short": "Luật Giáo dục 2019",
+      "doc_title": "Luật Giáo dục số 43/2019/QH14",
+      "num_articles": 115,
+      "num_chunks": 116,
+      "question_count": 354,
+      "file": "02_luat_giao_duc_43_2019.json"
+    },
+    {
+      "doc_id": "03_luat_sua_doi_gd_123_2025",
+      "doc_short": "Luật Sửa đổi GD 2025",
+      "doc_title": "Luật Sửa đổi, bổ sung một số điều của Luật Giáo dục số 123/2025/QH15",
+      "num_articles": 3,
+      "num_chunks": 19,
+      "question_count": 77,
+      "file": "03_luat_sua_doi_gd_123_2025.json"
+    },
+    {
+      "doc_id": "04_luat_nha_giao_73_2025",
+      "doc_short": "Luật Nhà giáo 2025",
+      "doc_title": "Luật Nhà giáo số 73/2025/QH15",
+      "num_articles": 42,
+      "num_chunks": 42,
+      "question_count": 133,
+      "file": "04_luat_nha_giao_73_2025.json"
+    },
+    {
+      "doc_id": "05_nd_93_2026",
+      "doc_short": "NĐ 93/2026/NĐ-CP",
+      "doc_title": "Nghị định số 93/2026/NĐ-CP hướng dẫn Luật Nhà giáo",
+      "num_articles": 26,
+      "num_chunks": 35,
+      "question_count": 132,
+      "file": "05_nd_93_2026.json"
+    },
+    {
+      "doc_id": "06_nd_233_2026",
+      "doc_short": "NĐ 233/2026/NĐ-CP",
+      "doc_title": "Nghị định số 233/2026/NĐ-CP về đánh giá, xếp loại chất lượng ĐVSNCL và viên chức",
+      "num_articles": 21,
+      "num_chunks": 24,
+      "question_count": 101,
+      "file": "06_nd_233_2026.json"
+    },
+    {
+      "doc_id": "07_nd_234_2026",
+      "doc_short": "NĐ 234/2026/NĐ-CP",
+      "doc_title": "Nghị định số 234/2026/NĐ-CP về xử lý kỷ luật viên chức",
+      "num_articles": 26,
+      "num_chunks": 34,
+      "question_count": 124,
+      "file": "07_nd_234_2026.json"
+    },
+    {
+      "doc_id": "08_nd_259_2026",
+      "doc_short": "NĐ 259/2026/NĐ-CP",
+      "doc_title": "Nghị định số 259/2026/NĐ-CP về tuyển dụng, sử dụng và quản lý viên chức",
+      "num_articles": 63,
+      "num_chunks": 106,
+      "question_count": 408,
+      "file": "08_nd_259_2026.json"
+    },
+    {
+      "doc_id": "09_tt_15_2026",
+      "doc_short": "TT 15/2026/TT-BGDĐT",
+      "doc_title": "Thông tư số 15/2026/TT-BGDĐT ban hành Điều lệ trường THCS, THPT và trường phổ thông có nhiều cấp học",
+      "num_articles": 46,
+      "num_chunks": 57,
+      "question_count": 201,
+      "file": "09_tt_15_2026.json"
+    },
+    {
+      "doc_id": "09b_dinh_chinh_tt_15_2026",
+      "doc_short": "Đính chính TT 15/2026",
+      "doc_title": "Đính chính Thông tư số 15/2026/TT-BGDĐT",
+      "num_articles": 3,
+      "num_chunks": 3,
+      "question_count": 10,
+      "file": "09b_dinh_chinh_tt_15_2026.json"
+    },
+    {
+      "doc_id": "10_tt_01_2023",
+      "doc_short": "TT 01/2023/TT-BGDĐT",
+      "doc_title": "Thông tư số 01/2023/TT-BGDĐT về Quy chế tổ chức và hoạt động của Trung tâm GDNN-GDTX",
+      "num_articles": 37,
+      "num_chunks": 41,
+      "question_count": 127,
+      "file": "10_tt_01_2023.json"
+    },
+    {
+      "doc_id": "11_tt_03_2026",
+      "doc_short": "TT 03/2026/TT-BGDĐT",
+      "doc_title": "Thông tư số 03/2026/TT-BGDĐT Quy định quy tắc ứng xử của nhà giáo",
+      "num_articles": 15,
+      "num_chunks": 15,
+      "question_count": 47,
+      "file": "11_tt_03_2026.json"
+    }
+  ]
+}

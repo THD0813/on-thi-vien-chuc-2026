@@ -1,0 +1,2795 @@
+[
+  {
+    "id": "04_LNG_D001_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D001",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 1. Phạm vi điều chỉnh",
+      "khoan": "",
+      "quote": "Luật này quy định về hoạt động nghề nghiệp, quyền và nghĩa vụ của nhà giáo; chức danh, chuẩn nghề nghiệp nhà giáo; tuyển dụng, sử dụng nhà giáo; chính sách tiền lương, đãi ngộ đối với nhà giáo; đào tạo, bồi dưỡng và hợp tác quốc tế đối với nhà giáo; tôn vinh, khen thưởng và xử lý vi phạm đối với nhà giáo; quản lý nhà giáo."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo Điều 1 Luật Nhà giáo, nội dung nào sau đây thuộc phạm vi điều chỉnh của Luật?",
+    "options": [
+      "A. Quy hoạch mạng lưới cơ sở giáo dục đại học và cơ chế tự chủ tài chính của các trường công lập.",
+      "B. Chương trình giáo dục phổ thông, chuẩn đầu ra của người học và kiểm định chất lượng giáo dục.",
+      "C. Hoạt động nghề nghiệp, quyền và nghĩa vụ của nhà giáo; chức danh, chuẩn nghề nghiệp nhà giáo.",
+      "D. Chính sách học bổng, miễn giảm học phí và tín dụng ưu đãi đối với học sinh, sinh viên."
+    ],
+    "correct_index": 2,
+    "explanation": "Điều 1 Luật Nhà giáo quy định phạm vi điều chỉnh bao gồm: hoạt động nghề nghiệp, quyền và nghĩa vụ của nhà giáo; chức danh, chuẩn nghề nghiệp nhà giáo; tuyển dụng, sử dụng; chính sách tiền lương, đãi ngộ; đào tạo, bồi dưỡng và hợp tác quốc tế; tôn vinh, khen thưởng, xử lý vi phạm và quản lý nhà giáo."
+  },
+  {
+    "id": "04_LNG_D001_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D001",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 1. Phạm vi điều chỉnh",
+      "khoan": "",
+      "quote": "tuyển dụng, sử dụng nhà giáo; chính sách tiền lương, đãi ngộ đối với nhà giáo; đào tạo, bồi dưỡng và hợp tác quốc tế đối với nhà giáo; tôn vinh, khen thưởng và xử lý vi phạm đối với nhà giáo; quản lý nhà giáo."
+    },
+    "question_type": "phu_dinh",
+    "question": "Nội dung nào sau đây KHÔNG thuộc phạm vi điều chỉnh của Luật Nhà giáo theo Điều 1?",
+    "options": [
+      "A. Tuyển dụng, sử dụng và quản lý nhà giáo.",
+      "B. Quy định về tổ chức thi tốt nghiệp trung học phổ thông.",
+      "C. Chính sách tiền lương, đãi ngộ đối với nhà giáo.",
+      "D. Tôn vinh, khen thưởng và xử lý vi phạm đối với nhà giáo."
+    ],
+    "correct_index": 1,
+    "explanation": "Điều 1 Luật Nhà giáo không điều chỉnh việc tổ chức thi tốt nghiệp trung học phổ thông; các nội dung về tuyển dụng, sử dụng, quản lý, tiền lương, đãi ngộ, tôn vinh, khen thưởng và xử lý vi phạm đối với nhà giáo đều thuộc phạm vi điều chỉnh của Luật."
+  },
+  {
+    "id": "04_LNG_D002_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D002",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 2. Đối tượng áp dụng",
+      "khoan": "Khoản 1",
+      "quote": "1. Nhà giáo được tuyển dụng làm nhiệm vụ giảng dạy, giáo dục trong cơ sở giáo dục thuộc hệ thống giáo dục quốc dân."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo Điều 2 Luật Nhà giáo, đối tượng áp dụng là nhà giáo phải đáp ứng điều kiện nào sau đây?",
+    "options": [
+      "A. Chỉ áp dụng đối với nhà giáo đang giảng dạy tại các cơ sở giáo dục công lập.",
+      "B. Mọi cá nhân tham gia giảng dạy tự do hoặc dạy thêm ngoài nhà trường.",
+      "C. Nhà giáo được tuyển dụng làm nhiệm vụ giảng dạy, giáo dục trong cơ sở giáo dục thuộc hệ thống giáo dục quốc dân.",
+      "D. Chỉ áp dụng đối với nhà giáo có chức danh giáo sư, phó giáo sư hoặc giáo viên chính."
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 1 Điều 2 quy định đối tượng áp dụng là nhà giáo được tuyển dụng làm nhiệm vụ giảng dạy, giáo dục trong cơ sở giáo dục thuộc hệ thống giáo dục quốc dân."
+  },
+  {
+    "id": "04_LNG_D002_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D002",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 2. Đối tượng áp dụng",
+      "khoan": "Khoản 2, Khoản 3",
+      "quote": "2. Cơ quan quản lý nhà nước về giáo dục, cơ quan quản lý giáo dục, cơ sở giáo dục thuộc hệ thống giáo dục quốc dân. 3. Tổ chức, cá nhân có liên quan đến hoạt động nghề nghiệp của nhà giáo."
+    },
+    "question_type": "phu_dinh",
+    "question": "Theo Điều 2 Luật Nhà giáo, đối tượng nào sau đây KHÔNG thuộc đối tượng áp dụng của Luật?",
+    "options": [
+      "A. Cơ quan quản lý nhà nước về giáo dục và cơ quan quản lý giáo dục.",
+      "B. Cơ sở giáo dục thuộc hệ thống giáo dục quốc dân.",
+      "C. Tổ chức, cá nhân có liên quan đến hoạt động nghề nghiệp của nhà giáo.",
+      "D. Tổ chức kinh doanh dịch vụ giải trí không liên quan đến hoạt động nghề nghiệp của nhà giáo."
+    ],
+    "correct_index": 3,
+    "explanation": "Điều 2 quy định 3 nhóm đối tượng áp dụng gồm: nhà giáo được tuyển dụng trong hệ thống giáo dục quốc dân; cơ quan quản lý nhà nước về giáo dục, cơ quan quản lý giáo dục, cơ sở giáo dục; tổ chức, cá nhân có liên quan đến hoạt động nghề nghiệp của nhà giáo."
+  },
+  {
+    "id": "04_LNG_D003_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D003",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 3. Vị trí, vai trò của nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "1. Nhà giáo là lực lượng nòng cốt của ngành giáo dục, có vị thế quan trọng trong xã hội, được tôn trọng, bảo vệ, tôn vinh."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 1 Điều 3 Luật Nhà giáo, vị trí của nhà giáo được xác định như thế nào?",
+    "options": [
+      "A. Là lực lượng bổ trợ cho công tác quản lý hành chính giáo dục ở địa phương.",
+      "B. Là lực lượng tình nguyện xã hội tham gia phổ cập kiến thức cơ bản.",
+      "C. Là đội ngũ chuyên môn độc lập, không chịu sự quản lý của cơ sở giáo dục.",
+      "D. Là lực lượng nòng cốt của ngành giáo dục, có vị thế quan trọng trong xã hội, được tôn trọng, bảo vệ, tôn vinh."
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 1 Điều 3 khẳng định: Nhà giáo là lực lượng nòng cốt của ngành giáo dục, có vị thế quan trọng trong xã hội, được tôn trọng, bảo vệ, tôn vinh."
+  },
+  {
+    "id": "04_LNG_D003_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D003",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 3. Vị trí, vai trò của nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "2. Nhà giáo có vai trò quyết định trong việc bảo đảm chất lượng giáo dục; có vai trò quan trọng trong việc xây dựng nguồn nhân lực, xây dựng xã hội học tập, xã hội số và xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 2 Điều 3 Luật Nhà giáo, nhà giáo có vai trò quyết định trong việc nào sau đây?",
+    "options": [
+      "A. Quyết định nguồn ngân sách đầu tư cho các cơ sở giáo dục công lập.",
+      "B. Quyết định trong việc bảo đảm chất lượng giáo dục.",
+      "C. Quyết định trong việc ban hành khung chương trình giáo dục quốc gia.",
+      "D. Quyết định cơ cấu tổ chức bộ máy của cơ quan quản lý giáo dục."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 2 Điều 3 quy định nhà giáo có vai trò quyết định trong việc bảo đảm chất lượng giáo dục; có vai trò quan trọng trong xây dựng nguồn nhân lực, xã hội học tập, xã hội số và nền văn hóa tiên tiến, đậm đà bản sắc dân tộc."
+  },
+  {
+    "id": "04_LNG_D004_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D004",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 4. Giải thích từ ngữ",
+      "khoan": "Khoản 1",
+      "quote": "1. Giáo viên là nhà giáo giảng dạy, giáo dục chương trình giáo dục mầm non, chương trình giáo dục phổ thông, chương trình giáo dục thường xuyên, chương trình dự bị đại học, chương trình giáo dục đặc biệt đối với người khuyết tật; giảng dạy, giáo dục chương trình đào tạo trình độ sơ cấp, trình độ trung cấp trong cơ sở giáo dục nghề nghiệp."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 1 Điều 4 Luật Nhà giáo, nhà giáo giảng dạy chương trình đào tạo nào trong cơ sở giáo dục nghề nghiệp được gọi là 'giáo viên'?",
+    "options": [
+      "A. Trình độ cao đẳng và trình độ đại học.",
+      "B. Trình độ sơ cấp và trình độ trung cấp.",
+      "C. Chỉ trình độ sơ cấp và bồi dưỡng ngắn hạn.",
+      "D. Tất cả các trình độ từ sơ cấp đến cao đẳng."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 1 Điều 4 quy định giáo viên là nhà giáo giảng dạy, giáo dục chương trình mầm non, phổ thông, giáo dục thường xuyên, dự bị đại học, giáo dục đặc biệt; và giảng dạy, giáo dục chương trình đào tạo trình độ sơ cấp, trung cấp trong cơ sở giáo dục nghề nghiệp."
+  },
+  {
+    "id": "04_LNG_D004_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D004",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 4. Giải thích từ ngữ",
+      "khoan": "Khoản 2",
+      "quote": "2. Giảng viên là nhà giáo giảng dạy chương trình đào tạo từ trình độ cao đẳng trở lên; chương trình đào tạo, bồi dưỡng cán bộ, công chức, viên chức trong các trường của cơ quan nhà nước, tổ chức chính trị..."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 2 Điều 4 Luật Nhà giáo, 'Giảng viên' là nhà giáo giảng dạy chương trình đào tạo từ trình độ nào trở lên?",
+    "options": [
+      "A. Từ trình độ cao đẳng trở lên.",
+      "B. Từ trình độ đại học trở lên.",
+      "C. Từ trình độ trung cấp trở lên.",
+      "D. Từ trình độ thạc sĩ trở lên."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 2 Điều 4 nêu rõ: Giảng viên là nhà giáo giảng dạy chương trình đào tạo từ trình độ cao đẳng trở lên (cùng các chương trình đào tạo, bồi dưỡng trong trường của cơ quan nhà nước, tổ chức chính trị, lực lượng vũ trang nhân dân)."
+  },
+  {
+    "id": "04_LNG_D004_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D004",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 4. Giải thích từ ngữ",
+      "khoan": "Khoản 8, Khoản 9",
+      "quote": "8. Điều động nhà giáo là việc chuyển nhà giáo từ cơ sở giáo dục công lập này sang cơ sở giáo dục công lập khác hoặc chuyển nhà giáo từ cơ sở giáo dục công lập sang cơ quan quản lý giáo dục theo yêu cầu của cấp có thẩm quyền. 9. Thuyên chuyển nhà giáo là việc nhà giáo chuyển từ cơ sở giáo dục công lập này đến cơ sở giáo dục công lập khác hoặc cơ quan, đơn vị khác theo nguyện vọng cá nhân."
+    },
+    "question_type": "tinh_huong",
+    "question": "Cô A đang giảng dạy tại một trường THPT công lập và nộp đơn xin chuyển công tác về một trường THPT công lập gần nhà để tiện chăm sóc gia đình. Theo Điều 4 Luật Nhà giáo, trường hợp này được gọi là gì?",
+    "options": [
+      "A. Điều động nhà giáo.",
+      "B. Biệt phái nhà giáo.",
+      "C. Luân chuyển nhà giáo.",
+      "D. Thuyên chuyển nhà giáo."
+    ],
+    "correct_index": 3,
+    "explanation": "Theo khoản 9 Điều 4, thuyên chuyển nhà giáo là việc nhà giáo chuyển từ cơ sở giáo dục công lập này đến cơ sở giáo dục công lập khác hoặc cơ quan, đơn vị khác theo nguyện vọng cá nhân (khác với điều động là theo yêu cầu của cấp có thẩm quyền)."
+  },
+  {
+    "id": "04_LNG_D004_04",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D004",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 4. Giải thích từ ngữ",
+      "khoan": "Khoản 4, Khoản 6",
+      "quote": "4. Cơ sở giáo dục ngoài công lập là cơ sở giáo dục dân lập, cơ sở giáo dục tư thục thuộc hệ thống giáo dục quốc dân. 6. Người đứng đầu cơ sở giáo dục là hiệu trưởng, giám đốc của cơ sở giáo dục, chịu trách nhiệm quản lý, điều hành hoạt động của cơ sở giáo dục."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 4 Điều 4 Luật Nhà giáo, cơ sở giáo dục ngoài công lập bao gồm những loại hình nào thuộc hệ thống giáo dục quốc dân?",
+    "options": [
+      "A. Cơ sở giáo dục dân lập và cơ sở giáo dục tư thục.",
+      "B. Cơ sở giáo dục bán công và cơ sở giáo dục dân lập.",
+      "C. Cơ sở giáo dục tư thục và trung tâm dạy thêm tự do.",
+      "D. Cơ sở giáo dục liên kết quốc tế và cơ sở giáo dục tự chủ."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 4 Điều 4 quy định cơ sở giáo dục ngoài công lập là cơ sở giáo dục dân lập, cơ sở giáo dục tư thục thuộc hệ thống giáo dục quốc dân."
+  },
+  {
+    "id": "04_LNG_D005_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D005",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 5. Nguyên tắc quản lý và phát triển nhà giáo",
+      "khoan": "Khoản 4",
+      "quote": "4. Tôn trọng và bảo đảm quyền tự chủ, sáng tạo trong hoạt động chuyên môn của nhà giáo."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo Điều 5 Luật Nhà giáo, một trong các nguyên tắc quản lý và phát triển nhà giáo là gì?",
+    "options": [
+      "A. Thực hiện tập trung thống nhất tuyệt đối, không phân cấp cho địa phương.",
+      "B. Tôn trọng và bảo đảm quyền tự chủ, sáng tạo trong hoạt động chuyên môn của nhà giáo.",
+      "C. Ưu tiên tuyệt đối việc kiểm tra hành chính định kỳ thay cho bồi dưỡng chuyên môn.",
+      "D. Giao toàn bộ quyền quản lý nhà giáo cho các tổ chức xã hội nghề nghiệp."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 4 Điều 5 quy định nguyên tắc: Tôn trọng và bảo đảm quyền tự chủ, sáng tạo trong hoạt động chuyên môn của nhà giáo."
+  },
+  {
+    "id": "04_LNG_D005_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D005",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 5. Nguyên tắc quản lý và phát triển nhà giáo",
+      "khoan": "Khoản 6",
+      "quote": "6. Bảo đảm quyền tự chủ gắn với trách nhiệm giải trình của cơ sở giáo dục trong quản lý và phát triển nhà giáo."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 6 Điều 5 Luật Nhà giáo, quyền tự chủ của cơ sở giáo dục trong quản lý và phát triển nhà giáo phải gắn với yếu tố nào?",
+    "options": [
+      "A. Trách nhiệm giải trình của cơ sở giáo dục.",
+      "B. Nguồn thu học phí của cơ sở giáo dục.",
+      "C. Chỉ tiêu tuyển sinh hàng năm.",
+      "D. Ý kiến chấp thuận của toàn thể phụ huynh học sinh."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 6 Điều 5 quy định: Bảo đảm quyền tự chủ gắn với trách nhiệm giải trình của cơ sở giáo dục trong quản lý và phát triển nhà giáo."
+  },
+  {
+    "id": "04_LNG_D005_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D005",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 5. Nguyên tắc quản lý và phát triển nhà giáo",
+      "khoan": "Khoản 1, 2, 3, 5",
+      "quote": "1. Bảo đảm phù hợp với chủ trương, đường lối của Đảng, chính sách, pháp luật của Nhà nước. 2. Thực hiện chuẩn hóa, nâng cao chất lượng đội ngũ nhà giáo. 3. Thực hiện bình đẳng giới. 5. Thực hiện phân quyền, phân cấp; có sự phối hợp giữa các cơ quan quản lý nhà nước trong quản lý và phát triển nhà giáo."
+    },
+    "question_type": "phu_dinh",
+    "question": "Nội dung nào sau đây KHÔNG phải là nguyên tắc quản lý và phát triển nhà giáo được quy định tại Điều 5 Luật Nhà giáo?",
+    "options": [
+      "A. Thực hiện chuẩn hóa, nâng cao chất lượng đội ngũ nhà giáo.",
+      "B. Thực hiện bình đẳng giới.",
+      "C. Thực hiện phân quyền, phân cấp; có sự phối hợp giữa các cơ quan quản lý nhà nước.",
+      "D. Thực hiện cơ chế thị trường hoàn toàn trong việc xác định biên chế nhà giáo."
+    ],
+    "correct_index": 3,
+    "explanation": "Điều 5 quy định 6 nguyên tắc quản lý và phát triển nhà giáo, trong đó không có nguyên tắc thực hiện cơ chế thị trường hoàn toàn trong xác định biên chế."
+  },
+  {
+    "id": "04_LNG_D006_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D006",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 6. Chính sách của Nhà nước về xây dựng và phát triển đội ngũ nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "1. Nhà nước giữ vai trò chủ đạo trong xây dựng và phát triển đội ngũ nhà giáo; bảo đảm số lượng, cơ cấu và chất lượng đội ngũ nhà giáo."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 1 Điều 6 Luật Nhà giáo, Nhà nước giữ vai trò như thế nào trong xây dựng và phát triển đội ngũ nhà giáo?",
+    "options": [
+      "A. Vai trò hỗ trợ gián tiếp cho các tổ chức xã hội.",
+      "B. Vai trò định hướng chung, giao hoàn toàn cho doanh nghiệp đầu tư.",
+      "C. Vai trò giám sát thuần túy đối với các cơ sở giáo dục ngoài công lập.",
+      "D. Vai trò chủ đạo, bảo đảm số lượng, cơ cấu và chất lượng đội ngũ nhà giáo."
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 1 Điều 6 quy định: Nhà nước giữ vai trò chủ đạo trong xây dựng và phát triển đội ngũ nhà giáo; bảo đảm số lượng, cơ cấu và chất lượng đội ngũ nhà giáo."
+  },
+  {
+    "id": "04_LNG_D006_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D006",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 6. Chính sách của Nhà nước về xây dựng và phát triển đội ngũ nhà giáo",
+      "khoan": "Khoản 2, Khoản 5",
+      "quote": "2. Thu hút, trọng dụng người có trình độ cao, người có tài năng, người có năng khiếu đặc biệt, người có kỹ năng nghề cao làm nhà giáo. 5. Ưu tiên về tiền lương, chế độ đãi ngộ đối với nhà giáo."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 2 Điều 6 Luật Nhà giáo, Nhà nước có chính sách thu hút, trọng dụng những đối tượng nào làm nhà giáo?",
+    "options": [
+      "A. Chỉ thu hút người đã nghỉ hưu có kinh nghiệm quản lý doanh nghiệp.",
+      "B. Chỉ thu hút sinh viên tốt nghiệp loại xuất sắc từ các trường đại học sư phạm trọng điểm.",
+      "C. Chỉ thu hút cán bộ quản lý hành chính chuyển ngành sang giảng dạy.",
+      "D. Người có trình độ cao, người có tài năng, người có năng khiếu đặc biệt, người có kỹ năng nghề cao."
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 2 Điều 6 quy định chính sách thu hút, trọng dụng người có trình độ cao, người có tài năng, người có năng khiếu đặc biệt, người có kỹ năng nghề cao làm nhà giáo."
+  },
+  {
+    "id": "04_LNG_D006_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D006",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 6. Chính sách của Nhà nước về xây dựng và phát triển đội ngũ nhà giáo",
+      "khoan": "Khoản 3",
+      "quote": "3. Thu hút nhà giáo tham gia giảng dạy, giáo dục ở vùng đồng bào dân tộc thiểu số, miền núi, biên giới, hải đảo và vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 3 Điều 6 Luật Nhà giáo, Nhà nước có chính sách thu hút nhà giáo tham gia giảng dạy, giáo dục ở những địa bàn nào?",
+    "options": [
+      "A. Chỉ ở các xã đặc biệt khó khăn vùng bãi ngang ven biển và hải đảo.",
+      "B. Chỉ ở các huyện đảo và xã biên giới đất liền.",
+      "C. Ở các khu công nghiệp, khu chế xuất và vùng nông thôn đồng bằng.",
+      "D. Ở vùng đồng bào dân tộc thiểu số, miền núi, biên giới, hải đảo và vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn."
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 3 Điều 6 nêu rõ địa bàn thu hút nhà giáo gồm: vùng đồng bào dân tộc thiểu số, miền núi, biên giới, hải đảo và vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn."
+  },
+  {
+    "id": "04_LNG_D006_04",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D006",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 6. Chính sách của Nhà nước về xây dựng và phát triển đội ngũ nhà giáo",
+      "khoan": "Khoản 4, 6, 7, 8, 9",
+      "quote": "4. Bảo vệ uy tín, danh dự, nhân phẩm của nhà giáo trong hoạt động nghề nghiệp. 5. Ưu tiên về tiền lương, chế độ đãi ngộ đối với nhà giáo. 6. Khuyến khích nhà giáo đổi mới, sáng tạo trong hoạt động nghề nghiệp. 7. Hỗ trợ đào tạo, bồi dưỡng phát triển nghề nghiệp liên tục đối với nhà giáo."
+    },
+    "question_type": "phu_dinh",
+    "question": "Nội dung nào sau đây KHÔNG thuộc chính sách của Nhà nước về xây dựng và phát triển đội ngũ nhà giáo tại Điều 6 Luật Nhà giáo?",
+    "options": [
+      "A. Ưu tiên về tiền lương, chế độ đãi ngộ đối với nhà giáo.",
+      "B. Hỗ trợ đào tạo, bồi dưỡng phát triển nghề nghiệp liên tục đối với nhà giáo.",
+      "C. Miễn toàn bộ nghĩa vụ nghiên cứu khoa học đối với giảng viên đại học.",
+      "D. Huy động các nguồn lực xã hội cho việc xây dựng và phát triển đội ngũ nhà giáo."
+    ],
+    "correct_index": 2,
+    "explanation": "Điều 6 không có chính sách miễn nghĩa vụ nghiên cứu khoa học đối với giảng viên đại học; ngược lại, nghiên cứu khoa học là nhiệm vụ và nghĩa vụ của nhà giáo."
+  },
+  {
+    "id": "04_LNG_D007_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D007",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 7. Hoạt động nghề nghiệp của nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "1. Hoạt động nghề nghiệp của nhà giáo là hoạt động có tính chuyên nghiệp, đổi mới, sáng tạo, giúp người học phát triển toàn diện phẩm chất, năng lực thông qua việc giảng dạy, giáo dục và nêu gương cho người học."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 1 Điều 7 Luật Nhà giáo, hoạt động nghề nghiệp của nhà giáo có đặc điểm và mục đích gì?",
+    "options": [
+      "A. Là hoạt động hành chính sự nghiệp nhằm quản lý hồ sơ, sổ sách học tập của học sinh.",
+      "B. Là hoạt động truyền thụ kiến thức đơn thuần theo giáo trình có sẵn để người học vượt qua các kỳ thi.",
+      "C. Là hoạt động có tính chuyên nghiệp, đổi mới, sáng tạo, giúp người học phát triển toàn diện phẩm chất, năng lực thông qua việc giảng dạy, giáo dục và nêu gương cho người học.",
+      "D. Là hoạt động cung ứng dịch vụ đào tạo theo yêu cầu thương mại của thị trường lao động."
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 1 Điều 7 định nghĩa hoạt động nghề nghiệp của nhà giáo là hoạt động có tính chuyên nghiệp, đổi mới, sáng tạo, giúp người học phát triển toàn diện phẩm chất, năng lực thông qua giảng dạy, giáo dục và nêu gương."
+  },
+  {
+    "id": "04_LNG_D007_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D007",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 7. Hoạt động nghề nghiệp của nhà giáo",
+      "khoan": "Khoản 2, Khoản 3",
+      "quote": "2. Nội dung hoạt động nghề nghiệp của nhà giáo bao gồm: a) Chuẩn bị và tổ chức giảng dạy, giáo dục, đánh giá đối với người học; b) Học tập, bồi dưỡng; c) Nghiên cứu khoa học; d) Phục vụ cộng đồng; đ) Hoạt động chuyên môn khác. 3. Hoạt động nghề nghiệp của nhà giáo quy định tại điểm a và điểm b khoản 2 Điều này được thực hiện theo năm học hoặc khóa học."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 3 Điều 7 Luật Nhà giáo, những nội dung hoạt động nghề nghiệp nào được thực hiện theo năm học hoặc khóa học?",
+    "options": [
+      "A. Nghiên cứu khoa học và phục vụ cộng đồng.",
+      "B. Chỉ có hoạt động học tập, bồi dưỡng thường xuyên.",
+      "C. Phục vụ cộng đồng và hoạt động chuyên môn khác.",
+      "D. Chuẩn bị và tổ chức giảng dạy, giáo dục, đánh giá đối với người học; học tập, bồi dưỡng."
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 3 Điều 7 quy định hoạt động nghề nghiệp tại điểm a (chuẩn bị và tổ chức giảng dạy, giáo dục, đánh giá đối với người học) và điểm b (học tập, bồi dưỡng) được thực hiện theo năm học hoặc khóa học."
+  },
+  {
+    "id": "04_LNG_D007_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D007",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 7. Hoạt động nghề nghiệp của nhà giáo",
+      "khoan": "Khoản 4",
+      "quote": "a) Giáo viên mầm non thực hiện nhiệm vụ nuôi dưỡng, chăm sóc, giáo dục, bảo vệ trẻ em theo chương trình giáo dục mầm non;"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo điểm a khoản 4 Điều 7 Luật Nhà giáo, giáo viên mầm non thực hiện những nhiệm vụ nào theo chương trình giáo dục mầm non?",
+    "options": [
+      "A. Giảng dạy môn học và hướng dẫn nghiên cứu khoa học.",
+      "B. Chăm sóc y tế chuyên sâu và giảng dạy kiến thức phổ thông.",
+      "C. Tổ chức hướng nghiệp và đào tạo kỹ năng nghề sơ cấp.",
+      "D. Nuôi dưỡng, chăm sóc, giáo dục, bảo vệ trẻ em."
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm a khoản 4 Điều 7 quy định giáo viên mầm non thực hiện nhiệm vụ nuôi dưỡng, chăm sóc, giáo dục, bảo vệ trẻ em theo chương trình giáo dục mầm non."
+  },
+  {
+    "id": "04_LNG_D007_04",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D007",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 7. Hoạt động nghề nghiệp của nhà giáo",
+      "khoan": "Khoản 4",
+      "quote": "d) Giáo viên, giảng viên giáo dục nghề nghiệp thực hiện nhiệm vụ giảng dạy, giáo dục, hướng dẫn người học theo chương trình đào tạo trình độ sơ cấp, trung cấp, cao đẳng và chương trình đào tạo nghề nghiệp khác; thực hiện nhiệm vụ nghiên cứu khoa học; đ) Giảng viên đại học thực hiện nhiệm vụ giảng dạy, giáo dục, hướng dẫn người học theo chương trình giáo dục đại học; thực hiện nhiệm vụ nghiên cứu khoa học;"
+    },
+    "question_type": "phu_dinh",
+    "question": "Theo khoản 4 Điều 7 Luật Nhà giáo, đối tượng nhà giáo nào sau đây KHÔNG được giao thực hiện nhiệm vụ nghiên cứu khoa học trong quy định nhiệm vụ theo cấp học, trình độ đào tạo?",
+    "options": [
+      "A. Giáo viên tiểu học, giáo viên trung học cơ sở, giáo viên trung học phổ thông.",
+      "B. Giảng viên đại học.",
+      "C. Giáo viên, giảng viên giáo dục nghề nghiệp.",
+      "D. Cả giáo viên giáo dục nghề nghiệp và giảng viên đại học đều không có nhiệm vụ này."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 4 Điều 7 quy định nhiệm vụ nghiên cứu khoa học tại điểm d (giáo viên, giảng viên giáo dục nghề nghiệp) và điểm đ (giảng viên đại học); điểm b quy định giáo viên tiểu học, THCS, THPT, dự bị đại học thực hiện nhiệm vụ giảng dạy, giáo dục môn học, hoạt động giáo dục."
+  },
+  {
+    "id": "04_LNG_D008_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D008",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 8. Quyền của nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "1. Nhà giáo trong cơ sở giáo dục công lập thực hiện các quyền theo quy định của pháp luật về viên chức và quy định khác của pháp luật có liên quan. Nhà giáo trong cơ sở giáo dục ngoài công lập thực hiện các quyền theo quy định của pháp luật về lao động và quy định khác của pháp luật có liên quan."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 1 Điều 8 Luật Nhà giáo, quyền của nhà giáo trong cơ sở giáo dục ngoài công lập được thực hiện theo quy định của pháp luật nào?",
+    "options": [
+      "A. Pháp luật về lao động và quy định khác của pháp luật có liên quan.",
+      "B. Pháp luật về viên chức và quy định khác có liên quan.",
+      "C. Pháp luật về cán bộ, công chức và quy định khác có liên quan.",
+      "D. Pháp luật về doanh nghiệp và quy chế riêng của nhà đầu tư."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 1 Điều 8 phân biệt rõ: nhà giáo công lập thực hiện quyền theo pháp luật về viên chức; nhà giáo ngoài công lập thực hiện quyền theo pháp luật về lao động và quy định khác có liên quan."
+  },
+  {
+    "id": "04_LNG_D008_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D008",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 8. Quyền của nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "a) Được giảng dạy, giáo dục phù hợp chuyên môn đào tạo; chủ động phân phối thời lượng, sắp xếp nội dung theo chương trình giáo dục; lựa chọn, sử dụng tài liệu, học liệu phục vụ hoạt động giảng dạy, giáo dục; nhận xét, đánh giá, tham gia khen thưởng, xử lý kỷ luật người học theo quy định của pháp luật, quy chế tổ chức và hoạt động của cơ sở giáo dục;"
+    },
+    "question_type": "tinh_huong",
+    "question": "Thầy B là giáo viên Toán muốn chủ động phân phối lại thời lượng giảng dạy một số chuyên đề trong chương trình và lựa chọn thêm học liệu phù hợp cho lớp mình phụ trách theo đúng quy định. Theo điểm a khoản 2 Điều 8 Luật Nhà giáo, thầy B có quyền này không?",
+    "options": [
+      "A. Chỉ được thực hiện nếu là giảng viên đại học, không áp dụng cho giáo viên phổ thông.",
+      "B. Không, giáo viên bắt buộc phải dạy theo từng tiết cứng và chỉ được dùng duy nhất sách giáo khoa.",
+      "C. Có, nhà giáo được chủ động phân phối thời lượng, sắp xếp nội dung theo chương trình giáo dục và lựa chọn, sử dụng tài liệu, học liệu phục vụ giảng dạy.",
+      "D. Chỉ được thực hiện sau khi có quyết định phê duyệt của Bộ trưởng Bộ Giáo dục và Đào tạo."
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm a khoản 2 Điều 8 quy định nhà giáo có quyền chủ động phân phối thời lượng, sắp xếp nội dung theo chương trình giáo dục; lựa chọn, sử dụng tài liệu, học liệu phục vụ hoạt động giảng dạy, giáo dục theo quy định."
+  },
+  {
+    "id": "04_LNG_D008_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D008",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 8. Quyền của nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "b) Được nghiên cứu khoa học và chuyển giao sản phẩm nghiên cứu khoa học, hưởng chính sách ưu đãi trong hoạt động nghiên cứu khoa học; tham gia quản lý, điều hành doanh nghiệp do cơ sở giáo dục đại học thành lập, hoạt động trong lĩnh vực phát triển khoa học, đổi mới sáng tạo, ứng dụng và chuyển giao công nghệ theo quy định của pháp luật;"
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo điểm b khoản 2 Điều 8 Luật Nhà giáo, nhà giáo được tham gia quản lý, điều hành doanh nghiệp nào theo quy định của pháp luật?",
+    "options": [
+      "A. Doanh nghiệp do cơ sở giáo dục đại học thành lập, hoạt động trong lĩnh vực phát triển khoa học, đổi mới sáng tạo, ứng dụng và chuyển giao công nghệ.",
+      "B. Bất kỳ doanh nghiệp tư nhân nào hoạt động trong lĩnh vực giáo dục.",
+      "C. Doanh nghiệp do phụ huynh học sinh thành lập để cung ứng dịch vụ cho nhà trường.",
+      "D. Mọi doanh nghiệp nhà nước hoạt động trong lĩnh vực xuất bản sách giáo khoa."
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm b khoản 2 Điều 8 quy định nhà giáo được tham gia quản lý, điều hành doanh nghiệp do cơ sở giáo dục đại học thành lập, hoạt động trong lĩnh vực phát triển khoa học, đổi mới sáng tạo, ứng dụng và chuyển giao công nghệ theo quy định của pháp luật."
+  },
+  {
+    "id": "04_LNG_D008_04",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D008",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 8. Quyền của nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "c) Được tôn trọng, bảo vệ uy tín, danh dự, nhân phẩm; được đối xử bình đẳng trong hoạt động và phát triển nghề nghiệp; d) Được nghỉ hè và các ngày nghỉ khác theo quy định của pháp luật; đ) Được đào tạo, bồi dưỡng nâng cao trình độ; e) Được tham gia giảng dạy, nghiên cứu khoa học tại cơ quan, tổ chức, đơn vị khác theo quy định của pháp luật, quy chế tổ chức và hoạt động của cơ sở giáo dục."
+    },
+    "question_type": "phu_dinh",
+    "question": "Nội dung nào sau đây KHÔNG đúng với quy định về quyền của nhà giáo tại khoản 2 Điều 8 Luật Nhà giáo?",
+    "options": [
+      "A. Được nghỉ hè và các ngày nghỉ khác theo quy định của pháp luật.",
+      "B. Được đào tạo, bồi dưỡng nâng cao trình độ.",
+      "C. Được tự ý quyết định kỷ luật buộc thôi học người học mà không cần theo quy chế của cơ sở giáo dục.",
+      "D. Được tham gia giảng dạy, nghiên cứu khoa học tại cơ quan, tổ chức, đơn vị khác theo quy định."
+    ],
+    "correct_index": 2,
+    "explanation": "Theo điểm a khoản 2 Điều 8, nhà giáo chỉ được 'tham gia khen thưởng, xử lý kỷ luật người học theo quy định của pháp luật, quy chế tổ chức và hoạt động của cơ sở giáo dục', không có quyền tự ý quyết định kỷ luật ngoài quy chế."
+  },
+  {
+    "id": "04_LNG_D009_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D009",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 9. Nghĩa vụ của nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "b) Giữ gìn phẩm chất, uy tín, danh dự, nhân phẩm, đạo đức nhà giáo; mẫu mực, nêu gương trong hoạt động nghề nghiệp và ứng xử trong quan hệ xã hội; bảo đảm liêm chính học thuật;"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo điểm b khoản 2 Điều 9 Luật Nhà giáo, yêu cầu về phẩm chất và học thuật trong nghĩa vụ của nhà giáo là gì?",
+    "options": [
+      "A. Chỉ nêu gương đối với người học cùng chuyên ngành đào tạo.",
+      "B. Chỉ cần giữ gìn tác phong sư phạm trong giờ lên lớp, không điều chỉnh ứng xử ngoài xã hội.",
+      "C. Tập trung hoàn thành chỉ tiêu thi đua, không bắt buộc bảo đảm liêm chính học thuật.",
+      "D. Giữ gìn phẩm chất, uy tín, danh dự, nhân phẩm, đạo đức nhà giáo; mẫu mực, nêu gương trong hoạt động nghề nghiệp và ứng xử trong quan hệ xã hội; bảo đảm liêm chính học thuật."
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm b khoản 2 Điều 9 quy định nhà giáo có nghĩa vụ giữ gìn phẩm chất, uy tín, danh dự, nhân phẩm, đạo đức nhà giáo; mẫu mực, nêu gương trong hoạt động nghề nghiệp và ứng xử trong quan hệ xã hội; bảo đảm liêm chính học thuật."
+  },
+  {
+    "id": "04_LNG_D009_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D009",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 9. Nghĩa vụ của nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "đ) Thực hiện nhiệm vụ nghiên cứu khoa học; nghiên cứu và áp dụng khoa học giáo dục; cập nhật nâng cao kỹ năng thực hành, tiếp cận công nghệ mới theo quy định của pháp luật; e) Tham gia xây dựng môi trường giáo dục an toàn, dân chủ, đổi mới, sáng tạo."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo điểm e khoản 2 Điều 9 Luật Nhà giáo, nhà giáo có nghĩa vụ tham gia xây dựng môi trường giáo dục có những đặc tính nào?",
+    "options": [
+      "A. Khép kín, kỷ luật tuyệt đối, truyền thống.",
+      "B. Hành chính, chuẩn mực, ổn định tuyệt đối.",
+      "C. Cạnh tranh, tự do, thương mại hóa.",
+      "D. An toàn, dân chủ, đổi mới, sáng tạo."
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm e khoản 2 Điều 9 quy định nghĩa vụ của nhà giáo: Tham gia xây dựng môi trường giáo dục an toàn, dân chủ, đổi mới, sáng tạo."
+  },
+  {
+    "id": "04_LNG_D009_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D009",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 9. Nghĩa vụ của nhà giáo",
+      "khoan": "Khoản 1, Khoản 2",
+      "quote": "1. Nhà giáo trong cơ sở giáo dục công lập thực hiện các nghĩa vụ theo quy định của pháp luật về viên chức và quy định khác của pháp luật có liên quan... 2. a) Giảng dạy, giáo dục đúng mục tiêu, nguyên lý giáo dục; thực hiện đầy đủ và có chất lượng chương trình giáo dục; c) Phát huy phẩm chất, năng lực và phát hiện, bồi dưỡng năng khiếu của người học; d) Tôn trọng, đối xử công bằng, bảo vệ quyền, lợi ích hợp pháp, chính đáng của người học;"
+    },
+    "question_type": "phu_dinh",
+    "question": "Nội dung nào sau đây KHÔNG phải là nghĩa vụ của nhà giáo theo Điều 9 Luật Nhà giáo?",
+    "options": [
+      "A. Giảng dạy, giáo dục đúng mục tiêu, nguyên lý giáo dục; thực hiện đầy đủ và có chất lượng chương trình giáo dục.",
+      "B. Phát huy phẩm chất, năng lực và phát hiện, bồi dưỡng năng khiếu của người học.",
+      "C. Tự chi trả toàn bộ kinh phí tổ chức các kỳ thi đánh giá chất lượng quốc gia.",
+      "D. Tôn trọng, đối xử công bằng, bảo vệ quyền, lợi ích hợp pháp, chính đáng của người học."
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 2 Điều 9 quy định nhà giáo có nghĩa vụ giảng dạy, giáo dục đúng mục tiêu, nguyên lý giáo dục; phát huy phẩm chất, năng lực người học; tôn trọng, đối xử công bằng với người học; không có nghĩa vụ tự chi trả kinh phí tổ chức các kỳ thi đánh giá chất lượng quốc gia."
+  },
+  {
+    "id": "04_LNG_D010_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D010",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 10. Quy định về đạo đức nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "1. Quy định về đạo đức nhà giáo gồm các quy tắc ứng xử của nhà giáo trong mối quan hệ với người học, đồng nghiệp, gia đình người học và cộng đồng."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 1 Điều 10 Luật Nhà giáo, quy định về đạo đức nhà giáo gồm các quy tắc ứng xử của nhà giáo trong những mối quan hệ nào?",
+    "options": [
+      "A. Chỉ với đồng nghiệp và cơ quan quản lý nhà nước về giáo dục.",
+      "B. Chỉ với người học và người đứng đầu cơ sở giáo dục.",
+      "C. Với người học, cơ quan báo chí và tổ chức tài trợ giáo dục.",
+      "D. Với người học, đồng nghiệp, gia đình người học và cộng đồng."
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 1 Điều 10 quy định đạo đức nhà giáo gồm các quy tắc ứng xử của nhà giáo trong mối quan hệ với người học, đồng nghiệp, gia đình người học và cộng đồng."
+  },
+  {
+    "id": "04_LNG_D010_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D010",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 10. Quy định về đạo đức nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "2. Bộ trưởng Bộ Giáo dục và Đào tạo ban hành quy tắc ứng xử của nhà giáo."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 2 Điều 10 Luật Nhà giáo, chủ thể nào có thẩm quyền ban hành quy tắc ứng xử của nhà giáo?",
+    "options": [
+      "A. Chính phủ.",
+      "B. Bộ trưởng Bộ Giáo dục và Đào tạo.",
+      "C. Bộ trưởng Bộ Nội vụ.",
+      "D. Ủy ban nhân dân cấp tỉnh."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 2 Điều 10 quy định: Bộ trưởng Bộ Giáo dục và Đào tạo ban hành quy tắc ứng xử của nhà giáo."
+  },
+  {
+    "id": "04_LNG_D011_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D011",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 11. Những việc không được làm",
+      "khoan": "Khoản 2",
+      "quote": "a) Phân biệt đối xử giữa những người học dưới mọi hình thức; b) Gian lận, cố ý làm sai lệch kết quả trong hoạt động tuyển sinh, đánh giá người học; c) Ép buộc người học tham gia học thêm dưới mọi hình thức; d) Ép buộc người học nộp tiền hoặc hiện vật ngoài quy định của pháp luật;"
+    },
+    "question_type": "phu_dinh",
+    "question": "Theo khoản 2 Điều 11 Luật Nhà giáo, việc nào sau đây nhà giáo KHÔNG được làm?",
+    "options": [
+      "A. Lựa chọn, sử dụng học liệu phù hợp để nâng cao chất lượng bài giảng.",
+      "B. Tham gia giảng dạy, nghiên cứu khoa học tại đơn vị khác theo đúng quy chế.",
+      "C. Ép buộc người học tham gia học thêm dưới mọi hình thức.",
+      "D. Nhận xét, đánh giá khách quan kết quả học tập của người học."
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm c khoản 2 Điều 11 nghiêm cấm nhà giáo ép buộc người học tham gia học thêm dưới mọi hình thức."
+  },
+  {
+    "id": "04_LNG_D011_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D011",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 11. Những việc không được làm",
+      "khoan": "Khoản 3",
+      "quote": "3. Những việc tổ chức, cá nhân không được làm đối với nhà giáo bao gồm: a) Không thực hiện đầy đủ chế độ, chính sách đối với nhà giáo theo quy định của pháp luật; b) Đăng tải, phát tán thông tin mang tính quy kết về trách nhiệm của nhà giáo trong hoạt động nghề nghiệp khi chưa có kết luận của cơ quan có thẩm quyền; c) Các việc không được làm khác theo quy định của pháp luật."
+    },
+    "question_type": "tinh_huong",
+    "question": "Một tài khoản mạng xã hội đăng bài viết quy kết thầy C cố ý trù dập học sinh trong hoạt động nghề nghiệp khi sự việc đang được xác minh và chưa có kết luận của cơ quan có thẩm quyền. Theo khoản 3 Điều 11 Luật Nhà giáo, hành vi này vi phạm quy định nào?",
+    "options": [
+      "A. Vi phạm việc tổ chức, cá nhân không được làm đối với nhà giáo: đăng tải, phát tán thông tin mang tính quy kết về trách nhiệm của nhà giáo trong hoạt động nghề nghiệp khi chưa có kết luận của cơ quan có thẩm quyền.",
+      "B. Không vi phạm nếu tài khoản đó là của phụ huynh học sinh.",
+      "C. Chỉ bị coi là vi phạm nếu thông tin đó được phát trên đài truyền hình quốc gia.",
+      "D. Chỉ vi phạm khi thầy C có đơn đề nghị chuyển công tác."
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm b khoản 3 Điều 11 quy định tổ chức, cá nhân không được đăng tải, phát tán thông tin mang tính quy kết về trách nhiệm của nhà giáo trong hoạt động nghề nghiệp khi chưa có kết luận của cơ quan có thẩm quyền."
+  },
+  {
+    "id": "04_LNG_D011_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D011",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 11. Những việc không được làm",
+      "khoan": "Khoản 2",
+      "quote": "đ) Lợi dụng chức danh nhà giáo và hoạt động nghề nghiệp để thực hiện hành vi vi phạm pháp luật."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 2 Điều 11 Luật Nhà giáo, ngoài quy định của pháp luật về viên chức hoặc lao động, nhà giáo bị cấm thực hiện hành vi nào sau đây?",
+    "options": [
+      "A. Lợi dụng chức danh nhà giáo và hoạt động nghề nghiệp để thực hiện hành vi vi phạm pháp luật.",
+      "B. Nghiên cứu và chuyển giao sản phẩm nghiên cứu khoa học.",
+      "C. Tham gia doanh nghiệp khoa học công nghệ do cơ sở giáo dục đại học thành lập.",
+      "D. Thực hiện bồi dưỡng năng khiếu cho người học theo quy định của nhà trường."
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm đ khoản 2 Điều 11 quy định nhà giáo không được lợi dụng chức danh nhà giáo và hoạt động nghề nghiệp để thực hiện hành vi vi phạm pháp luật."
+  },
+  {
+    "id": "04_LNG_D011_04",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D011",
+    "source_ref": {
+      "chuong": "Chương I: NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": "Điều 11. Những việc không được làm",
+      "khoan": "Khoản 1, Khoản 3",
+      "quote": "1. Nhà giáo trong cơ sở giáo dục công lập không được làm những việc viên chức không được làm theo quy định của pháp luật về viên chức... 3. a) Không thực hiện đầy đủ chế độ, chính sách đối với nhà giáo theo quy định của pháp luật;"
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 3 Điều 11 Luật Nhà giáo, hành vi nào của tổ chức, cá nhân đối với nhà giáo bị nghiêm cấm?",
+    "options": [
+      "A. Đánh giá kết quả thực hiện nhiệm vụ của nhà giáo theo quy chế.",
+      "B. Yêu cầu nhà giáo thực hiện đầy đủ chương trình giáo dục đã ban hành.",
+      "C. Không thực hiện đầy đủ chế độ, chính sách đối với nhà giáo theo quy định của pháp luật.",
+      "D. Cử nhà giáo đi đào tạo, bồi dưỡng nâng cao trình độ."
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm a khoản 3 Điều 11 quy định tổ chức, cá nhân không được làm đối với nhà giáo việc: Không thực hiện đầy đủ chế độ, chính sách đối với nhà giáo theo quy định của pháp luật."
+  },
+  {
+    "id": "04_LNG_D012_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D012",
+    "source_ref": {
+      "chuong": "Chương III: CHỨC DANH, CHUẨN NGHỀ NGHIỆP NHÀ GIÁO",
+      "dieu": "Điều 12. Chức danh nhà giáo",
+      "khoan": "Khoản 1, Khoản 2",
+      "quote": "1. Chức danh nhà giáo là tên gọi thể hiện trình độ, năng lực chuyên môn, nghiệp vụ của nhà giáo trong từng cấp học, trình độ đào tạo. 2. Chức danh nhà giáo được xác định theo yêu cầu của hoạt động nghề nghiệp trong từng cấp học, trình độ đào tạo."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 1 Điều 12 Luật Nhà giáo, chức danh nhà giáo là tên gọi thể hiện nội dung nào sau đây?",
+    "options": [
+      "A. Thâm niên công tác và bậc lương hiện hưởng của nhà giáo.",
+      "B. Danh hiệu thi đua và khen thưởng cấp Nhà nước của nhà giáo.",
+      "C. Chức vụ quản lý hành chính của nhà giáo trong cơ sở giáo dục.",
+      "D. Trình độ, năng lực chuyên môn, nghiệp vụ của nhà giáo trong từng cấp học, trình độ đào tạo."
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 1 Điều 12 định nghĩa: Chức danh nhà giáo là tên gọi thể hiện trình độ, năng lực chuyên môn, nghiệp vụ của nhà giáo trong từng cấp học, trình độ đào tạo."
+  },
+  {
+    "id": "04_LNG_D012_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D012",
+    "source_ref": {
+      "chuong": "Chương III: CHỨC DANH, CHUẨN NGHỀ NGHIỆP NHÀ GIÁO",
+      "dieu": "Điều 12. Chức danh nhà giáo",
+      "khoan": "Khoản 4",
+      "quote": "4. Việc xác định tương đương chức danh nhà giáo trong từng cấp học, trình độ đào tạo thực hiện theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 4 Điều 12 Luật Nhà giáo, việc xác định tương đương chức danh nhà giáo trong từng cấp học, trình độ đào tạo thực hiện theo quy định của ai?",
+    "options": [
+      "A. Chính phủ.",
+      "B. Bộ trưởng Bộ Nội vụ.",
+      "C. Bộ trưởng Bộ Giáo dục và Đào tạo.",
+      "D. Người đứng đầu cơ sở giáo dục."
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 4 Điều 12 quy định: Việc xác định tương đương chức danh nhà giáo trong từng cấp học, trình độ đào tạo thực hiện theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo."
+  },
+  {
+    "id": "04_LNG_D012_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D012",
+    "source_ref": {
+      "chuong": "Chương III: CHỨC DANH, CHUẨN NGHỀ NGHIỆP NHÀ GIÁO",
+      "dieu": "Điều 12. Chức danh nhà giáo",
+      "khoan": "Khoản 3, Khoản 5",
+      "quote": "3. Việc bổ nhiệm, thay đổi chức danh nhà giáo được thực hiện phù hợp với cơ sở giáo dục trong hệ thống giáo dục quốc dân. 5. Chính phủ quy định chi tiết các khoản 1, 2 và 3 Điều này."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 5 Điều 12 Luật Nhà giáo, cơ quan nào quy định chi tiết về chức danh nhà giáo, việc xác định và bổ nhiệm, thay đổi chức danh nhà giáo?",
+    "options": [
+      "A. Chính phủ.",
+      "B. Ủy ban Thường vụ Quốc hội.",
+      "C. Bộ Giáo dục và Đào tạo.",
+      "D. Ủy ban nhân dân cấp tỉnh."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 5 Điều 12 giao Chính phủ quy định chi tiết các khoản 1, 2 và 3 của Điều 12."
+  },
+  {
+    "id": "04_LNG_D013_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D013",
+    "source_ref": {
+      "chuong": "Chương III: CHỨC DANH, CHUẨN NGHỀ NGHIỆP NHÀ GIÁO",
+      "dieu": "Điều 13. Chuẩn nghề nghiệp nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "1. Chuẩn nghề nghiệp nhà giáo là hệ thống các tiêu chuẩn theo từng chức danh nhà giáo, bao gồm tiêu chuẩn về đạo đức nhà giáo; tiêu chuẩn trình độ đào tạo, bồi dưỡng; tiêu chuẩn năng lực chuyên môn, nghiệp vụ."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 1 Điều 13 Luật Nhà giáo, chuẩn nghề nghiệp nhà giáo bao gồm những nhóm tiêu chuẩn nào?",
+    "options": [
+      "A. Tiêu chuẩn về đạo đức công vụ; tiêu chuẩn thu nhập; tiêu chuẩn nghiên cứu khoa học.",
+      "B. Tiêu chuẩn về sức khỏe thể chất; tiêu chuẩn thâm niên giảng dạy; tiêu chuẩn ngoại ngữ.",
+      "C. Tiêu chuẩn về đạo đức nhà giáo; tiêu chuẩn trình độ đào tạo, bồi dưỡng; tiêu chuẩn năng lực chuyên môn, nghiệp vụ.",
+      "D. Tiêu chuẩn về thành tích thi đua; tiêu chuẩn quản lý tài chính; tiêu chuẩn tin học."
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 1 Điều 13 quy định chuẩn nghề nghiệp nhà giáo gồm 3 nhóm tiêu chuẩn: đạo đức nhà giáo; trình độ đào tạo, bồi dưỡng; năng lực chuyên môn, nghiệp vụ."
+  },
+  {
+    "id": "04_LNG_D013_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D013",
+    "source_ref": {
+      "chuong": "Chương III: CHỨC DANH, CHUẨN NGHỀ NGHIỆP NHÀ GIÁO",
+      "dieu": "Điều 13. Chuẩn nghề nghiệp nhà giáo",
+      "khoan": "Khoản 2, Khoản 3",
+      "quote": "2. Chuẩn nghề nghiệp nhà giáo được áp dụng thống nhất đối với nhà giáo trong cơ sở giáo dục công lập, cơ sở giáo dục ngoài công lập."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 2 Điều 13 Luật Nhà giáo, việc áp dụng chuẩn nghề nghiệp nhà giáo giữa cơ sở giáo dục công lập và ngoài công lập được thực hiện như thế nào?",
+    "options": [
+      "A. Áp dụng thống nhất đối với nhà giáo trong cơ sở giáo dục công lập và cơ sở giáo dục ngoài công lập.",
+      "B. Chỉ áp dụng bắt buộc đối với cơ sở giáo dục công lập, khuyến khích với ngoài công lập.",
+      "C. Cơ sở giáo dục ngoài công lập tự xây dựng chuẩn riêng không cần theo chuẩn chung.",
+      "D. Chỉ áp dụng đối với giáo viên mầm non và phổ thông công lập."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 2 Điều 13 quy định: Chuẩn nghề nghiệp nhà giáo được áp dụng thống nhất đối với nhà giáo trong cơ sở giáo dục công lập, cơ sở giáo dục ngoài công lập."
+  },
+  {
+    "id": "04_LNG_D013_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D013",
+    "source_ref": {
+      "chuong": "Chương III: CHỨC DANH, CHUẨN NGHỀ NGHIỆP NHÀ GIÁO",
+      "dieu": "Điều 13. Chuẩn nghề nghiệp nhà giáo",
+      "khoan": "Khoản 5, Khoản 6",
+      "quote": "5. Bộ trưởng Bộ Giáo dục và Đào tạo quy định chi tiết chuẩn nghề nghiệp nhà giáo, trừ trường hợp quy định tại khoản 6 Điều này. 6. Bộ trưởng Bộ Công an, Bộ trưởng Bộ Quốc phòng quy định chi tiết chuẩn nghề nghiệp nhà giáo thuộc thẩm quyền quản lý."
+    },
+    "question_type": "tham_quyen",
+    "question": "Ai có thẩm quyền quy định chi tiết chuẩn nghề nghiệp nhà giáo thuộc thẩm quyền quản lý của lực lượng vũ trang nhân dân?",
+    "options": [
+      "A. Bộ trưởng Bộ Công an, Bộ trưởng Bộ Quốc phòng.",
+      "B. Bộ trưởng Bộ Nội vụ.",
+      "C. Bộ trưởng Bộ Giáo dục và Đào tạo.",
+      "D. Thủ tướng Chính phủ."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 6 Điều 13 quy định Bộ trưởng Bộ Công an, Bộ trưởng Bộ Quốc phòng quy định chi tiết chuẩn nghề nghiệp nhà giáo thuộc thẩm quyền quản lý."
+  },
+  {
+    "id": "04_LNG_D014_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D014",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 14. Tuyển dụng nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "1. Nội dung và phương thức tuyển dụng nhà giáo được quy định như sau: a) Nội dung tuyển dụng căn cứ vào chuẩn nghề nghiệp nhà giáo; b) Phương thức tuyển dụng thông qua thi tuyển hoặc xét tuyển, trong đó phải có thực hành sư phạm."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 1 Điều 14 Luật Nhà giáo, phương thức tuyển dụng nhà giáo thông qua thi tuyển hoặc xét tuyển bắt buộc phải có nội dung nào?",
+    "options": [
+      "A. Kiểm tra lý lịch tư pháp quốc tế.",
+      "B. Thực hành sư phạm.",
+      "C. Bảo vệ đề tài nghiên cứu khoa học cấp bộ.",
+      "D. Phỏng vấn trực tiếp với hội đồng phụ huynh."
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm b khoản 1 Điều 14 quy định phương thức tuyển dụng thông qua thi tuyển hoặc xét tuyển, trong đó phải có thực hành sư phạm."
+  },
+  {
+    "id": "04_LNG_D014_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D014",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 14. Tuyển dụng nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "a) Đối với cơ sở giáo dục nghề nghiệp công lập, cơ sở giáo dục đại học công lập, việc tuyển dụng nhà giáo do người đứng đầu cơ sở giáo dục thực hiện;"
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo điểm a khoản 2 Điều 14 Luật Nhà giáo, ai thực hiện việc tuyển dụng nhà giáo đối với cơ sở giáo dục đại học công lập và cơ sở giáo dục nghề nghiệp công lập?",
+    "options": [
+      "A. Bộ trưởng Bộ Giáo dục và Đào tạo.",
+      "B. Người đứng đầu cơ sở giáo dục.",
+      "C. Chủ tịch Ủy ban nhân dân cấp tỉnh.",
+      "D. Giám đốc Sở Nội vụ."
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm a khoản 2 Điều 14 quy định đối với cơ sở giáo dục nghề nghiệp công lập, cơ sở giáo dục đại học công lập, việc tuyển dụng nhà giáo do người đứng đầu cơ sở giáo dục thực hiện."
+  },
+  {
+    "id": "04_LNG_D014_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D014",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 14. Tuyển dụng nhà giáo",
+      "khoan": "Khoản 3",
+      "quote": "3. Đối tượng được ưu tiên trong tuyển dụng bao gồm: a) Người đã làm nhiệm vụ giảng dạy, giáo dục tại vị trí việc làm phù hợp với vị trí việc làm cần tuyển dụng; b) Đối với giáo dục nghề nghiệp, ưu tiên người có kỹ năng nghề cao, có kinh nghiệm trong thực tế sản xuất, kinh doanh, dịch vụ phù hợp với ngành, nghề giảng dạy;"
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 3 Điều 14 Luật Nhà giáo, đối với giáo dục nghề nghiệp, đối tượng nào sau đây được ưu tiên trong tuyển dụng nhà giáo?",
+    "options": [
+      "A. Người có kỹ năng nghề cao, có kinh nghiệm trong thực tế sản xuất, kinh doanh, dịch vụ phù hợp với ngành, nghề giảng dạy.",
+      "B. Người có bằng cử nhân luật nhưng chưa từng làm việc trong lĩnh vực nghề nghiệp.",
+      "C. Người có thời gian làm công tác văn thư, lưu trữ tại cơ sở giáo dục.",
+      "D. Người có hộ khẩu thường trú tại thành phố trực thuộc trung ương."
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm b khoản 3 Điều 14 quy định đối với giáo dục nghề nghiệp, ưu tiên người có kỹ năng nghề cao, có kinh nghiệm trong thực tế sản xuất, kinh doanh, dịch vụ phù hợp với ngành, nghề giảng dạy."
+  },
+  {
+    "id": "04_LNG_D014_04",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D014",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 14. Tuyển dụng nhà giáo",
+      "khoan": "Khoản 4",
+      "quote": "4. Những người không được đăng ký tuyển dụng bao gồm: a) Người mất năng lực hành vi dân sự, bị hạn chế năng lực hành vi dân sự hoặc người có khó khăn trong nhận thức, làm chủ hành vi; b) Người đang bị truy cứu trách nhiệm hình sự; đang chấp hành bản án, quyết định về hình sự của Tòa án; đang bị áp dụng biện pháp đưa vào cơ sở cai nghiện bắt buộc, đưa vào cơ sở giáo dục bắt buộc; c) Người đã có tiền án về các tội xâm phạm an ninh quốc gia, các tội xâm phạm tính mạng, sức khỏe, nhân phẩm, danh dự của con người theo quy định của Bộ luật Hình sự."
+    },
+    "question_type": "tinh_huong",
+    "question": "Ông X từng có tiền án về tội xâm phạm nhân phẩm, danh dự của con người theo Bộ luật Hình sự (đã chấp hành xong bản án) nay nộp hồ sơ đăng ký dự tuyển giáo viên. Theo khoản 4 Điều 14 Luật Nhà giáo, trường hợp của ông X được giải quyết thế nào?",
+    "options": [
+      "A. Được đăng ký dự tuyển bình thường nếu có bằng tốt nghiệp đại học sư phạm.",
+      "B. Được đăng ký dự tuyển nhưng không được hưởng chế độ ưu tiên.",
+      "C. Không được đăng ký tuyển dụng làm nhà giáo.",
+      "D. Được đăng ký dự tuyển nếu có giấy xác nhận của địa phương."
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm c khoản 4 Điều 14 quy định người đã có tiền án về các tội xâm phạm an ninh quốc gia, các tội xâm phạm tính mạng, sức khỏe, nhân phẩm, danh dự của con người theo quy định của Bộ luật Hình sự thuộc trường hợp không được đăng ký tuyển dụng."
+  },
+  {
+    "id": "04_LNG_D015_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D015",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 15. Tiếp nhận nhà giáo trong cơ sở giáo dục công lập",
+      "khoan": "Khoản 1",
+      "quote": "1. Đối tượng được xem xét tiếp nhận làm nhà giáo bao gồm những trường hợp được tiếp nhận làm viên chức theo quy định của pháp luật về viên chức và đối tượng hưởng chính sách thu hút, trọng dụng quy định tại Điều 25 của Luật này."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 1 Điều 15 Luật Nhà giáo, những đối tượng nào được xem xét tiếp nhận làm nhà giáo trong cơ sở giáo dục công lập?",
+    "options": [
+      "A. Mọi sinh viên tốt nghiệp đại học loại giỏi không cần qua kiểm tra, sát hạch.",
+      "B. Chỉ những người đã có ít nhất 10 năm công tác tại cơ quan hành chính nhà nước.",
+      "C. Những trường hợp được tiếp nhận làm viên chức theo pháp luật về viên chức và đối tượng hưởng chính sách thu hút, trọng dụng quy định tại Điều 25 của Luật này.",
+      "D. Chỉ những giáo viên hợp đồng ngắn hạn tại các trung tâm ngoại ngữ tư nhân."
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 1 Điều 15 quy định đối tượng được xem xét tiếp nhận làm nhà giáo gồm các trường hợp được tiếp nhận làm viên chức theo pháp luật về viên chức và đối tượng hưởng chính sách thu hút, trọng dụng tại Điều 25 của Luật."
+  },
+  {
+    "id": "04_LNG_D015_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D015",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 15. Tiếp nhận nhà giáo trong cơ sở giáo dục công lập",
+      "khoan": "Khoản 2, Khoản 3",
+      "quote": "2. Căn cứ điều kiện đăng ký dự tuyển nhà giáo và yêu cầu của vị trí việc làm cần tuyển dụng, cơ quan, người có thẩm quyền tuyển dụng kiểm tra điều kiện, tiêu chuẩn của người dự tuyển và tổ chức kiểm tra, sát hạch. 3. Căn cứ kết quả kiểm tra, sát hạch, người đứng đầu cơ quan có thẩm quyền tuyển dụng quyết định tiếp nhận đối với trường hợp đáp ứng yêu cầu, điều kiện, tiêu chuẩn của vị trí việc làm."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 3 Điều 15 Luật Nhà giáo, ai là người quyết định tiếp nhận nhà giáo trong cơ sở giáo dục công lập sau khi có kết quả kiểm tra, sát hạch?",
+    "options": [
+      "A. Chủ tịch Hội đồng trường.",
+      "B. Người đứng đầu cơ quan có thẩm quyền tuyển dụng.",
+      "C. Trưởng phòng Tổ chức cán bộ.",
+      "D. Giám đốc Sở Tài chính."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 3 Điều 15 quy định căn cứ kết quả kiểm tra, sát hạch, người đứng đầu cơ quan có thẩm quyền tuyển dụng quyết định tiếp nhận đối với trường hợp đáp ứng yêu cầu, điều kiện, tiêu chuẩn của vị trí việc làm."
+  },
+  {
+    "id": "04_LNG_D015_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D015",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 15. Tiếp nhận nhà giáo trong cơ sở giáo dục công lập",
+      "khoan": "Khoản 4",
+      "quote": "4. Chính phủ quy định chi tiết điều kiện, trình tự, thủ tục tiếp nhận nhà giáo."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 4 Điều 15 Luật Nhà giáo, cơ quan nào quy định chi tiết điều kiện, trình tự, thủ tục tiếp nhận nhà giáo?",
+    "options": [
+      "A. Chính phủ.",
+      "B. Bộ Nội vụ.",
+      "C. Bộ Giáo dục và Đào tạo.",
+      "D. Ủy ban nhân dân cấp tỉnh."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 4 Điều 15 quy định: Chính phủ quy định chi tiết điều kiện, trình tự, thủ tục tiếp nhận nhà giáo."
+  },
+  {
+    "id": "04_LNG_D016_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D016",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 16. Chế độ làm việc của nhà giáo",
+      "khoan": "Khoản 1, Khoản 2",
+      "quote": "1. Chế độ làm việc của nhà giáo bao gồm thời gian làm việc, thời gian nghỉ hè hằng năm và các ngày nghỉ khác theo quy định của pháp luật. 2. Thời gian làm việc của nhà giáo là thời gian thực hiện hoạt động nghề nghiệp quy định tại khoản 2 Điều 7 của Luật này."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 1 Điều 16 Luật Nhà giáo, chế độ làm việc của nhà giáo bao gồm những nội dung nào?",
+    "options": [
+      "A. Chỉ bao gồm số giờ giảng dạy trực tiếp trên lớp.",
+      "B. Thời gian trực hành chính 8 giờ/ngày và thời gian nghỉ phép năm như công chức.",
+      "C. Thời gian làm việc, thời gian nghỉ hè hằng năm và các ngày nghỉ khác theo quy định của pháp luật.",
+      "D. Chỉ bao gồm thời gian nghiên cứu khoa học và phục vụ cộng đồng."
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 1 Điều 16 quy định chế độ làm việc của nhà giáo bao gồm thời gian làm việc, thời gian nghỉ hè hằng năm và các ngày nghỉ khác theo quy định của pháp luật."
+  },
+  {
+    "id": "04_LNG_D016_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D016",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 16. Chế độ làm việc của nhà giáo",
+      "khoan": "Khoản 3",
+      "quote": "3. Thời gian nghỉ hè hằng năm và các ngày nghỉ khác của nhà giáo được bố trí phù hợp đối với nhà giáo từng cấp học, trình độ đào tạo và loại hình cơ sở giáo dục theo quy định của Chính phủ."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 3 Điều 16 Luật Nhà giáo, thời gian nghỉ hè hằng năm và các ngày nghỉ khác của nhà giáo được bố trí phù hợp từng cấp học, trình độ đào tạo và loại hình cơ sở giáo dục theo quy định của cơ quan nào?",
+    "options": [
+      "A. Tổng Liên đoàn Lao động Việt Nam.",
+      "B. Chính phủ.",
+      "C. Sở Giáo dục và Đào tạo.",
+      "D. Hội đồng nhân dân cấp tỉnh."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 3 Điều 16 quy định thời gian nghỉ hè hằng năm và các ngày nghỉ khác của nhà giáo được bố trí phù hợp theo quy định của Chính phủ."
+  },
+  {
+    "id": "04_LNG_D016_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D016",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 16. Chế độ làm việc của nhà giáo",
+      "khoan": "Khoản 4, Khoản 5",
+      "quote": "4. Bộ trưởng Bộ Giáo dục và Đào tạo quy định chi tiết chế độ làm việc đối với nhà giáo các cấp học và trình độ đào tạo, trừ trường hợp quy định tại khoản 5 Điều này. 5. Bộ trưởng Bộ Công an, Bộ trưởng Bộ Quốc phòng quy định chi tiết chế độ làm việc đối với nhà giáo thuộc thẩm quyền quản lý."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 4 Điều 16 Luật Nhà giáo, ai quy định chi tiết chế độ làm việc đối với nhà giáo các cấp học và trình độ đào tạo (trừ nhà giáo thuộc thẩm quyền quản lý của Bộ Công an, Bộ Quốc phòng)?",
+    "options": [
+      "A. Bộ trưởng Bộ Nội vụ.",
+      "B. Bộ trưởng Bộ Giáo dục và Đào tạo.",
+      "C. Bộ trưởng Bộ Lao động - Thương binh và Xã hội.",
+      "D. Chủ tịch Ủy ban nhân dân cấp tỉnh."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 4 Điều 16 quy định Bộ trưởng Bộ Giáo dục và Đào tạo quy định chi tiết chế độ làm việc đối với nhà giáo các cấp học và trình độ đào tạo, trừ trường hợp thuộc thẩm quyền của Bộ trưởng Bộ Công an, Bộ trưởng Bộ Quốc phòng."
+  },
+  {
+    "id": "04_LNG_D017_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D017",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 17. Điều động nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "1. Việc điều động nhà giáo được thực hiện trong các trường hợp sau đây: a) Bố trí nhà giáo do sắp xếp lại cơ sở giáo dục hoặc giải quyết tình trạng thừa, thiếu nhà giáo; b) Giải quyết chính sách đối với nhà giáo sau khi kết thúc thời gian được điều động đến công tác tại vùng đồng bào dân tộc thiểu số, miền núi, biên giới, hải đảo và vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn; c) Hỗ trợ nâng cao chất lượng giảng dạy, giáo dục, quản lý của cơ sở giáo dục; d) Theo yêu cầu, nhiệm vụ chuyên môn của cơ quan quản lý giáo dục."
+    },
+    "question_type": "phu_dinh",
+    "question": "Trường hợp nào sau đây KHÔNG thuộc các trường hợp điều động nhà giáo theo khoản 1 Điều 17 Luật Nhà giáo?",
+    "options": [
+      "A. Bố trí nhà giáo do sắp xếp lại cơ sở giáo dục hoặc giải quyết tình trạng thừa, thiếu nhà giáo.",
+      "B. Hỗ trợ nâng cao chất lượng giảng dạy, giáo dục, quản lý của cơ sở giáo dục.",
+      "C. Theo yêu cầu, nhiệm vụ chuyên môn của cơ quan quản lý giáo dục.",
+      "D. Theo đề nghị tự nguyện chuyển nơi ở của cá nhân nhà giáo sang tỉnh khác."
+    ],
+    "correct_index": 3,
+    "explanation": "Việc chuyển trường theo nguyện vọng cá nhân là thuyên chuyển nhà giáo (Điều 19), không phải điều động nhà giáo theo khoản 1 Điều 17."
+  },
+  {
+    "id": "04_LNG_D017_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D017",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 17. Điều động nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "2. Nguyên tắc điều động nhà giáo được quy định như sau: a) Nhà giáo được điều động phải đáp ứng yêu cầu của vị trí việc làm sẽ đảm nhận; b) Công tác điều động nhà giáo phải được thực hiện công khai, minh bạch, khách quan, đúng quy định của pháp luật."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 2 Điều 17 Luật Nhà giáo, nguyên tắc điều động nhà giáo bao gồm nội dung nào sau đây?",
+    "options": [
+      "A. Không cần xét đến yêu cầu vị trí việc làm nơi đến nếu nơi đi đang dôi dư.",
+      "B. Chỉ điều động nhà giáo có thâm niên dưới 5 năm công tác.",
+      "C. Nhà giáo được điều động phải đáp ứng yêu cầu của vị trí việc làm sẽ đảm nhận; thực hiện công khai, minh bạch, khách quan, đúng quy định của pháp luật.",
+      "D. Thực hiện theo hình thức bốc thăm ngẫu nhiên trong toàn ngành."
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 2 Điều 17 quy định 2 nguyên tắc: đáp ứng yêu cầu của vị trí việc làm sẽ đảm nhận; và thực hiện công khai, minh bạch, khách quan, đúng quy định của pháp luật."
+  },
+  {
+    "id": "04_LNG_D017_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D017",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 17. Điều động nhà giáo",
+      "khoan": "Khoản 3",
+      "quote": "a) Nhà giáo nữ đang mang thai hoặc nuôi con dưới 36 tháng tuổi; nhà giáo có hoàn cảnh đặc biệt khó khăn; nhà giáo có vợ hoặc chồng đang được điều động, biệt phái hoặc cử làm nhiệm vụ ở vùng đồng bào dân tộc thiểu số, miền núi, biên giới, hải đảo và vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn."
+    },
+    "question_type": "thoi_han",
+    "question": "Theo điểm a khoản 3 Điều 17 Luật Nhà giáo, nhà giáo nữ đang nuôi con dưới bao nhiêu tháng tuổi thuộc trường hợp không thực hiện điều động (trừ khi có nguyện vọng)?",
+    "options": [
+      "A. Dưới 12 tháng tuổi.",
+      "B. Dưới 36 tháng tuổi.",
+      "C. Dưới 24 tháng tuổi.",
+      "D. Dưới 48 tháng tuổi."
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm a khoản 3 Điều 17 quy định không thực hiện điều động đối với nhà giáo nữ đang mang thai hoặc nuôi con dưới 36 tháng tuổi (trừ trường hợp nhà giáo có nguyện vọng được điều động)."
+  },
+  {
+    "id": "04_LNG_D017_04",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D017",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 17. Điều động nhà giáo",
+      "khoan": "Khoản 3",
+      "quote": "Việc điều động nhà giáo vẫn thực hiện đối với đối tượng quy định tại điểm này nếu nhà giáo có nguyện vọng được điều động;"
+    },
+    "question_type": "tinh_huong",
+    "question": "Cô M là giáo viên đang nuôi con nhỏ 20 tháng tuổi. Khi địa phương sắp xếp lại trường lớp, cô M tự nguyện có đơn đề nghị được điều động đến một trường khác gần nhà hơn. Theo khoản 3 Điều 17 Luật Nhà giáo, cơ quan có thẩm quyền có được thực hiện điều động cô M không?",
+    "options": [
+      "A. Không được, vì pháp luật cấm tuyệt đối điều động nhà giáo nữ nuôi con dưới 36 tháng tuổi.",
+      "B. Chỉ được thực hiện khi con đủ 24 tháng tuổi trở lên.",
+      "C. Được thực hiện, vì việc điều động vẫn thực hiện đối với đối tượng này nếu nhà giáo có nguyện vọng được điều động.",
+      "D. Không được, phải chờ hết thời gian nuôi con dưới 36 tháng tuổi."
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm a khoản 3 Điều 17 quy định ngoại lệ: việc điều động nhà giáo vẫn thực hiện đối với đối tượng quy định tại điểm này nếu nhà giáo có nguyện vọng được điều động."
+  },
+  {
+    "id": "04_LNG_D017_05",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D017",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 17. Điều động nhà giáo",
+      "khoan": "Khoản 4",
+      "quote": "4. Chính phủ quy định chi tiết về thẩm quyền, đối tượng điều động nhà giáo; quy định việc bảo lưu chế độ, chính sách trong điều động nhà giáo."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 4 Điều 17 Luật Nhà giáo, cơ quan nào quy định chi tiết về thẩm quyền, đối tượng điều động nhà giáo và việc bảo lưu chế độ, chính sách trong điều động nhà giáo?",
+    "options": [
+      "A. Chính phủ.",
+      "B. Bộ Nội vụ.",
+      "C. Ủy ban nhân dân cấp tỉnh.",
+      "D. Bộ Giáo dục và Đào tạo."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 4 Điều 17 quy định: Chính phủ quy định chi tiết về thẩm quyền, đối tượng điều động nhà giáo; quy định việc bảo lưu chế độ, chính sách trong điều động nhà giáo."
+  },
+  {
+    "id": "04_LNG_D018_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D018",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 18. Biệt phái nhà giáo",
+      "khoan": "",
+      "quote": "Biệt phái nhà giáo trong cơ sở giáo dục công lập thực hiện theo quy định về biệt phái viên chức của pháp luật về viên chức."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo Điều 18 Luật Nhà giáo, việc biệt phái nhà giáo trong cơ sở giáo dục công lập được thực hiện theo quy định nào?",
+    "options": [
+      "A. Thỏa thuận dân sự theo Bộ luật Dân sự.",
+      "B. Quy định về điều động sĩ quan của pháp luật về quốc phòng.",
+      "C. Quy định về biệt phái viên chức của pháp luật về viên chức.",
+      "D. Quy chế nội bộ của từng cơ sở giáo dục công lập."
+    ],
+    "correct_index": 2,
+    "explanation": "Điều 18 quy định: Biệt phái nhà giáo trong cơ sở giáo dục công lập thực hiện theo quy định về biệt phái viên chức của pháp luật về viên chức."
+  },
+  {
+    "id": "04_LNG_D018_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D018",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 18. Biệt phái nhà giáo",
+      "khoan": "",
+      "quote": "Biệt phái nhà giáo trong cơ sở giáo dục công lập thực hiện theo quy định về biệt phái viên chức của pháp luật về viên chức."
+    },
+    "question_type": "dieu_kien",
+    "question": "Quy định tại Điều 18 Luật Nhà giáo về biệt phái nhà giáo áp dụng đối với đối tượng nào?",
+    "options": [
+      "A. Nhà giáo trong cơ sở giáo dục tư thục.",
+      "B. Nhà giáo trong cơ sở giáo dục dân lập.",
+      "C. Mọi người lao động hợp đồng thời vụ tại trường học.",
+      "D. Nhà giáo trong cơ sở giáo dục công lập."
+    ],
+    "correct_index": 3,
+    "explanation": "Điều 18 nêu rõ đối tượng áp dụng là nhà giáo trong cơ sở giáo dục công lập, thực hiện theo quy định về biệt phái viên chức của pháp luật về viên chức."
+  },
+  {
+    "id": "04_LNG_D019_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D019",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 19. Thuyên chuyển nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "1. Việc thuyên chuyển nhà giáo phải được sự đồng ý của cơ sở giáo dục, cơ quan, đơn vị nơi nhà giáo chuyển đi và chuyển đến. Cơ sở giáo dục, cơ quan, đơn vị nơi nhà giáo chuyển đi và chuyển đến có trách nhiệm báo cáo cơ quan quản lý theo quy định của pháp luật."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 1 Điều 19 Luật Nhà giáo, việc thuyên chuyển nhà giáo phải có sự đồng ý của những chủ thể nào?",
+    "options": [
+      "A. Chỉ cần sự đồng ý của cơ sở giáo dục nơi nhà giáo chuyển đến.",
+      "B. Chỉ cần sự đồng ý của cơ quan quản lý giáo dục cấp trên.",
+      "C. Sự đồng ý của cơ sở giáo dục, cơ quan, đơn vị nơi nhà giáo chuyển đi và chuyển đến.",
+      "D. Chỉ cần đơn đề nghị của nhà giáo và ý kiến của công đoàn cơ sở."
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 1 Điều 19 quy định việc thuyên chuyển nhà giáo phải được sự đồng ý của cơ sở giáo dục, cơ quan, đơn vị nơi nhà giáo chuyển đi và chuyển đến."
+  },
+  {
+    "id": "04_LNG_D019_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D019",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 19. Thuyên chuyển nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "b) Nhà giáo chưa đủ 03 năm công tác tính từ ngày được tuyển dụng nhà giáo, trừ trường hợp tự nguyện thuyên chuyển công tác đến cơ sở giáo dục ở vùng đồng bào dân tộc thiểu số, miền núi, biên giới, hải đảo và vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn."
+    },
+    "question_type": "thoi_han",
+    "question": "Theo điểm b khoản 2 Điều 19 Luật Nhà giáo, nhà giáo chưa đủ bao nhiêu năm công tác tính từ ngày được tuyển dụng thì không được thuyên chuyển (trừ trường hợp tự nguyện đến vùng đặc biệt khó khăn)?",
+    "options": [
+      "A. Chưa đủ 01 năm công tác.",
+      "B. Chưa đủ 02 năm công tác.",
+      "C. Chưa đủ 05 năm công tác.",
+      "D. Chưa đủ 03 năm công tác."
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm b khoản 2 Điều 19 quy định không được thuyên chuyển đối với nhà giáo chưa đủ 03 năm công tác tính từ ngày được tuyển dụng nhà giáo, trừ trường hợp tự nguyện thuyên chuyển công tác đến vùng đồng bào dân tộc thiểu số, miền núi, biên giới, hải đảo và vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn."
+  },
+  {
+    "id": "04_LNG_D019_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D019",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 19. Thuyên chuyển nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "a) Nhà giáo đang trong thời gian bị xem xét, xử lý kỷ luật; đang bị kiểm tra, xác minh, thanh tra, điều tra, truy tố, xét xử; b) Nhà giáo chưa đủ 03 năm công tác tính từ ngày được tuyển dụng nhà giáo, trừ trường hợp tự nguyện thuyên chuyển công tác đến cơ sở giáo dục ở vùng đồng bào dân tộc thiểu số, miền núi, biên giới, hải đảo và vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn."
+    },
+    "question_type": "tinh_huong",
+    "question": "Thầy K mới được tuyển dụng làm giáo viên THPT tại thành phố được 18 tháng, nay thầy tự nguyện xin thuyên chuyển công tác đến một trường THPT ở xã vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn. Theo khoản 2 Điều 19 Luật Nhà giáo, thầy K có thuộc trường hợp được xem xét thuyên chuyển không?",
+    "options": [
+      "A. Chỉ được thuyên chuyển khi đã đủ 24 tháng công tác.",
+      "B. Không được, vì chưa đủ 03 năm công tác trong mọi trường hợp.",
+      "C. Không được, vì chỉ áp dụng ngoại lệ cho giáo viên mầm non và tiểu học.",
+      "D. Được xem xét, vì thuộc trường hợp ngoại lệ tự nguyện thuyên chuyển công tác đến vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn."
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm b khoản 2 Điều 19 cho phép ngoại lệ đối với nhà giáo chưa đủ 03 năm công tác nếu tự nguyện thuyên chuyển công tác đến cơ sở giáo dục ở vùng đồng bào dân tộc thiểu số, miền núi, biên giới, hải đảo và vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn."
+  },
+  {
+    "id": "04_LNG_D019_04",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D019",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 19. Thuyên chuyển nhà giáo",
+      "khoan": "Khoản 3",
+      "quote": "3. Cơ sở giáo dục nơi nhà giáo chuyển đi chấm dứt hợp đồng với nhà giáo; cơ sở giáo dục, cơ quan, đơn vị nơi nhà giáo chuyển đến thực hiện việc nhận nhà giáo."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 3 Điều 19 Luật Nhà giáo, khi thực hiện thuyên chuyển nhà giáo, cơ sở giáo dục nơi nhà giáo chuyển đi có trách nhiệm gì?",
+    "options": [
+      "A. Chấm dứt hợp đồng với nhà giáo.",
+      "B. Giữ nguyên hợp đồng và cử biệt phái vô thời hạn.",
+      "C. Tiếp tục chi trả 50% tiền lương trong năm đầu tiên.",
+      "D. Bảo lưu biên chế tại đơn vị cũ trong thời hạn 03 năm."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 3 Điều 19 quy định: Cơ sở giáo dục nơi nhà giáo chuyển đi chấm dứt hợp đồng với nhà giáo; cơ sở giáo dục, cơ quan, đơn vị nơi nhà giáo chuyển đến thực hiện việc nhận nhà giáo."
+  },
+  {
+    "id": "04_LNG_D020_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D020",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 20. Nhà giáo trong cơ sở giáo dục công lập dạy liên trường, liên cấp",
+      "khoan": "Khoản 1",
+      "quote": "1. Dạy liên trường, liên cấp là việc nhà giáo được cơ quan quản lý giáo dục phân công giảng dạy, giáo dục đồng thời từ 02 cơ sở giáo dục trở lên cùng cấp học hoặc khác cấp học; từ 02 cấp học trở lên trong cơ sở giáo dục có nhiều cấp học; từ 02 trình độ đào tạo trở lên trong cơ sở giáo dục có nhiều trình độ đào tạo."
+    },
+    "question_type": "thoi_han",
+    "question": "Theo khoản 1 Điều 20 Luật Nhà giáo, dạy liên trường là việc nhà giáo được cơ quan quản lý giáo dục phân công giảng dạy, giáo dục đồng thời từ bao nhiêu cơ sở giáo dục trở lên?",
+    "options": [
+      "A. Từ 03 cơ sở giáo dục trở lên cùng cấp học.",
+      "B. Từ 02 cơ sở giáo dục trở lên cùng cấp học hoặc khác cấp học.",
+      "C. Từ 02 cơ sở giáo dục trở lên và bắt buộc phải khác cấp học.",
+      "D. Từ 04 cơ sở giáo dục trở lên trên cùng địa bàn cấp huyện."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 1 Điều 20 quy định dạy liên trường, liên cấp là việc nhà giáo được phân công giảng dạy, giáo dục đồng thời từ 02 cơ sở giáo dục trở lên cùng cấp học hoặc khác cấp học; từ 02 cấp học trở lên hoặc từ 02 trình độ đào tạo trở lên."
+  },
+  {
+    "id": "04_LNG_D020_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D020",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 20. Nhà giáo trong cơ sở giáo dục công lập dạy liên trường, liên cấp",
+      "khoan": "Khoản 2",
+      "quote": "2. Việc phân công nhà giáo dạy liên trường, liên cấp phải căn cứ vào địa bàn, chuyên môn, nghiệp vụ, chế độ làm việc và bảo đảm chế độ, chính sách của nhà giáo."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 2 Điều 20 Luật Nhà giáo, việc phân công nhà giáo dạy liên trường, liên cấp phải căn cứ vào những yếu tố nào?",
+    "options": [
+      "A. Chỉ căn cứ vào số lượng học sinh của từng lớp học.",
+      "B. Địa bàn, chuyên môn, nghiệp vụ, chế độ làm việc và bảo đảm chế độ, chính sách của nhà giáo.",
+      "C. Chỉ căn cứ vào thâm niên công tác và độ tuổi của nhà giáo.",
+      "D. Theo thỏa thuận tự do giữa nhà giáo và ban đại diện cha mẹ học sinh."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 2 Điều 20 quy định việc phân công nhà giáo dạy liên trường, liên cấp phải căn cứ vào địa bàn, chuyên môn, nghiệp vụ, chế độ làm việc và bảo đảm chế độ, chính sách của nhà giáo."
+  },
+  {
+    "id": "04_LNG_D020_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D020",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 20. Nhà giáo trong cơ sở giáo dục công lập dạy liên trường, liên cấp",
+      "khoan": "Khoản 3, Khoản 4",
+      "quote": "3. Các cơ sở giáo dục có nhà giáo dạy liên trường, liên cấp thống nhất việc bố trí, phân công giảng dạy, giáo dục và tạo điều kiện để nhà giáo hoàn thành nhiệm vụ. 4. Chính phủ quy định chi tiết Điều này."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 3 và khoản 4 Điều 20 Luật Nhà giáo, việc thống nhất bố trí, phân công giảng dạy đối với nhà giáo dạy liên trường, liên cấp thuộc trách nhiệm của ai?",
+    "options": [
+      "A. Các cơ sở giáo dục có nhà giáo dạy liên trường, liên cấp.",
+      "B. Phòng Nội vụ cấp huyện.",
+      "C. Bộ Giáo dục và Đào tạo trực tiếp xếp lịch giảng dạy.",
+      "D. Cá nhân nhà giáo tự sắp xếp lịch và thông báo lại."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 3 Điều 20 quy định các cơ sở giáo dục có nhà giáo dạy liên trường, liên cấp thống nhất việc bố trí, phân công giảng dạy, giáo dục và tạo điều kiện để nhà giáo hoàn thành nhiệm vụ."
+  },
+  {
+    "id": "04_LNG_D021_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D021",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 21. Nhà giáo giữ chức vụ cán bộ quản lý cơ sở giáo dục",
+      "khoan": "Khoản 1",
+      "quote": "1. Nhà giáo giữ chức vụ cán bộ quản lý cơ sở giáo dục phải đáp ứng tiêu chuẩn, điều kiện, năng lực, uy tín theo quy định của pháp luật."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 1 Điều 21 Luật Nhà giáo, nhà giáo giữ chức vụ cán bộ quản lý cơ sở giáo dục phải đáp ứng những yêu cầu nào?",
+    "options": [
+      "A. Phải có học vị tiến sĩ và chứng chỉ ngoại ngữ bậc 5.",
+      "B. Phải đáp ứng tiêu chuẩn, điều kiện, năng lực, uy tín theo quy định của pháp luật.",
+      "C. Chỉ cần có thâm niên giảng dạy từ 15 năm trở lên.",
+      "D. Phải được 100% phụ huynh học sinh bỏ phiếu tín nhiệm."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 1 Điều 21 quy định nhà giáo giữ chức vụ cán bộ quản lý cơ sở giáo dục phải đáp ứng tiêu chuẩn, điều kiện, năng lực, uy tín theo quy định của pháp luật."
+  },
+  {
+    "id": "04_LNG_D021_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D021",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 21. Nhà giáo giữ chức vụ cán bộ quản lý cơ sở giáo dục",
+      "khoan": "Khoản 2",
+      "quote": "2. Nhà giáo giữ chức vụ cán bộ quản lý cơ sở giáo dục được hưởng chế độ, chính sách của chức vụ quản lý; nếu giảng dạy đủ định mức theo quy định của pháp luật thì được hưởng chế độ, chính sách của nhà giáo."
+    },
+    "question_type": "tinh_huong",
+    "question": "Thầy T là Hiệu trưởng trường THCS, đang hưởng chế độ phụ cấp chức vụ quản lý và thực hiện giảng dạy đủ định mức tiết dạy theo quy định. Theo khoản 2 Điều 21 Luật Nhà giáo, thầy T được hưởng chế độ như thế nào?",
+    "options": [
+      "A. Chỉ được hưởng chế độ, chính sách của chức vụ quản lý, không được hưởng chế độ nhà giáo.",
+      "B. Chỉ được hưởng chế độ, chính sách của nhà giáo, không được hưởng phụ cấp quản lý.",
+      "C. Được hưởng chế độ, chính sách của chức vụ quản lý và được hưởng chế độ, chính sách của nhà giáo do giảng dạy đủ định mức.",
+      "D. Chỉ được hưởng thêm 50% chế độ của nhà giáo."
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 2 Điều 21 quy định nhà giáo giữ chức vụ cán bộ quản lý cơ sở giáo dục được hưởng chế độ, chính sách của chức vụ quản lý; nếu giảng dạy đủ định mức theo quy định của pháp luật thì được hưởng chế độ, chính sách của nhà giáo."
+  },
+  {
+    "id": "04_LNG_D022_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D022",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 22. Đánh giá đối với nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "1. Nhà giáo được đánh giá định kỳ theo năm hoặc theo năm học; đánh giá khi thay đổi vị trí việc làm, bổ nhiệm, miễn nhiệm, quy hoạch, đào tạo, bồi dưỡng, xét khen thưởng, kỷ luật và thực hiện chế độ, chính sách khác theo quy định của pháp luật và quy định của cơ sở giáo dục."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 1 Điều 22 Luật Nhà giáo, việc đánh giá định kỳ đối với nhà giáo được thực hiện theo chu kỳ nào?",
+    "options": [
+      "A. Theo năm hoặc theo năm học.",
+      "B. Theo học kỳ hoặc theo tháng.",
+      "C. Theo chu kỳ 03 năm một lần.",
+      "D. Theo chu kỳ 05 năm một lần."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 1 Điều 22 quy định nhà giáo được đánh giá định kỳ theo năm hoặc theo năm học (ngoài ra còn đánh giá khi thay đổi vị trí việc làm, bổ nhiệm, miễn nhiệm, quy hoạch, đào tạo, bồi dưỡng, xét khen thưởng, kỷ luật...)."
+  },
+  {
+    "id": "04_LNG_D022_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D022",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 22. Đánh giá đối với nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "2. Nội dung đánh giá đối với nhà giáo theo chuẩn nghề nghiệp nhà giáo và quy định khác của pháp luật có liên quan."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 2 Điều 22 Luật Nhà giáo, nội dung đánh giá đối với nhà giáo được thực hiện căn cứ theo cơ sở nào?",
+    "options": [
+      "A. Theo kết quả thi tốt nghiệp của học sinh làm tiêu chí duy nhất.",
+      "B. Theo chuẩn nghề nghiệp nhà giáo và quy định khác của pháp luật có liên quan.",
+      "C. Theo mức độ đóng góp tài chính cho cơ sở giáo dục.",
+      "D. Theo bình chọn trên mạng xã hội của cộng đồng."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 2 Điều 22 quy định nội dung đánh giá đối với nhà giáo theo chuẩn nghề nghiệp nhà giáo và quy định khác của pháp luật có liên quan."
+  },
+  {
+    "id": "04_LNG_D022_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D022",
+    "source_ref": {
+      "chuong": "Chương IV: TUYỂN DỤNG, SỬ DỤNG NHÀ GIÁO",
+      "dieu": "Điều 22. Đánh giá đối với nhà giáo",
+      "khoan": "Khoản 3",
+      "quote": "3. Quy trình, thủ tục đánh giá nhà giáo trong cơ sở giáo dục công lập thực hiện theo quy định của pháp luật về viên chức và quy định khác của pháp luật có liên quan; quy trình, thủ tục đánh giá nhà giáo trong cơ sở giáo dục ngoài công lập thực hiện theo quy định của cơ sở giáo dục."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 3 Điều 22 Luật Nhà giáo, quy trình, thủ tục đánh giá nhà giáo trong cơ sở giáo dục ngoài công lập được thực hiện theo quy định nào?",
+    "options": [
+      "A. Theo quy định của pháp luật về viên chức.",
+      "B. Theo quy định của cơ sở giáo dục.",
+      "C. Theo quy định của pháp luật về cán bộ, công chức.",
+      "D. Theo quy trình của Sở Nội vụ địa phương."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 3 Điều 22 quy định quy trình, thủ tục đánh giá nhà giáo trong cơ sở giáo dục công lập thực hiện theo pháp luật về viên chức; còn trong cơ sở giáo dục ngoài công lập thực hiện theo quy định của cơ sở giáo dục."
+  },
+  {
+    "id": "04_LNG_D023_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D023",
+    "source_ref": {
+      "chuong": "Chương V: CHÍNH SÁCH TIỀN LƯƠNG, ĐÃI NGỘ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 23. Tiền lương và phụ cấp đối với nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "a) Lương của nhà giáo được xếp cao nhất trong hệ thống thang bậc lương hành chính sự nghiệp;"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo điểm a khoản 1 Điều 23 Luật Nhà giáo, tiền lương của nhà giáo ở cơ sở giáo dục công lập được xếp ở vị trí nào trong hệ thống thang bậc lương hành chính sự nghiệp?",
+    "options": [
+      "A. Xếp cao nhất trong hệ thống thang bậc lương hành chính sự nghiệp.",
+      "B. Xếp tương đương với ngạch chuyên viên chính.",
+      "C. Xếp theo mức lương cơ bản cộng thêm 10% phụ cấp khu vực.",
+      "D. Xếp ngang bằng với mức bình quân của viên chức các ngành sự nghiệp khác."
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm a khoản 1 Điều 23 khẳng định: Lương của nhà giáo được xếp cao nhất trong hệ thống thang bậc lương hành chính sự nghiệp."
+  },
+  {
+    "id": "04_LNG_D023_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D023",
+    "source_ref": {
+      "chuong": "Chương V: CHÍNH SÁCH TIỀN LƯƠNG, ĐÃI NGỘ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 23. Tiền lương và phụ cấp đối với nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "c) Nhà giáo cấp học mầm non; nhà giáo công tác ở vùng đồng bào dân tộc thiểu số, miền núi, biên giới, hải đảo và vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn; nhà giáo dạy trường chuyên biệt; nhà giáo thực hiện giáo dục hòa nhập; nhà giáo ở một số ngành, nghề đặc thù được hưởng chế độ tiền lương và phụ cấp cao hơn so với nhà giáo làm việc trong điều kiện bình thường."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo điểm c khoản 1 Điều 23 Luật Nhà giáo, đối tượng nhà giáo nào sau đây được hưởng chế độ tiền lương và phụ cấp cao hơn so với nhà giáo làm việc trong điều kiện bình thường?",
+    "options": [
+      "A. Nhà giáo cấp học mầm non; nhà giáo dạy trường chuyên biệt; nhà giáo thực hiện giáo dục hòa nhập.",
+      "B. Nhà giáo giảng dạy các môn khoa học cơ bản tại đô thị loại I.",
+      "C. Nhà giáo mới được tuyển dụng trong thời gian tập sự tại vùng đồng bằng.",
+      "D. Nhà giáo làm công tác kiêm nhiệm văn thư, thủ quỹ tại trường phổ thông."
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm c khoản 1 Điều 23 quy định nhà giáo cấp học mầm non; nhà giáo công tác ở vùng đồng bào DTTS, miền núi, biên giới, hải đảo, vùng ĐBKK; nhà giáo dạy trường chuyên biệt; nhà giáo thực hiện giáo dục hòa nhập; nhà giáo ở một số ngành, nghề đặc thù được hưởng chế độ tiền lương và phụ cấp cao hơn."
+  },
+  {
+    "id": "04_LNG_D023_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D023",
+    "source_ref": {
+      "chuong": "Chương V: CHÍNH SÁCH TIỀN LƯƠNG, ĐÃI NGỘ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 23. Tiền lương và phụ cấp đối với nhà giáo",
+      "khoan": "Khoản 3",
+      "quote": "3. Nhà giáo công tác ở ngành, nghề có chế độ đặc thù thì được hưởng chế độ đặc thù theo quy định của pháp luật và chỉ được hưởng ở một mức cao nhất nếu chính sách đó trùng với chính sách dành cho nhà giáo."
+    },
+    "question_type": "tinh_huong",
+    "question": "Thầy N là nhà giáo công tác ở ngành, nghề có chế độ đặc thù, trong đó có một chính sách trùng với chính sách dành cho nhà giáo. Theo khoản 3 Điều 23 Luật Nhà giáo, thầy N được hưởng chế độ như thế nào?",
+    "options": [
+      "A. Chỉ được hưởng ở một mức cao nhất đối với chính sách trùng nhau.",
+      "B. Chỉ được hưởng chính sách dành cho nhà giáo, không được hưởng chế độ đặc thù.",
+      "C. Được cộng dồn cả hai chính sách đặc thù và chính sách nhà giáo.",
+      "D. Được hưởng 100% chính sách cao hơn và 50% chính sách còn lại."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 3 Điều 23 quy định nhà giáo công tác ở ngành, nghề có chế độ đặc thù thì được hưởng chế độ đặc thù theo quy định của pháp luật và chỉ được hưởng ở một mức cao nhất nếu chính sách đó trùng với chính sách dành cho nhà giáo."
+  },
+  {
+    "id": "04_LNG_D024_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D024",
+    "source_ref": {
+      "chuong": "Chương V: CHÍNH SÁCH TIỀN LƯƠNG, ĐÃI NGỘ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 24. Chính sách hỗ trợ nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "d) Phụ cấp lưu động đối với nhà giáo làm công tác xóa mù chữ, phổ cập giáo dục, biệt phái, dạy tăng cường, dạy liên trường, dạy ở các điểm trường;"
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo điểm d khoản 1 Điều 24 Luật Nhà giáo, phụ cấp lưu động được áp dụng đối với nhà giáo thực hiện công tác nào sau đây?",
+    "options": [
+      "A. Giảng dạy trực tuyến tại nhà.",
+      "B. Hướng dẫn luận văn thạc sĩ, luận án tiến sĩ tại các viện nghiên cứu.",
+      "C. Làm công tác xóa mù chữ, phổ cập giáo dục, biệt phái, dạy tăng cường, dạy liên trường, dạy ở các điểm trường.",
+      "D. Tham gia chấm thi tốt nghiệp trung học phổ thông tại địa phương."
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm d khoản 1 Điều 24 quy định phụ cấp lưu động đối với nhà giáo làm công tác xóa mù chữ, phổ cập giáo dục, biệt phái, dạy tăng cường, dạy liên trường, dạy ở các điểm trường."
+  },
+  {
+    "id": "04_LNG_D024_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D024",
+    "source_ref": {
+      "chuong": "Chương V: CHÍNH SÁCH TIỀN LƯƠNG, ĐÃI NGỘ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 24. Chính sách hỗ trợ nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "a) Được thuê nhà ở công vụ theo quy định của pháp luật về nhà ở hoặc được bảo đảm chỗ ở tập thể khi đến công tác tại vùng đồng bào dân tộc thiểu số, miền núi, biên giới, hải đảo và vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn. Trường hợp không bố trí được chỗ ở tập thể hoặc nhà ở công vụ thì được hỗ trợ tiền thuê nhà ở theo mức hỗ trợ thuê nhà ở công vụ theo quy định của pháp luật;"
+    },
+    "question_type": "tinh_huong",
+    "question": "Cô H được điều động đến công tác tại một xã vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn, nhưng địa phương không bố trí được nhà ở công vụ hoặc chỗ ở tập thể cho cô. Theo điểm a khoản 2 Điều 24 Luật Nhà giáo, cô H được hưởng hỗ trợ nào?",
+    "options": [
+      "A. Được cấp đất ở miễn phí không thu tiền sử dụng đất.",
+      "B. Được hỗ trợ tiền thuê nhà ở theo mức hỗ trợ thuê nhà ở công vụ theo quy định của pháp luật.",
+      "C. Phải tự túc hoàn toàn chi phí thuê nhà ở vì đã hưởng phụ cấp khu vực.",
+      "D. Chỉ được hỗ trợ tiền thuê nhà trong 03 tháng đầu tiên."
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm a khoản 2 Điều 24 quy định trường hợp không bố trí được chỗ ở tập thể hoặc nhà ở công vụ thì nhà giáo được hỗ trợ tiền thuê nhà ở theo mức hỗ trợ thuê nhà ở công vụ theo quy định của pháp luật."
+  },
+  {
+    "id": "04_LNG_D024_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D024",
+    "source_ref": {
+      "chuong": "Chương V: CHÍNH SÁCH TIỀN LƯƠNG, ĐÃI NGỘ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 24. Chính sách hỗ trợ nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "1. Chính sách hỗ trợ nhà giáo bao gồm: a) Chế độ trợ cấp theo tính chất công việc, theo vùng; b) Hỗ trợ đào tạo, bồi dưỡng; c) Hỗ trợ chăm sóc sức khỏe định kỳ, chăm sóc sức khỏe nghề nghiệp;"
+    },
+    "question_type": "phu_dinh",
+    "question": "Nội dung nào sau đây KHÔNG thuộc chính sách hỗ trợ nhà giáo quy định tại khoản 1 Điều 24 Luật Nhà giáo?",
+    "options": [
+      "A. Chế độ trợ cấp theo tính chất công việc, theo vùng.",
+      "B. Hỗ trợ đào tạo, bồi dưỡng.",
+      "C. Miễn thuế thu nhập cá nhân trọn đời đối với mọi khoản thu nhập ngoài lương.",
+      "D. Hỗ trợ chăm sóc sức khỏe định kỳ, chăm sóc sức khỏe nghề nghiệp."
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 1 Điều 24 không quy định miễn thuế thu nhập cá nhân trọn đời đối với mọi khoản thu nhập ngoài lương."
+  },
+  {
+    "id": "04_LNG_D024_04",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D024",
+    "source_ref": {
+      "chuong": "Chương V: CHÍNH SÁCH TIỀN LƯƠNG, ĐÃI NGỘ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 24. Chính sách hỗ trợ nhà giáo",
+      "khoan": "Khoản 2, Khoản 3",
+      "quote": "b) Được hỗ trợ thanh toán tiền tàu xe trong thời gian làm việc ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn theo quy định của pháp luật; 3. Địa phương, cơ sở giáo dục có chính sách hỗ trợ nhà giáo bảo đảm cuộc sống, phát triển nghề nghiệp phù hợp với điều kiện thực tiễn và nguồn tài chính của địa phương, cơ sở giáo dục."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 3 Điều 24 Luật Nhà giáo, chính sách hỗ trợ nhà giáo của địa phương, cơ sở giáo dục được xây dựng căn cứ vào yếu tố nào?",
+    "options": [
+      "A. Mức học phí trung bình của các trường tư thục trên toàn quốc.",
+      "B. Số lượng học sinh giỏi quốc gia của cơ sở giáo dục.",
+      "C. Điều kiện thực tiễn và nguồn tài chính của địa phương, cơ sở giáo dục.",
+      "D. Chỉ tiêu thi đua hàng năm do công đoàn ngành giao."
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 3 Điều 24 quy định địa phương, cơ sở giáo dục có chính sách hỗ trợ nhà giáo bảo đảm cuộc sống, phát triển nghề nghiệp phù hợp với điều kiện thực tiễn và nguồn tài chính của địa phương, cơ sở giáo dục."
+  },
+  {
+    "id": "04_LNG_D025_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D025",
+    "source_ref": {
+      "chuong": "Chương V: CHÍNH SÁCH TIỀN LƯƠNG, ĐÃI NGỘ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 25. Chính sách thu hút, trọng dụng đối với nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "1. Đối tượng hưởng chính sách thu hút, trọng dụng bao gồm: a) Người có trình độ cao, người có tài năng, người có năng khiếu đặc biệt, người có kỹ năng nghề cao; b) Người đến làm việc tại vùng đồng bào dân tộc thiểu số, miền núi, biên giới, hải đảo và vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn; c) Nhà giáo làm nhiệm vụ giảng dạy, giáo dục, nghiên cứu khoa học trong một số lĩnh vực trọng yếu, thiết yếu theo nhu cầu phát triển kinh tế - xã hội."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 1 Điều 25 Luật Nhà giáo, nhóm đối tượng nào sau đây thuộc diện hưởng chính sách thu hút, trọng dụng đối với nhà giáo?",
+    "options": [
+      "A. Nhà giáo làm nhiệm vụ giảng dạy, giáo dục, nghiên cứu khoa học trong một số lĩnh vực trọng yếu, thiết yếu theo nhu cầu phát triển kinh tế - xã hội.",
+      "B. Mọi giáo viên có thâm niên giảng dạy từ 03 năm trở lên tại các quận nội thành.",
+      "C. Sinh viên vừa tốt nghiệp trung cấp chuyên nghiệp ngành hành chính văn phòng.",
+      "D. Nhân viên bảo vệ, phục vụ làm việc hợp đồng tại cơ sở giáo dục công lập."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 1 Điều 25 quy định 3 nhóm đối tượng hưởng chính sách thu hút, trọng dụng, trong đó điểm c là nhà giáo giảng dạy, giáo dục, nghiên cứu khoa học trong một số lĩnh vực trọng yếu, thiết yếu theo nhu cầu phát triển kinh tế - xã hội."
+  },
+  {
+    "id": "04_LNG_D025_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D025",
+    "source_ref": {
+      "chuong": "Chương V: CHÍNH SÁCH TIỀN LƯƠNG, ĐÃI NGỘ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 25. Chính sách thu hút, trọng dụng đối với nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "2. Chính sách thu hút, trọng dụng bao gồm ưu tiên trong tuyển dụng, tiếp nhận; tiền lương, phụ cấp; đào tạo, bồi dưỡng; quy hoạch, bổ nhiệm; điều kiện làm việc, trang thiết bị làm việc; phúc lợi và chính sách khác theo quy định của pháp luật."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 2 Điều 25 Luật Nhà giáo, chính sách thu hút, trọng dụng đối với nhà giáo KHÔNG bao gồm nội dung nào sau đây?",
+    "options": [
+      "A. Ưu tiên trong tuyển dụng, tiếp nhận; tiền lương, phụ cấp.",
+      "B. Đào tạo, bồi dưỡng; quy hoạch, bổ nhiệm.",
+      "C. Điều kiện làm việc, trang thiết bị làm việc; phúc lợi.",
+      "D. Miễn hoàn toàn trách nhiệm kỷ luật nếu vi phạm đạo đức nhà giáo."
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 2 Điều 25 liệt kê các chính sách thu hút, trọng dụng gồm ưu tiên tuyển dụng, tiếp nhận; tiền lương, phụ cấp; đào tạo, bồi dưỡng; quy hoạch, bổ nhiệm; điều kiện, trang thiết bị làm việc; phúc lợi và chính sách khác — không có việc miễn trách nhiệm kỷ luật."
+  },
+  {
+    "id": "04_LNG_D025_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D025",
+    "source_ref": {
+      "chuong": "Chương V: CHÍNH SÁCH TIỀN LƯƠNG, ĐÃI NGỘ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 25. Chính sách thu hút, trọng dụng đối với nhà giáo",
+      "khoan": "Khoản 3, Khoản 4",
+      "quote": "3. Địa phương, cơ sở giáo dục có chính sách thu hút, trọng dụng đối với nhà giáo phù hợp với điều kiện thực tiễn và nguồn tài chính của địa phương, cơ sở giáo dục. 4. Chính phủ quy định chi tiết Điều này."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 4 Điều 25 Luật Nhà giáo, cơ quan nào quy định chi tiết chính sách thu hút, trọng dụng đối với nhà giáo?",
+    "options": [
+      "A. Chính phủ.",
+      "B. Bộ Nội vụ.",
+      "C. Bộ Tài chính.",
+      "D. Ủy ban Thường vụ Quốc hội."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 4 Điều 25 quy định: Chính phủ quy định chi tiết Điều này."
+  },
+  {
+    "id": "04_LNG_D026_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D026",
+    "source_ref": {
+      "chuong": "Chương V: CHÍNH SÁCH TIỀN LƯƠNG, ĐÃI NGỘ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 26. Chế độ nghỉ hưu đối với nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "1. Tuổi nghỉ hưu của nhà giáo thực hiện theo quy định của Bộ luật Lao động và quy định khác của pháp luật có liên quan, trừ trường hợp quy định tại khoản 2 Điều này và Điều 27 của Luật này."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 1 Điều 26 Luật Nhà giáo, tuổi nghỉ hưu của nhà giáo nhìn chung được thực hiện theo quy định của văn bản pháp luật nào?",
+    "options": [
+      "A. Luật Giáo dục đại học.",
+      "B. Luật Cán bộ, công chức.",
+      "C. Bộ luật Lao động và quy định khác của pháp luật có liên quan.",
+      "D. Điều lệ trường phổ thông."
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 1 Điều 26 quy định tuổi nghỉ hưu của nhà giáo thực hiện theo quy định của Bộ luật Lao động và quy định khác của pháp luật có liên quan, trừ trường hợp quy định tại khoản 2 Điều 26 và Điều 27."
+  },
+  {
+    "id": "04_LNG_D026_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D026",
+    "source_ref": {
+      "chuong": "Chương V: CHÍNH SÁCH TIỀN LƯƠNG, ĐÃI NGỘ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 26. Chế độ nghỉ hưu đối với nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "2. Nhà giáo trong cơ sở giáo dục mầm non nếu có nguyện vọng thì có thể nghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu của người lao động trong điều kiện bình thường nhưng không quá 05 tuổi."
+    },
+    "question_type": "thoi_han",
+    "question": "Theo khoản 2 Điều 26 Luật Nhà giáo, nhà giáo trong cơ sở giáo dục mầm non nếu có nguyện vọng có thể nghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu trong điều kiện bình thường tối đa bao nhiêu tuổi?",
+    "options": [
+      "A. Không quá 02 tuổi.",
+      "B. Không quá 05 tuổi.",
+      "C. Không quá 03 tuổi.",
+      "D. Không quá 07 tuổi."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 2 Điều 26 quy định nhà giáo trong cơ sở giáo dục mầm non nếu có nguyện vọng thì có thể nghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu của người lao động trong điều kiện bình thường nhưng không quá 05 tuổi."
+  },
+  {
+    "id": "04_LNG_D026_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D026",
+    "source_ref": {
+      "chuong": "Chương V: CHÍNH SÁCH TIỀN LƯƠNG, ĐÃI NGỘ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 26. Chế độ nghỉ hưu đối với nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "Trường hợp có đủ 15 năm đóng bảo hiểm xã hội trở lên thì không giảm tỷ lệ phần trăm hưởng lương hưu do việc nghỉ hưu trước tuổi."
+    },
+    "question_type": "thoi_han",
+    "question": "Theo khoản 2 Điều 26 Luật Nhà giáo, nhà giáo mầm non nghỉ hưu ở tuổi thấp hơn theo quy định cần có đủ bao nhiêu năm đóng bảo hiểm xã hội trở lên để không bị giảm tỷ lệ phần trăm hưởng lương hưu?",
+    "options": [
+      "A. Đủ 10 năm trở lên.",
+      "B. Đủ 15 năm trở lên.",
+      "C. Đủ 20 năm trở lên.",
+      "D. Đủ 25 năm trở lên."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 2 Điều 26 quy định trường hợp nhà giáo mầm non có đủ 15 năm đóng bảo hiểm xã hội trở lên thì không giảm tỷ lệ phần trăm hưởng lương hưu do việc nghỉ hưu trước tuổi."
+  },
+  {
+    "id": "04_LNG_D026_04",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D026",
+    "source_ref": {
+      "chuong": "Chương V: CHÍNH SÁCH TIỀN LƯƠNG, ĐÃI NGỘ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 26. Chế độ nghỉ hưu đối với nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "2. Nhà giáo trong cơ sở giáo dục mầm non nếu có nguyện vọng thì có thể nghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu của người lao động trong điều kiện bình thường nhưng không quá 05 tuổi. Trường hợp có đủ 15 năm đóng bảo hiểm xã hội trở lên thì không giảm tỷ lệ phần trăm hưởng lương hưu do việc nghỉ hưu trước tuổi."
+    },
+    "question_type": "tinh_huong",
+    "question": "Cô P là giáo viên mầm non có 18 năm đóng bảo hiểm xã hội bắt buộc, có nguyện vọng nghỉ hưu sớm hơn 04 tuổi so với tuổi nghỉ hưu của người lao động trong điều kiện bình thường. Theo khoản 2 Điều 26 Luật Nhà giáo, cô P có bị giảm tỷ lệ phần trăm hưởng lương hưu không?",
+    "options": [
+      "A. Bị giảm 2% cho mỗi năm nghỉ hưu trước tuổi.",
+      "B. Bị giảm 1% cho mỗi năm nghỉ hưu trước tuổi.",
+      "C. Không được nghỉ hưu trước tuổi vì chưa đủ 20 năm đóng bảo hiểm xã hội.",
+      "D. Không bị giảm tỷ lệ phần trăm hưởng lương hưu do đã có đủ 15 năm đóng bảo hiểm xã hội trở lên."
+    ],
+    "correct_index": 3,
+    "explanation": "Cô P là giáo viên mầm non nghỉ hưu thấp hơn 04 tuổi (trong giới hạn không quá 05 tuổi) và có 18 năm đóng BHXH (đủ 15 năm trở lên), nên theo khoản 2 Điều 26 cô không bị giảm tỷ lệ phần trăm hưởng lương hưu."
+  },
+  {
+    "id": "04_LNG_D027_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D027",
+    "source_ref": {
+      "chuong": "Chương V: CHÍNH SÁCH TIỀN LƯƠNG, ĐÃI NGỘ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 27. Chế độ nghỉ hưu ở tuổi cao hơn đối với nhà giáo trong cơ sở giáo dục công lập",
+      "khoan": "Khoản 1, Khoản 2",
+      "quote": "1. Đối tượng có thể hưởng chế độ nghỉ hưu ở tuổi cao hơn bao gồm nhà giáo có chức danh giáo sư, phó giáo sư hoặc có trình độ tiến sĩ và nhà giáo làm việc trong ngành, lĩnh vực chuyên sâu đặc thù. 2. Chế độ nghỉ hưu ở tuổi cao hơn được thực hiện khi cơ sở giáo dục có nhu cầu; nhà giáo có đủ sức khỏe, tự nguyện và đáp ứng tiêu chuẩn, điều kiện của cơ sở giáo dục."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 2 Điều 27 Luật Nhà giáo, chế độ nghỉ hưu ở tuổi cao hơn đối với nhà giáo trong cơ sở giáo dục công lập được thực hiện khi đáp ứng đầy đủ điều kiện nào?",
+    "options": [
+      "A. Cơ sở giáo dục có nhu cầu; nhà giáo có đủ sức khỏe, tự nguyện và đáp ứng tiêu chuẩn, điều kiện của cơ sở giáo dục.",
+      "B. Chỉ cần nhà giáo có đơn tự nguyện, không cần cơ sở giáo dục có nhu cầu.",
+      "C. Chỉ cần cơ sở giáo dục có nhu cầu và ra quyết định bắt buộc nhà giáo ở lại.",
+      "D. Nhà giáo phải đang giữ chức vụ hiệu trưởng hoặc phó hiệu trưởng."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 2 Điều 27 quy định điều kiện thực hiện chế độ nghỉ hưu ở tuổi cao hơn là: cơ sở giáo dục có nhu cầu; nhà giáo có đủ sức khỏe, tự nguyện và đáp ứng tiêu chuẩn, điều kiện của cơ sở giáo dục."
+  },
+  {
+    "id": "04_LNG_D027_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D027",
+    "source_ref": {
+      "chuong": "Chương V: CHÍNH SÁCH TIỀN LƯƠNG, ĐÃI NGỘ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 27. Chế độ nghỉ hưu ở tuổi cao hơn đối với nhà giáo trong cơ sở giáo dục công lập",
+      "khoan": "Khoản 3",
+      "quote": "3. Thời gian nghỉ hưu ở tuổi cao hơn được quy định như sau: a) Không quá 05 tuổi đối với nhà giáo có trình độ tiến sĩ; b) Không quá 07 tuổi đối với nhà giáo có chức danh phó giáo sư; c) Không quá 10 tuổi đối với nhà giáo có chức danh giáo sư."
+    },
+    "question_type": "thoi_han",
+    "question": "Theo khoản 3 Điều 27 Luật Nhà giáo, thời gian nghỉ hưu ở tuổi cao hơn tối đa đối với nhà giáo có chức danh giáo sư là bao nhiêu tuổi?",
+    "options": [
+      "A. Không quá 05 tuổi.",
+      "B. Không quá 10 tuổi.",
+      "C. Không quá 07 tuổi.",
+      "D. Không quá 12 tuổi."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 3 Điều 27 quy định thời gian nghỉ hưu ở tuổi cao hơn: không quá 05 tuổi đối với tiến sĩ; không quá 07 tuổi đối với phó giáo sư; không quá 10 tuổi đối với giáo sư."
+  },
+  {
+    "id": "04_LNG_D027_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D027",
+    "source_ref": {
+      "chuong": "Chương V: CHÍNH SÁCH TIỀN LƯƠNG, ĐÃI NGỘ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 27. Chế độ nghỉ hưu ở tuổi cao hơn đối với nhà giáo trong cơ sở giáo dục công lập",
+      "khoan": "Khoản 3",
+      "quote": "b) Không quá 07 tuổi đối với nhà giáo có chức danh phó giáo sư;"
+    },
+    "question_type": "thoi_han",
+    "question": "Theo khoản 3 Điều 27 Luật Nhà giáo, nhà giáo có chức danh phó giáo sư được nghỉ hưu ở tuổi cao hơn tối đa không quá bao nhiêu tuổi?",
+    "options": [
+      "A. Không quá 07 tuổi.",
+      "B. Không quá 05 tuổi.",
+      "C. Không quá 03 tuổi.",
+      "D. Không quá 10 tuổi."
+    ],
+    "correct_index": 0,
+    "explanation": "Điểm b khoản 3 Điều 27 quy định không quá 07 tuổi đối với nhà giáo có chức danh phó giáo sư."
+  },
+  {
+    "id": "04_LNG_D027_04",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D027",
+    "source_ref": {
+      "chuong": "Chương V: CHÍNH SÁCH TIỀN LƯƠNG, ĐÃI NGỘ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 27. Chế độ nghỉ hưu ở tuổi cao hơn đối với nhà giáo trong cơ sở giáo dục công lập",
+      "khoan": "Khoản 4",
+      "quote": "4. Trong thời gian thực hiện chế độ nghỉ hưu ở tuổi cao hơn theo quy định tại khoản 3 Điều này, nhà giáo không giữ chức vụ quản lý."
+    },
+    "question_type": "tinh_huong",
+    "question": "Giáo sư T đang là Trưởng khoa tại một trường đại học công lập, đủ điều kiện và được nhà trường đồng ý cho nghỉ hưu ở tuổi cao hơn thêm 05 năm. Theo khoản 4 Điều 27 Luật Nhà giáo, trong thời gian này Giáo sư T có được tiếp tục giữ chức vụ Trưởng khoa không?",
+    "options": [
+      "A. Không được giữ chức vụ quản lý trong thời gian thực hiện chế độ nghỉ hưu ở tuổi cao hơn.",
+      "B. Được tiếp tục giữ chức vụ Trưởng khoa đến hết thời gian kéo dài.",
+      "C. Chỉ được giữ chức vụ quản lý nếu Hiệu trưởng đồng ý.",
+      "D. Chỉ được giữ chức vụ Phó Trưởng khoa."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 4 Điều 27 quy định rõ: Trong thời gian thực hiện chế độ nghỉ hưu ở tuổi cao hơn theo quy định tại khoản 3 Điều này, nhà giáo không giữ chức vụ quản lý."
+  },
+  {
+    "id": "04_LNG_D028_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D028",
+    "source_ref": {
+      "chuong": "Chương VI: ĐÀO TẠO, BỒI DƯỠNG VÀ HỢP TÁC QUỐC TẾ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 28. Trình độ chuẩn được đào tạo của nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "a) Có bằng tốt nghiệp cao đẳng sư phạm trở lên đối với giáo viên mầm non;"
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo điểm a khoản 1 Điều 28 Luật Nhà giáo, trình độ chuẩn được đào tạo đối với giáo viên mầm non là gì?",
+    "options": [
+      "A. Có bằng tốt nghiệp trung cấp sư phạm trở lên.",
+      "B. Có bằng tốt nghiệp cao đẳng chuyên ngành bất kỳ và chứng chỉ bảo mẫu.",
+      "C. Có bằng cử nhân giáo dục mầm non trở lên.",
+      "D. Có bằng tốt nghiệp cao đẳng sư phạm trở lên."
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm a khoản 1 Điều 28 quy định trình độ chuẩn của giáo viên mầm non là có bằng tốt nghiệp cao đẳng sư phạm trở lên."
+  },
+  {
+    "id": "04_LNG_D028_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D028",
+    "source_ref": {
+      "chuong": "Chương VI: ĐÀO TẠO, BỒI DƯỠNG VÀ HỢP TÁC QUỐC TẾ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 28. Trình độ chuẩn được đào tạo của nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "b) Có bằng cử nhân trở lên thuộc ngành đào tạo giáo viên phù hợp với môn học, cấp học giảng dạy hoặc có bằng cử nhân trở lên chuyên ngành phù hợp với môn học, cấp học giảng dạy và có chứng chỉ nghiệp vụ sư phạm đối với giáo viên tiểu học, trung học cơ sở, trung học phổ thông;"
+    },
+    "question_type": "tinh_huong",
+    "question": "Anh D có bằng cử nhân chuyên ngành Ngôn ngữ Anh (không thuộc ngành đào tạo giáo viên) và muốn dự tuyển làm giáo viên tiếng Anh cấp THCS. Theo điểm b khoản 1 Điều 28 Luật Nhà giáo, anh D cần có thêm điều kiện gì để đạt trình độ chuẩn được đào tạo?",
+    "options": [
+      "A. Phải có bằng thạc sĩ chuyên ngành Ngôn ngữ Anh.",
+      "B. Phải có chứng chỉ nghiệp vụ sư phạm.",
+      "C. Không cần thêm điều kiện gì vì đã có bằng cử nhân chuyên ngành phù hợp.",
+      "D. Phải có ít nhất 02 năm kinh nghiệm trợ giảng."
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm b khoản 1 Điều 28 quy định giáo viên tiểu học, THCS, THPT nếu có bằng cử nhân trở lên chuyên ngành phù hợp với môn học, cấp học giảng dạy thì phải có chứng chỉ nghiệp vụ sư phạm."
+  },
+  {
+    "id": "04_LNG_D028_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D028",
+    "source_ref": {
+      "chuong": "Chương VI: ĐÀO TẠO, BỒI DƯỠNG VÀ HỢP TÁC QUỐC TẾ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 28. Trình độ chuẩn được đào tạo của nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "c) Có bằng thạc sĩ trở lên đối với nhà giáo giảng dạy trình độ đại học; có bằng tiến sĩ đối với nhà giáo giảng dạy trình độ sau đại học, hướng dẫn luận văn thạc sĩ, luận án tiến sĩ;"
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo điểm c khoản 1 Điều 28 Luật Nhà giáo, trình độ chuẩn được đào tạo đối với nhà giáo giảng dạy trình độ sau đại học, hướng dẫn luận văn thạc sĩ, luận án tiến sĩ là gì?",
+    "options": [
+      "A. Có bằng thạc sĩ trở lên.",
+      "B. Có bằng tiến sĩ.",
+      "C. Có bằng cử nhân và chức danh giảng viên chính.",
+      "D. Có học hàm phó giáo sư trở lên."
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm c khoản 1 Điều 28 quy định có bằng thạc sĩ trở lên đối với nhà giáo giảng dạy trình độ đại học; có bằng tiến sĩ đối với nhà giáo giảng dạy trình độ sau đại học, hướng dẫn luận văn thạc sĩ, luận án tiến sĩ."
+  },
+  {
+    "id": "04_LNG_D028_04",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D028",
+    "source_ref": {
+      "chuong": "Chương VI: ĐÀO TẠO, BỒI DƯỠNG VÀ HỢP TÁC QUỐC TẾ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 28. Trình độ chuẩn được đào tạo của nhà giáo",
+      "khoan": "Khoản 3",
+      "quote": "3. Chính phủ quy định về lộ trình thực hiện trình độ chuẩn được đào tạo của giáo viên mầm non, tiểu học, trung học cơ sở quy định tại điểm a và điểm b khoản 1 Điều này. Việc sử dụng nhà giáo chưa đáp ứng trình độ chuẩn quy định tại điểm a và điểm b khoản 1 Điều này trong thời gian thực hiện lộ trình được thực hiện theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 3 Điều 28 Luật Nhà giáo, ai quy định việc sử dụng nhà giáo chưa đáp ứng trình độ chuẩn trong thời gian thực hiện lộ trình?",
+    "options": [
+      "A. Chủ tịch Ủy ban nhân dân cấp tỉnh.",
+      "B. Bộ trưởng Bộ Nội vụ.",
+      "C. Bộ trưởng Bộ Giáo dục và Đào tạo.",
+      "D. Giám đốc Sở Giáo dục và Đào tạo."
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 3 Điều 28 quy định Chính phủ quy định về lộ trình, còn việc sử dụng nhà giáo chưa đáp ứng trình độ chuẩn trong thời gian thực hiện lộ trình thực hiện theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo."
+  },
+  {
+    "id": "04_LNG_D029_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D029",
+    "source_ref": {
+      "chuong": "Chương VI: ĐÀO TẠO, BỒI DƯỠNG VÀ HỢP TÁC QUỐC TẾ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 29. Đào tạo, bồi dưỡng nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "1. Chương trình đào tạo, bồi dưỡng nhà giáo bao gồm: a) Đào tạo đáp ứng trình độ chuẩn; đào tạo nâng cao trình độ; b) Bồi dưỡng theo chuẩn nghề nghiệp; c) Bồi dưỡng theo tiêu chuẩn, chức danh, chức vụ lãnh đạo, quản lý; d) Bồi dưỡng thường xuyên."
+    },
+    "question_type": "phu_dinh",
+    "question": "Theo khoản 1 Điều 29 Luật Nhà giáo, nội dung nào sau đây KHÔNG thuộc chương trình đào tạo, bồi dưỡng nhà giáo?",
+    "options": [
+      "A. Đào tạo đáp ứng trình độ chuẩn; đào tạo nâng cao trình độ.",
+      "B. Bồi dưỡng theo chuẩn nghề nghiệp.",
+      "C. Bồi dưỡng theo tiêu chuẩn, chức danh, chức vụ lãnh đạo, quản lý.",
+      "D. Đào tạo nghiệp vụ kinh doanh bất động sản."
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 1 Điều 29 gồm 4 nhóm chương trình: đào tạo đáp ứng trình độ chuẩn/nâng cao trình độ; bồi dưỡng theo chuẩn nghề nghiệp; bồi dưỡng theo tiêu chuẩn, chức danh, chức vụ lãnh đạo, quản lý; bồi dưỡng thường xuyên."
+  },
+  {
+    "id": "04_LNG_D029_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D029",
+    "source_ref": {
+      "chuong": "Chương VI: ĐÀO TẠO, BỒI DƯỠNG VÀ HỢP TÁC QUỐC TẾ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 29. Đào tạo, bồi dưỡng nhà giáo",
+      "khoan": "Khoản 2, Khoản 3",
+      "quote": "2. Nhà nước hỗ trợ kinh phí thực hiện chương trình đào tạo, bồi dưỡng nhà giáo quy định tại khoản 1 Điều này. 3. Chính phủ quy định chi tiết Điều này."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 2 Điều 29 Luật Nhà giáo, Nhà nước có trách nhiệm gì đối với kinh phí thực hiện chương trình đào tạo, bồi dưỡng nhà giáo?",
+    "options": [
+      "A. Nhà giáo tự chi trả 100% kinh phí khi tham gia các chương trình này.",
+      "B. Chỉ cho nhà giáo vay vốn với lãi suất ưu đãi để tự đi học.",
+      "C. Chỉ hỗ trợ kinh phí cho nhà giáo công tác tại vùng biên giới, hải đảo.",
+      "D. Nhà nước hỗ trợ kinh phí thực hiện chương trình đào tạo, bồi dưỡng nhà giáo."
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 2 Điều 29 quy định: Nhà nước hỗ trợ kinh phí thực hiện chương trình đào tạo, bồi dưỡng nhà giáo quy định tại khoản 1 Điều này."
+  },
+  {
+    "id": "04_LNG_D030_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D030",
+    "source_ref": {
+      "chuong": "Chương VI: ĐÀO TẠO, BỒI DƯỠNG VÀ HỢP TÁC QUỐC TẾ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 30. Trách nhiệm và quyền của nhà giáo khi tham gia đào tạo, bồi dưỡng",
+      "khoan": "Khoản 1",
+      "quote": "1. Trách nhiệm của nhà giáo khi tham gia đào tạo, bồi dưỡng bao gồm: a) Tham gia đầy đủ và hoàn thành chương trình đào tạo, bồi dưỡng; b) Chấp hành nội quy, quy chế của cơ sở đào tạo, bồi dưỡng; c) Có ý thức tự học, học tập suốt đời, phát triển nghề nghiệp liên tục; d) Tham gia ý kiến về nội dung chương trình và công tác tổ chức đào tạo, bồi dưỡng; đ) Vận dụng kết quả đào tạo, bồi dưỡng vào hoạt động nghề nghiệp của nhà giáo."
+    },
+    "question_type": "phu_dinh",
+    "question": "Theo khoản 1 Điều 30 Luật Nhà giáo, nội dung nào sau đây KHÔNG phải là trách nhiệm của nhà giáo khi tham gia đào tạo, bồi dưỡng?",
+    "options": [
+      "A. Tham gia đầy đủ và hoàn thành chương trình đào tạo, bồi dưỡng.",
+      "B. Chấp hành nội quy, quy chế của cơ sở đào tạo, bồi dưỡng.",
+      "C. Vận dụng kết quả đào tạo, bồi dưỡng vào hoạt động nghề nghiệp của nhà giáo.",
+      "D. Tự quyết định cấp bằng tốt nghiệp hoặc chứng chỉ cho bản thân."
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 1 Điều 30 quy định trách nhiệm của nhà giáo gồm tham gia đầy đủ và hoàn thành chương trình, chấp hành nội quy, quy chế và vận dụng kết quả đào tạo, bồi dưỡng vào hoạt động nghề nghiệp; không có quyền tự quyết định cấp bằng tốt nghiệp hoặc chứng chỉ cho bản thân."
+  },
+  {
+    "id": "04_LNG_D030_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D030",
+    "source_ref": {
+      "chuong": "Chương VI: ĐÀO TẠO, BỒI DƯỠNG VÀ HỢP TÁC QUỐC TẾ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 30. Trách nhiệm và quyền của nhà giáo khi tham gia đào tạo, bồi dưỡng",
+      "khoan": "Khoản 2",
+      "quote": "a) Được tạo điều kiện về thời gian để tham gia đào tạo, bồi dưỡng. Thời gian tham gia đào tạo, bồi dưỡng theo chương trình quy định tại khoản 1 Điều 29 của Luật này được tính vào thời gian công tác liên tục của nhà giáo;"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo điểm a khoản 2 Điều 30 Luật Nhà giáo, thời gian nhà giáo tham gia đào tạo, bồi dưỡng theo chương trình quy định tại khoản 1 Điều 29 được tính như thế nào?",
+    "options": [
+      "A. Bị trừ vào thời gian nghỉ phép và nghỉ hè hằng năm.",
+      "B. Không được tính vào thời gian công tác liên tục để xét nâng lương.",
+      "C. Được tính vào thời gian công tác liên tục của nhà giáo.",
+      "D. Chỉ được tính một nửa thời gian vào thâm niên công tác."
+    ],
+    "correct_index": 2,
+    "explanation": "Điểm a khoản 2 Điều 30 quy định: Thời gian tham gia đào tạo, bồi dưỡng theo chương trình quy định tại khoản 1 Điều 29 của Luật này được tính vào thời gian công tác liên tục của nhà giáo."
+  },
+  {
+    "id": "04_LNG_D030_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D030",
+    "source_ref": {
+      "chuong": "Chương VI: ĐÀO TẠO, BỒI DƯỠNG VÀ HỢP TÁC QUỐC TẾ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 30. Trách nhiệm và quyền của nhà giáo khi tham gia đào tạo, bồi dưỡng",
+      "khoan": "Khoản 2",
+      "quote": "b) Được hỗ trợ kinh phí khi được cử tham gia chương trình đào tạo, bồi dưỡng theo quy định tại khoản 1 Điều 29 của Luật này."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo điểm b khoản 2 Điều 30 Luật Nhà giáo, nhà giáo được hỗ trợ kinh phí đào tạo, bồi dưỡng trong trường hợp nào?",
+    "options": [
+      "A. Khi tự ý đăng ký học các khóa kỹ năng ngoài giờ làm việc.",
+      "B. Khi được cử tham gia chương trình đào tạo, bồi dưỡng theo quy định tại khoản 1 Điều 29 của Luật này.",
+      "C. Khi tham gia các khóa học trực tuyến tự do ở nước ngoài không có quyết định cử đi học.",
+      "D. Chỉ khi học để chuyển đổi sang ngành nghề khác ngoài sư phạm."
+    ],
+    "correct_index": 1,
+    "explanation": "Điểm b khoản 2 Điều 30 quy định nhà giáo được hỗ trợ kinh phí khi được cử tham gia chương trình đào tạo, bồi dưỡng theo quy định tại khoản 1 Điều 29 của Luật này."
+  },
+  {
+    "id": "04_LNG_D031_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D031",
+    "source_ref": {
+      "chuong": "Chương VI: ĐÀO TẠO, BỒI DƯỠNG VÀ HỢP TÁC QUỐC TẾ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 31. Mục tiêu, nguyên tắc, nội dung, hình thức hợp tác quốc tế đối với nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "1. Hợp tác quốc tế đối với nhà giáo nhằm góp phần xây dựng và phát triển đội ngũ nhà giáo theo hướng chuẩn hóa, hiện đại hóa, hội nhập quốc tế; khẳng định vị thế của nhà giáo là công dân Việt Nam trong hoạt động giảng dạy, giáo dục, nghiên cứu khoa học trong khu vực và trên thế giới."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 1 Điều 31 Luật Nhà giáo, mục tiêu của hợp tác quốc tế đối với nhà giáo là phát triển đội ngũ nhà giáo theo hướng nào?",
+    "options": [
+      "A. Chuẩn hóa, hiện đại hóa, hội nhập quốc tế.",
+      "B. Thương mại hóa, tự chủ tài chính hoàn toàn.",
+      "C. Nội địa hóa, hạn chế trao đổi học thuật với nước ngoài.",
+      "D. Hành chính hóa theo mô hình quản lý tập trung."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 1 Điều 31 nêu mục tiêu hợp tác quốc tế đối với nhà giáo nhằm góp phần xây dựng và phát triển đội ngũ nhà giáo theo hướng chuẩn hóa, hiện đại hóa, hội nhập quốc tế."
+  },
+  {
+    "id": "04_LNG_D031_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D031",
+    "source_ref": {
+      "chuong": "Chương VI: ĐÀO TẠO, BỒI DƯỠNG VÀ HỢP TÁC QUỐC TẾ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 31. Mục tiêu, nguyên tắc, nội dung, hình thức hợp tác quốc tế đối với nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "2. Hợp tác quốc tế đối với nhà giáo tuân thủ quy định của pháp luật Việt Nam và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 2 Điều 31 Luật Nhà giáo, nguyên tắc của hợp tác quốc tế đối với nhà giáo là tuân thủ quy định nào?",
+    "options": [
+      "A. Chỉ tuân thủ quy định của tổ chức giáo dục nước ngoài tài trợ.",
+      "B. Tuân thủ quy định của pháp luật Việt Nam và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.",
+      "C. Tuân thủ tập quán quốc tế mà không cần áp dụng pháp luật Việt Nam.",
+      "D. Tuân thủ thỏa thuận riêng giữa cá nhân nhà giáo và đối tác nước ngoài."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 2 Điều 31 quy định hợp tác quốc tế đối với nhà giáo tuân thủ quy định của pháp luật Việt Nam và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên."
+  },
+  {
+    "id": "04_LNG_D031_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D031",
+    "source_ref": {
+      "chuong": "Chương VI: ĐÀO TẠO, BỒI DƯỠNG VÀ HỢP TÁC QUỐC TẾ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 31. Mục tiêu, nguyên tắc, nội dung, hình thức hợp tác quốc tế đối với nhà giáo",
+      "khoan": "Khoản 3, Khoản 4",
+      "quote": "4. Hình thức hợp tác quốc tế đối với nhà giáo bao gồm: a) Trao đổi nhà giáo trong khuôn khổ điều ước quốc tế, thỏa thuận quốc tế về giáo dục; b) Đào tạo, bồi dưỡng nhà giáo tại nước ngoài từ nguồn ngân sách nhà nước, nguồn tài trợ nước ngoài... d) Tham gia tổ chức giáo dục, hội nghề nghiệp trong khu vực và trên thế giới; đ) Tham dự diễn đàn, hội nghị, hội thảo, hoạt động giáo dục trong khu vực và trên thế giới;"
+    },
+    "question_type": "phu_dinh",
+    "question": "Hình thức nào sau đây KHÔNG phải là hình thức hợp tác quốc tế đối với nhà giáo được quy định tại khoản 4 Điều 31 Luật Nhà giáo?",
+    "options": [
+      "A. Chuyển giao toàn bộ quyền quản lý cơ sở giáo dục công lập cho tổ chức nước ngoài.",
+      "B. Tham gia tổ chức giáo dục, hội nghề nghiệp trong khu vực và trên thế giới.",
+      "C. Tham dự diễn đàn, hội nghị, hội thảo, hoạt động giáo dục trong khu vực và trên thế giới.",
+      "D. Trao đổi nhà giáo trong khuôn khổ điều ước quốc tế, thỏa thuận quốc tế về giáo dục."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 4 Điều 31 liệt kê 6 hình thức hợp tác quốc tế đối với nhà giáo (điểm a đến điểm e), không có hình thức chuyển giao quyền quản lý cơ sở giáo dục công lập cho tổ chức nước ngoài."
+  },
+  {
+    "id": "04_LNG_D031_04",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D031",
+    "source_ref": {
+      "chuong": "Chương VI: ĐÀO TẠO, BỒI DƯỠNG VÀ HỢP TÁC QUỐC TẾ ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 31. Mục tiêu, nguyên tắc, nội dung, hình thức hợp tác quốc tế đối với nhà giáo",
+      "khoan": "Khoản 4, Khoản 5",
+      "quote": "e) Nhà giáo là công dân Việt Nam ra nước ngoài và nhà giáo là người nước ngoài đến Việt Nam để học tập, giảng dạy, nghiên cứu khoa học, trao đổi học thuật theo nhu cầu cá nhân dưới hình thức tự túc hoặc theo hợp đồng. 5. Chính phủ quy định chi tiết Điều này."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo điểm e khoản 4 Điều 31 Luật Nhà giáo, nhà giáo là công dân Việt Nam ra nước ngoài học tập, giảng dạy, nghiên cứu khoa học, trao đổi học thuật theo nhu cầu cá nhân có thể thực hiện dưới hình thức nào?",
+    "options": [
+      "A. Chỉ thực hiện bằng nguồn ngân sách nhà nước.",
+      "B. Chỉ thực hiện thông qua hiệp định song phương cấp Chính phủ.",
+      "C. Bắt buộc phải chuyển quốc tịch sang nước sở tại.",
+      "D. Dưới hình thức tự túc hoặc theo hợp đồng."
+    ],
+    "correct_index": 3,
+    "explanation": "Điểm e khoản 4 Điều 31 quy định nhà giáo là công dân Việt Nam ra nước ngoài và nhà giáo nước ngoài đến Việt Nam học tập, giảng dạy, nghiên cứu khoa học, trao đổi học thuật theo nhu cầu cá nhân dưới hình thức tự túc hoặc theo hợp đồng."
+  },
+  {
+    "id": "04_LNG_D032_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D032",
+    "source_ref": {
+      "chuong": "Chương VII: TÔN VINH, KHEN THƯỞNG; KỶ LUẬT VÀ XỬ LÝ VI PHẠM ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 32. Ngày Nhà giáo Việt Nam",
+      "khoan": "",
+      "quote": "Ngày 20 tháng 11 hằng năm là ngày Nhà giáo Việt Nam."
+    },
+    "question_type": "thoi_han",
+    "question": "Theo Điều 32 Luật Nhà giáo, Ngày Nhà giáo Việt Nam được quy định là ngày nào hằng năm?",
+    "options": [
+      "A. Ngày 19 tháng 5 hằng năm.",
+      "B. Ngày 20 tháng 10 hằng năm.",
+      "C. Ngày 05 tháng 9 hằng năm.",
+      "D. Ngày 20 tháng 11 hằng năm."
+    ],
+    "correct_index": 3,
+    "explanation": "Điều 32 Luật Nhà giáo quy định: Ngày 20 tháng 11 hằng năm là ngày Nhà giáo Việt Nam."
+  },
+  {
+    "id": "04_LNG_D032_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D032",
+    "source_ref": {
+      "chuong": "Chương VII: TÔN VINH, KHEN THƯỞNG; KỶ LUẬT VÀ XỬ LÝ VI PHẠM ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 32. Ngày Nhà giáo Việt Nam",
+      "khoan": "",
+      "quote": "Ngày 20 tháng 11 hằng năm là ngày Nhà giáo Việt Nam."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo Điều 32 Luật Nhà giáo, ngày 20 tháng 11 hằng năm có tên gọi chính thức là gì?",
+    "options": [
+      "A. Ngày Nhà giáo Việt Nam.",
+      "B. Ngày Toàn dân đưa trẻ đến trường.",
+      "C. Ngày Khuyến học Việt Nam.",
+      "D. Ngày Tri ân ngành Giáo dục."
+    ],
+    "correct_index": 0,
+    "explanation": "Điều 32 Luật Nhà giáo quy định ngày 20 tháng 11 hằng năm là ngày Nhà giáo Việt Nam."
+  },
+  {
+    "id": "04_LNG_D032_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D032",
+    "source_ref": {
+      "chuong": "Chương VII: TÔN VINH, KHEN THƯỞNG; KỶ LUẬT VÀ XỬ LÝ VI PHẠM ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 32. Ngày Nhà giáo Việt Nam",
+      "khoan": "",
+      "quote": "Ngày 20 tháng 11 hằng năm là ngày Nhà giáo Việt Nam."
+    },
+    "question_type": "phu_dinh",
+    "question": "Nhận định nào sau đây KHÔNG đúng theo quy định tại Điều 32 Luật Nhà giáo?",
+    "options": [
+      "A. Ngày Nhà giáo Việt Nam là ngày 20 tháng 11 nhưng chỉ tổ chức 05 năm một lần.",
+      "B. Ngày Nhà giáo Việt Nam được tổ chức định kỳ hằng năm.",
+      "C. Ngày Nhà giáo Việt Nam được luật hóa tại Chương Tôn vinh, khen thưởng; kỷ luật và xử lý vi phạm đối với nhà giáo.",
+      "D. Ngày 20 tháng 11 hằng năm là ngày Nhà giáo Việt Nam."
+    ],
+    "correct_index": 0,
+    "explanation": "Điều 32 Luật Nhà giáo quy định: Ngày 20 tháng 11 hằng năm là ngày Nhà giáo Việt Nam (không phải 05 năm một lần)."
+  },
+  {
+    "id": "04_LNG_D033_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D033",
+    "source_ref": {
+      "chuong": "Chương VII: TÔN VINH, KHEN THƯỞNG; KỶ LUẬT VÀ XỬ LÝ VI PHẠM ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 33. Phong tặng danh hiệu Nhà giáo nhân dân, Nhà giáo ưu tú",
+      "khoan": "",
+      "quote": "Nhà giáo, cán bộ quản lý giáo dục, cán bộ quản lý cơ sở giáo dục đủ tiêu chuẩn theo quy định của pháp luật thì được Nhà nước phong tặng danh hiệu Nhà giáo nhân dân, Nhà giáo ưu tú."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo Điều 33 Luật Nhà giáo, những đối tượng nào nếu đủ tiêu chuẩn theo quy định của pháp luật thì được Nhà nước phong tặng danh hiệu Nhà giáo nhân dân, Nhà giáo ưu tú?",
+    "options": [
+      "A. Chỉ nhà giáo đang trực tiếp đứng lớp tại cơ sở giáo dục công lập.",
+      "B. Nhà giáo, cán bộ quản lý giáo dục, cán bộ quản lý cơ sở giáo dục.",
+      "C. Chỉ giảng viên đại học có học hàm giáo sư, phó giáo sư.",
+      "D. Mọi viên chức làm việc tại cơ sở giáo dục bao gồm cả nhân viên hành chính."
+    ],
+    "correct_index": 1,
+    "explanation": "Điều 33 quy định: Nhà giáo, cán bộ quản lý giáo dục, cán bộ quản lý cơ sở giáo dục đủ tiêu chuẩn theo quy định của pháp luật thì được Nhà nước phong tặng danh hiệu Nhà giáo nhân dân, Nhà giáo ưu tú."
+  },
+  {
+    "id": "04_LNG_D033_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D033",
+    "source_ref": {
+      "chuong": "Chương VII: TÔN VINH, KHEN THƯỞNG; KỶ LUẬT VÀ XỬ LÝ VI PHẠM ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 33. Phong tặng danh hiệu Nhà giáo nhân dân, Nhà giáo ưu tú",
+      "khoan": "",
+      "quote": "Nhà giáo, cán bộ quản lý giáo dục, cán bộ quản lý cơ sở giáo dục đủ tiêu chuẩn theo quy định của pháp luật thì được Nhà nước phong tặng danh hiệu Nhà giáo nhân dân, Nhà giáo ưu tú."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo Điều 33 Luật Nhà giáo, các danh hiệu vinh dự Nhà nước được phong tặng cho nhà giáo, cán bộ quản lý giáo dục, cán bộ quản lý cơ sở giáo dục đủ tiêu chuẩn là gì?",
+    "options": [
+      "A. Nhà giáo tiêu biểu, Nhà giáo xuất sắc.",
+      "B. Nhà giáo nhân dân, Nhà giáo ưu tú.",
+      "C. Nhà giáo tiên tiến, Nhà giáo cống hiến.",
+      "D. Chiến sĩ thi đua giáo dục, Nhà giáo mẫu mực."
+    ],
+    "correct_index": 1,
+    "explanation": "Điều 33 quy định hai danh hiệu được Nhà nước phong tặng là Nhà giáo nhân dân và Nhà giáo ưu tú."
+  },
+  {
+    "id": "04_LNG_D034_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D034",
+    "source_ref": {
+      "chuong": "Chương VII: TÔN VINH, KHEN THƯỞNG; KỶ LUẬT VÀ XỬ LÝ VI PHẠM ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 34. Khen thưởng đối với nhà giáo và cơ quan, tổ chức, cá nhân có nhiều đóng góp cho việc xây dựng, phát triển đội ngũ nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "1. Việc khen thưởng đối với nhà giáo và cơ quan, tổ chức, cá nhân có nhiều đóng góp cho việc xây dựng, phát triển đội ngũ nhà giáo thực hiện theo quy định của Luật Thi đua, khen thưởng."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 1 Điều 34 Luật Nhà giáo, việc khen thưởng đối với nhà giáo và cơ quan, tổ chức, cá nhân có nhiều đóng góp cho việc xây dựng, phát triển đội ngũ nhà giáo thực hiện theo quy định của văn bản nào?",
+    "options": [
+      "A. Luật Giáo dục.",
+      "B. Luật Thi đua, khen thưởng.",
+      "C. Luật Viên chức.",
+      "D. Bộ luật Lao động."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 1 Điều 34 quy định việc khen thưởng thực hiện theo quy định của Luật Thi đua, khen thưởng."
+  },
+  {
+    "id": "04_LNG_D034_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D034",
+    "source_ref": {
+      "chuong": "Chương VII: TÔN VINH, KHEN THƯỞNG; KỶ LUẬT VÀ XỬ LÝ VI PHẠM ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 34. Khen thưởng đối với nhà giáo và cơ quan, tổ chức, cá nhân có nhiều đóng góp cho việc xây dựng, phát triển đội ngũ nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "2. Ngoài hình thức thi đua, khen thưởng theo quy định tại khoản 1 Điều này, địa phương, cơ sở giáo dục có các hình thức tôn vinh, khen thưởng nhà giáo và cơ quan, tổ chức, cá nhân có nhiều đóng góp cho việc xây dựng, phát triển đội ngũ nhà giáo phù hợp với điều kiện của địa phương, cơ sở giáo dục."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 2 Điều 34 Luật Nhà giáo, ngoài hình thức theo Luật Thi đua, khen thưởng, chủ thể nào có thể có các hình thức tôn vinh, khen thưởng nhà giáo phù hợp với điều kiện thực tế?",
+    "options": [
+      "A. Chỉ có Chính phủ và Bộ Giáo dục và Đào tạo.",
+      "B. Chỉ có Ban đại diện cha mẹ học sinh.",
+      "C. Chỉ có Hội Khuyến học các cấp.",
+      "D. Địa phương và cơ sở giáo dục."
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 2 Điều 34 quy định địa phương, cơ sở giáo dục có các hình thức tôn vinh, khen thưởng nhà giáo và cơ quan, tổ chức, cá nhân có nhiều đóng góp cho việc xây dựng, phát triển đội ngũ nhà giáo phù hợp với điều kiện của địa phương, cơ sở giáo dục."
+  },
+  {
+    "id": "04_LNG_D034_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D034",
+    "source_ref": {
+      "chuong": "Chương VII: TÔN VINH, KHEN THƯỞNG; KỶ LUẬT VÀ XỬ LÝ VI PHẠM ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 34. Khen thưởng đối với nhà giáo và cơ quan, tổ chức, cá nhân có nhiều đóng góp cho việc xây dựng, phát triển đội ngũ nhà giáo",
+      "khoan": "Khoản 1, Khoản 2",
+      "quote": "1. Việc khen thưởng đối với nhà giáo và cơ quan, tổ chức, cá nhân có nhiều đóng góp cho việc xây dựng, phát triển đội ngũ nhà giáo thực hiện theo quy định của Luật Thi đua, khen thưởng. 2. Ngoài hình thức thi đua, khen thưởng theo quy định tại khoản 1 Điều này, địa phương, cơ sở giáo dục có các hình thức tôn vinh, khen thưởng..."
+    },
+    "question_type": "phu_dinh",
+    "question": "Theo Điều 34 Luật Nhà giáo, nhận định nào sau đây KHÔNG đúng về khen thưởng đối với việc xây dựng, phát triển đội ngũ nhà giáo?",
+    "options": [
+      "A. Thực hiện theo quy định của Luật Thi đua, khen thưởng.",
+      "B. Áp dụng cho cả nhà giáo và cơ quan, tổ chức, cá nhân có nhiều đóng góp.",
+      "C. Địa phương, cơ sở giáo dục được tổ chức các hình thức tôn vinh, khen thưởng phù hợp điều kiện.",
+      "D. Cơ sở giáo dục bị nghiêm cấm tổ chức tôn vinh, khen thưởng ngoài quy định của Luật Thi đua, khen thưởng."
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 2 Điều 34 cho phép địa phương, cơ sở giáo dục có các hình thức tôn vinh, khen thưởng ngoài hình thức quy định tại Luật Thi đua, khen thưởng phù hợp với điều kiện của địa phương, cơ sở giáo dục."
+  },
+  {
+    "id": "04_LNG_D035_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D035",
+    "source_ref": {
+      "chuong": "Chương VII: TÔN VINH, KHEN THƯỞNG; KỶ LUẬT VÀ XỬ LÝ VI PHẠM ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 35. Xử lý kỷ luật đối với nhà giáo",
+      "khoan": "Khoản 1, Khoản 2",
+      "quote": "1. Việc xử lý kỷ luật đối với nhà giáo là viên chức trong cơ sở giáo dục công lập thực hiện theo quy định về xử lý kỷ luật đối với viên chức theo quy định của pháp luật về viên chức và quy định khác của pháp luật có liên quan. 2. Việc xử lý kỷ luật đối với nhà giáo làm việc theo chế độ hợp đồng lao động trong cơ sở giáo dục công lập, cơ sở giáo dục ngoài công lập thực hiện theo quy định về xử lý kỷ luật đối với người lao động theo quy định của pháp luật về lao động, quy chế tổ chức và hoạt động của cơ sở giáo dục và quy định khác của pháp luật có liên quan."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 2 Điều 35 Luật Nhà giáo, việc xử lý kỷ luật đối với nhà giáo làm việc theo chế độ hợp đồng lao động trong cơ sở giáo dục công lập được thực hiện theo quy định nào?",
+    "options": [
+      "A. Theo quy định về xử lý kỷ luật đối với viên chức của pháp luật về viên chức.",
+      "B. Theo quy định về xử lý kỷ luật đối với người lao động theo pháp luật về lao động, quy chế tổ chức và hoạt động của cơ sở giáo dục và pháp luật liên quan.",
+      "C. Theo quy định về xử lý kỷ luật cán bộ, công chức hành chính.",
+      "D. Do Hội đồng phụ huynh học sinh quyết định hình thức kỷ luật."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 2 Điều 35 quy định nhà giáo làm việc theo chế độ hợp đồng lao động trong cơ sở giáo dục công lập hoặc ngoài công lập bị xử lý kỷ luật theo pháp luật về lao động, quy chế tổ chức và hoạt động của cơ sở giáo dục và pháp luật có liên quan."
+  },
+  {
+    "id": "04_LNG_D035_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D035",
+    "source_ref": {
+      "chuong": "Chương VII: TÔN VINH, KHEN THƯỞNG; KỶ LUẬT VÀ XỬ LÝ VI PHẠM ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 35. Xử lý kỷ luật đối với nhà giáo",
+      "khoan": "Khoản 3",
+      "quote": "3. Việc xử lý kỷ luật đối với nhà giáo không được làm ảnh hưởng đến hoạt động học tập của người học. Quá trình xem xét, xử lý kỷ luật nhà giáo phải bảo đảm tính nhân văn, bảo vệ hình ảnh, uy tín của nhà giáo."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 3 Điều 35 Luật Nhà giáo, quá trình xem xét, xử lý kỷ luật đối với nhà giáo phải bảo đảm yêu cầu nào?",
+    "options": [
+      "A. Chỉ được thực hiện vào dịp nghỉ hè để tránh ảnh hưởng đến nhà trường.",
+      "B. Phải công khai toàn bộ biên bản họp kỷ luật trước toàn thể học sinh và phụ huynh.",
+      "C. Phải đình chỉ ngay mọi hoạt động học tập của lớp học liên quan trong suốt thời gian xử lý.",
+      "D. Không được làm ảnh hưởng đến hoạt động học tập của người học; bảo đảm tính nhân văn, bảo vệ hình ảnh, uy tín của nhà giáo."
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 3 Điều 35 quy định việc xử lý kỷ luật đối với nhà giáo không được làm ảnh hưởng đến hoạt động học tập của người học; quá trình xem xét, xử lý kỷ luật phải bảo đảm tính nhân văn, bảo vệ hình ảnh, uy tín của nhà giáo."
+  },
+  {
+    "id": "04_LNG_D035_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D035",
+    "source_ref": {
+      "chuong": "Chương VII: TÔN VINH, KHEN THƯỞNG; KỶ LUẬT VÀ XỬ LÝ VI PHẠM ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 35. Xử lý kỷ luật đối với nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "1. Việc xử lý kỷ luật đối với nhà giáo là viên chức trong cơ sở giáo dục công lập thực hiện theo quy định về xử lý kỷ luật đối với viên chức theo quy định của pháp luật về viên chức và quy định khác của pháp luật có liên quan."
+    },
+    "question_type": "tinh_huong",
+    "question": "Thầy V là viên chức giảng dạy tại một trường THPT công lập có hành vi vi phạm kỷ luật. Theo khoản 1 Điều 35 Luật Nhà giáo, việc xử lý kỷ luật đối với thầy V được áp dụng theo quy định pháp luật nào?",
+    "options": [
+      "A. Pháp luật về viên chức và quy định khác của pháp luật có liên quan.",
+      "B. Pháp luật về cán bộ, công chức.",
+      "C. Pháp luật về lao động.",
+      "D. Điều lệ riêng của Hội đồng trường."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 1 Điều 35 quy định việc xử lý kỷ luật đối với nhà giáo là viên chức trong cơ sở giáo dục công lập thực hiện theo quy định về xử lý kỷ luật đối với viên chức theo pháp luật về viên chức và pháp luật có liên quan."
+  },
+  {
+    "id": "04_LNG_D036_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D036",
+    "source_ref": {
+      "chuong": "Chương VII: TÔN VINH, KHEN THƯỞNG; KỶ LUẬT VÀ XỬ LÝ VI PHẠM ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 36. Tạm đình chỉ giảng dạy",
+      "khoan": "Khoản 1",
+      "quote": "1. Trong thời hạn xem xét, xử lý kỷ luật, người đứng đầu cơ sở giáo dục quyết định tạm đình chỉ giảng dạy đối với nhà giáo nếu việc nhà giáo tiếp tục giảng dạy có thể gây khó khăn cho việc xem xét, xử lý kỷ luật hoặc ảnh hưởng đến uy tín nhà giáo và tâm lý người học;"
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 1 Điều 36 Luật Nhà giáo, trong thời hạn xem xét, xử lý kỷ luật, nhà giáo bị tạm đình chỉ giảng dạy khi có điều kiện nào?",
+    "options": [
+      "A. Trong mọi trường hợp có đơn kiến nghị của phụ huynh học sinh, dù chưa có căn cứ.",
+      "B. Nếu việc nhà giáo tiếp tục giảng dạy có thể gây khó khăn cho việc xem xét, xử lý kỷ luật hoặc ảnh hưởng đến uy tín nhà giáo và tâm lý người học.",
+      "C. Khi nhà giáo xin nghỉ phép năm để giải quyết việc gia đình.",
+      "D. Khi nhà giáo từ chối tham gia dạy thêm ngoài giờ."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 1 Điều 36 quy định người đứng đầu cơ sở giáo dục quyết định tạm đình chỉ giảng dạy nếu việc tiếp tục giảng dạy có thể gây khó khăn cho việc xem xét, xử lý kỷ luật hoặc ảnh hưởng đến uy tín nhà giáo và tâm lý người học."
+  },
+  {
+    "id": "04_LNG_D036_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D036",
+    "source_ref": {
+      "chuong": "Chương VII: TÔN VINH, KHEN THƯỞNG; KỶ LUẬT VÀ XỬ LÝ VI PHẠM ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 36. Tạm đình chỉ giảng dạy",
+      "khoan": "Khoản 1",
+      "quote": "trường hợp người đứng đầu cơ sở giáo dục có dấu hiệu vi phạm thì cấp có thẩm quyền bổ nhiệm người đứng đầu cơ sở giáo dục ra quyết định tạm đình chỉ giảng dạy."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 1 Điều 36 Luật Nhà giáo, trường hợp người đứng đầu cơ sở giáo dục có dấu hiệu vi phạm thì chủ thể nào ra quyết định tạm đình chỉ giảng dạy?",
+    "options": [
+      "A. Cấp có thẩm quyền bổ nhiệm người đứng đầu cơ sở giáo dục.",
+      "B. Chủ tịch công đoàn cơ sở giáo dục.",
+      "C. Phó hiệu trưởng phụ trách chuyên môn.",
+      "D. Hội đồng sư phạm của cơ sở giáo dục."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 1 Điều 36 quy định trường hợp người đứng đầu cơ sở giáo dục có dấu hiệu vi phạm thì cấp có thẩm quyền bổ nhiệm người đứng đầu cơ sở giáo dục ra quyết định tạm đình chỉ giảng dạy."
+  },
+  {
+    "id": "04_LNG_D036_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D036",
+    "source_ref": {
+      "chuong": "Chương VII: TÔN VINH, KHEN THƯỞNG; KỶ LUẬT VÀ XỬ LÝ VI PHẠM ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 36. Tạm đình chỉ giảng dạy",
+      "khoan": "Khoản 2, Khoản 3",
+      "quote": "2. Đối với nhà giáo trong cơ sở giáo dục công lập, thời gian tạm đình chỉ giảng dạy và tiền lương trong thời gian tạm đình chỉ giảng dạy thực hiện theo quy định của pháp luật về viên chức và quy định khác của pháp luật có liên quan. 3. Đối với nhà giáo trong cơ sở giáo dục ngoài công lập, thời gian tạm đình chỉ giảng dạy và tiền lương trong thời gian tạm đình chỉ giảng dạy thực hiện theo quy định của pháp luật về lao động và quy định khác của pháp luật có liên quan."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 2 và khoản 3 Điều 36 Luật Nhà giáo, thời gian tạm đình chỉ giảng dạy và tiền lương trong thời gian tạm đình chỉ giảng dạy của nhà giáo trong cơ sở giáo dục ngoài công lập thực hiện theo quy định nào?",
+    "options": [
+      "A. Theo quy định của pháp luật về viên chức.",
+      "B. Theo quy định của pháp luật về lao động và quy định khác của pháp luật có liên quan.",
+      "C. Theo thỏa thuận miệng tại thời điểm ra quyết định tạm đình chỉ.",
+      "D. Bị cắt 100% tiền lương trong mọi trường hợp theo quy định của Bộ Giáo dục và Đào tạo."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 3 Điều 36 quy định đối với nhà giáo trong cơ sở giáo dục ngoài công lập, thời gian tạm đình chỉ giảng dạy và tiền lương trong thời gian tạm đình chỉ thực hiện theo quy định của pháp luật về lao động và quy định khác có liên quan."
+  },
+  {
+    "id": "04_LNG_D037_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D037",
+    "source_ref": {
+      "chuong": "Chương VII: TÔN VINH, KHEN THƯỞNG; KỶ LUẬT VÀ XỬ LÝ VI PHẠM ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 37. Xử lý vi phạm đối với hành vi xâm phạm uy tín, danh dự, nhân phẩm của nhà giáo",
+      "khoan": "Khoản 1",
+      "quote": "1. Tổ chức, cá nhân có hành vi xâm phạm uy tín, danh dự, nhân phẩm của nhà giáo thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử phạt vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật."
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 1 Điều 37 Luật Nhà giáo, tổ chức, cá nhân có hành vi xâm phạm uy tín, danh dự, nhân phẩm của nhà giáo thì tùy theo tính chất, mức độ vi phạm có thể bị áp dụng hình thức xử lý nào?",
+    "options": [
+      "A. Chỉ bị nhắc nhở, phê bình nội bộ.",
+      "B. Chỉ bị xử lý hành chính, không bị truy cứu trách nhiệm hình sự.",
+      "C. Chỉ bị buộc xin lỗi công khai, không phải bồi thường thiệt hại.",
+      "D. Bị xử lý kỷ luật, xử phạt vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường."
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 1 Điều 37 quy định tổ chức, cá nhân xâm phạm uy tín, danh dự, nhân phẩm của nhà giáo tùy tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử phạt vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật."
+  },
+  {
+    "id": "04_LNG_D037_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D037",
+    "source_ref": {
+      "chuong": "Chương VII: TÔN VINH, KHEN THƯỞNG; KỶ LUẬT VÀ XỬ LÝ VI PHẠM ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 37. Xử lý vi phạm đối với hành vi xâm phạm uy tín, danh dự, nhân phẩm của nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "2. Hành vi xâm phạm uy tín, danh dự, nhân phẩm của nhà giáo diễn ra trong phạm vi cơ sở giáo dục hoặc trong khi nhà giáo thực hiện hoạt động nghề nghiệp thì phải xử lý nghiêm khắc theo quy định của pháp luật."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 2 Điều 37 Luật Nhà giáo, hành vi xâm phạm uy tín, danh dự, nhân phẩm của nhà giáo phải xử lý nghiêm khắc trong trường hợp nào?",
+    "options": [
+      "A. Diễn ra trong phạm vi cơ sở giáo dục hoặc trong khi nhà giáo thực hiện hoạt động nghề nghiệp.",
+      "B. Chỉ khi hành vi đó diễn ra vào ngày Nhà giáo Việt Nam 20/11.",
+      "C. Chỉ khi có sự chứng kiến của ít nhất 10 người trở lên.",
+      "D. Chỉ khi nạn nhân là cán bộ quản lý cơ sở giáo dục."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 2 Điều 37 quy định hành vi xâm phạm uy tín, danh dự, nhân phẩm của nhà giáo diễn ra trong phạm vi cơ sở giáo dục hoặc trong khi nhà giáo thực hiện hoạt động nghề nghiệp thì phải xử lý nghiêm khắc theo quy định của pháp luật."
+  },
+  {
+    "id": "04_LNG_D037_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D037",
+    "source_ref": {
+      "chuong": "Chương VII: TÔN VINH, KHEN THƯỞNG; KỶ LUẬT VÀ XỬ LÝ VI PHẠM ĐỐI VỚI NHÀ GIÁO",
+      "dieu": "Điều 37. Xử lý vi phạm đối với hành vi xâm phạm uy tín, danh dự, nhân phẩm của nhà giáo",
+      "khoan": "Khoản 1, Khoản 2",
+      "quote": "1. Tổ chức, cá nhân có hành vi xâm phạm uy tín, danh dự, nhân phẩm của nhà giáo thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử phạt vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự... 2. Hành vi xâm phạm uy tín, danh dự, nhân phẩm của nhà giáo diễn ra trong phạm vi cơ sở giáo dục hoặc trong khi nhà giáo thực hiện hoạt động nghề nghiệp thì phải xử lý nghiêm khắc theo quy định của pháp luật."
+    },
+    "question_type": "tinh_huong",
+    "question": "Một cá nhân xông vào khuôn viên trường tiểu học xúc phạm danh dự, nhân phẩm cô giáo G ngay trong giờ cô đang giảng dạy. Theo Điều 37 Luật Nhà giáo, hành vi này bị xử lý như thế nào?",
+    "options": [
+      "A. Chỉ bị nhắc nhở và yêu cầu rời khỏi trường.",
+      "B. Do người dân thực hiện ngoài giờ hành chính nên không thuộc phạm vi điều chỉnh của Luật Nhà giáo.",
+      "C. Chỉ xử lý nếu cô giáo G có thương tích từ 11% trở lên.",
+      "D. Vì diễn ra trong phạm vi cơ sở giáo dục và trong khi nhà giáo thực hiện hoạt động nghề nghiệp nên phải xử lý nghiêm khắc theo quy định của pháp luật (kỷ luật, xử phạt hành chính hoặc truy cứu trách nhiệm hình sự, bồi thường nếu gây thiệt hại)."
+    ],
+    "correct_index": 3,
+    "explanation": "Theo khoản 1 và khoản 2 Điều 37, hành vi xâm phạm uy tín, danh dự, nhân phẩm của nhà giáo diễn ra trong phạm vi cơ sở giáo dục hoặc trong khi nhà giáo thực hiện hoạt động nghề nghiệp thì phải xử lý nghiêm khắc theo quy định của pháp luật."
+  },
+  {
+    "id": "04_LNG_D038_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D038",
+    "source_ref": {
+      "chuong": "Chương VIII: QUẢN LÝ NHÀ GIÁO",
+      "dieu": "Điều 38. Quản lý nhà nước về nhà giáo",
+      "khoan": "Khoản 1, Khoản 2",
+      "quote": "1. Chính phủ thống nhất quản lý nhà nước về nhà giáo. 2. Bộ Giáo dục và Đào tạo là cơ quan đầu mối chịu trách nhiệm trước Chính phủ thực hiện quản lý nhà nước về nhà giáo..."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 1 và khoản 2 Điều 38 Luật Nhà giáo, cơ quan nào thống nhất quản lý nhà nước về nhà giáo và cơ quan nào là đầu mối chịu trách nhiệm trước Chính phủ?",
+    "options": [
+      "A. Chính phủ thống nhất quản lý; Bộ Giáo dục và Đào tạo là cơ quan đầu mối chịu trách nhiệm trước Chính phủ.",
+      "B. Quốc hội thống nhất quản lý; Bộ Nội vụ là cơ quan đầu mối.",
+      "C. Chính phủ thống nhất quản lý; Bộ Lao động - Thương binh và Xã hội là cơ quan đầu mối.",
+      "D. Ủy ban nhân dân cấp tỉnh thống nhất quản lý; Sở Giáo dục và Đào tạo là cơ quan đầu mối."
+    ],
+    "correct_index": 0,
+    "explanation": "Khoản 1 Điều 38 quy định Chính phủ thống nhất quản lý nhà nước về nhà giáo; khoản 2 quy định Bộ Giáo dục và Đào tạo là cơ quan đầu mối chịu trách nhiệm trước Chính phủ thực hiện quản lý nhà nước về nhà giáo."
+  },
+  {
+    "id": "04_LNG_D038_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D038",
+    "source_ref": {
+      "chuong": "Chương VIII: QUẢN LÝ NHÀ GIÁO",
+      "dieu": "Điều 38. Quản lý nhà nước về nhà giáo",
+      "khoan": "Khoản 2",
+      "quote": "c) Phối hợp với các Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh đề xuất cơ quan có thẩm quyền phê duyệt số lượng biên chế nhà giáo trong cơ sở giáo dục công lập; d) Xây dựng và quản lý cơ sở dữ liệu, thống kê về nhà giáo; đ) Kiểm tra trách nhiệm quản lý nhà nước về nhà giáo;"
+    },
+    "question_type": "phu_dinh",
+    "question": "Theo khoản 2 Điều 38 Luật Nhà giáo, nhiệm vụ nào sau đây KHÔNG thuộc nhiệm vụ của Bộ Giáo dục và Đào tạo trong quản lý nhà nước về nhà giáo?",
+    "options": [
+      "A. Xây dựng và quản lý cơ sở dữ liệu, thống kê về nhà giáo.",
+      "B. Kiểm tra trách nhiệm quản lý nhà nước về nhà giáo.",
+      "C. Trực tiếp ký hợp đồng làm việc với toàn bộ giáo viên mầm non công lập trên cả nước.",
+      "D. Phối hợp đề xuất cơ quan có thẩm quyền phê duyệt số lượng biên chế nhà giáo trong cơ sở giáo dục công lập."
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 2 Điều 38 quy định nhiệm vụ quản lý nhà nước vĩ mô của Bộ GD&ĐT; việc ký hợp đồng làm việc là nội dung quản lý nhà giáo trong cơ sở giáo dục (Điều 39)."
+  },
+  {
+    "id": "04_LNG_D038_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D038",
+    "source_ref": {
+      "chuong": "Chương VIII: QUẢN LÝ NHÀ GIÁO",
+      "dieu": "Điều 38. Quản lý nhà nước về nhà giáo",
+      "khoan": "Khoản 3",
+      "quote": "3. Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn được giao, thực hiện quản lý nhà nước về nhà giáo."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 3 Điều 38 Luật Nhà giáo, ngoài Chính phủ và Bộ Giáo dục và Đào tạo, những cơ quan nào thực hiện quản lý nhà nước về nhà giáo trong phạm vi nhiệm vụ, quyền hạn được giao?",
+    "options": [
+      "A. Các hội nghề nghiệp và tổ chức xã hội.",
+      "B. Chỉ có Ủy ban nhân dân cấp tỉnh.",
+      "C. Chỉ có Bộ Nội vụ và Bộ Tài chính.",
+      "D. Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp."
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 3 Điều 38 quy định: Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn được giao, thực hiện quản lý nhà nước về nhà giáo."
+  },
+  {
+    "id": "04_LNG_D039_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D039",
+    "source_ref": {
+      "chuong": "Chương VIII: QUẢN LÝ NHÀ GIÁO",
+      "dieu": "Điều 39. Quản lý nhà giáo trong cơ sở giáo dục",
+      "khoan": "Khoản 1",
+      "quote": "1. Nội dung quản lý nhà giáo trong cơ sở giáo dục bao gồm: a) Xây dựng kế hoạch phát triển nhà giáo, đề án vị trí việc làm; b) Tuyển dụng theo thẩm quyền được giao, ký hợp đồng, chấm dứt hợp đồng, giải quyết chế độ thôi việc đối với nhà giáo; c) Bổ nhiệm, thay đổi chức danh nhà giáo; d) Đánh giá đối với nhà giáo; đ) Sắp xếp, bố trí và sử dụng nhà giáo; e) Thực hiện việc tạm đình chỉ giảng dạy đối với nhà giáo; khen thưởng, kỷ luật đối với nhà giáo;"
+    },
+    "question_type": "ghi_nho",
+    "question": "Theo khoản 1 Điều 39 Luật Nhà giáo, nội dung nào sau đây thuộc quản lý nhà giáo trong cơ sở giáo dục?",
+    "options": [
+      "A. Phong tặng danh hiệu Nhà giáo nhân dân cấp Nhà nước.",
+      "B. Ban hành Luật Nhà giáo và các nghị định hướng dẫn thi hành.",
+      "C. Quyết định tổng biên chế giáo viên của toàn bộ các tỉnh, thành phố trực thuộc trung ương.",
+      "D. Xây dựng kế hoạch phát triển nhà giáo, đề án vị trí việc làm; tuyển dụng theo thẩm quyền, ký hợp đồng, chấm dứt hợp đồng."
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 1 Điều 39 liệt kê các nội dung quản lý nhà giáo trong cơ sở giáo dục, bao gồm xây dựng kế hoạch phát triển, đề án vị trí việc làm; tuyển dụng theo thẩm quyền, ký/chấm dứt hợp đồng, giải quyết thôi việc; bổ nhiệm, thay đổi chức danh; đánh giá..."
+  },
+  {
+    "id": "04_LNG_D039_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D039",
+    "source_ref": {
+      "chuong": "Chương VIII: QUẢN LÝ NHÀ GIÁO",
+      "dieu": "Điều 39. Quản lý nhà giáo trong cơ sở giáo dục",
+      "khoan": "Khoản 2",
+      "quote": "2. Cơ sở giáo dục công lập được giao quyền tự chủ, cơ sở giáo dục ngoài công lập thực hiện nội dung quản lý nhà giáo quy định tại khoản 1 Điều này."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 2 Điều 39 Luật Nhà giáo, đối tượng nào trực tiếp thực hiện các nội dung quản lý nhà giáo quy định tại khoản 1 Điều 39?",
+    "options": [
+      "A. Chỉ cơ sở giáo dục ngoài công lập.",
+      "B. Cơ sở giáo dục công lập được giao quyền tự chủ và cơ sở giáo dục ngoài công lập.",
+      "C. Chỉ cơ sở giáo dục đại học công lập.",
+      "D. Tất cả các cơ sở giáo dục công lập không phân biệt mức độ tự chủ."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 2 Điều 39 quy định: Cơ sở giáo dục công lập được giao quyền tự chủ, cơ sở giáo dục ngoài công lập thực hiện nội dung quản lý nhà giáo quy định tại khoản 1 Điều này."
+  },
+  {
+    "id": "04_LNG_D039_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D039",
+    "source_ref": {
+      "chuong": "Chương VIII: QUẢN LÝ NHÀ GIÁO",
+      "dieu": "Điều 39. Quản lý nhà giáo trong cơ sở giáo dục",
+      "khoan": "Khoản 3",
+      "quote": "3. Đối với cơ sở giáo dục công lập chưa được giao quyền tự chủ, cơ quan có thẩm quyền quản lý cơ sở giáo dục thực hiện quản lý nhà giáo hoặc giao người đứng đầu cơ sở giáo dục thực hiện nội dung quản lý nhà giáo quy định tại khoản 1 Điều này."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 3 Điều 39 Luật Nhà giáo, đối với cơ sở giáo dục công lập chưa được giao quyền tự chủ thì việc quản lý nhà giáo được thực hiện như thế nào?",
+    "options": [
+      "A. Cơ sở giáo dục tự quyết định toàn bộ mà không cần cơ quan quản lý giao quyền.",
+      "B. Bắt buộc giao toàn bộ cho Hội đồng nhân dân cấp xã thực hiện.",
+      "C. Cơ quan có thẩm quyền quản lý cơ sở giáo dục thực hiện hoặc giao người đứng đầu cơ sở giáo dục thực hiện nội dung quản lý nhà giáo quy định tại khoản 1 Điều 39.",
+      "D. Giao cho tổ chức công đoàn của cơ sở giáo dục thực hiện."
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 3 Điều 39 quy định đối với cơ sở giáo dục công lập chưa được giao quyền tự chủ, cơ quan có thẩm quyền quản lý cơ sở giáo dục thực hiện quản lý nhà giáo hoặc giao người đứng đầu cơ sở giáo dục thực hiện."
+  },
+  {
+    "id": "04_LNG_D039_04",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D039",
+    "source_ref": {
+      "chuong": "Chương VIII: QUẢN LÝ NHÀ GIÁO",
+      "dieu": "Điều 39. Quản lý nhà giáo trong cơ sở giáo dục",
+      "khoan": "Khoản 1",
+      "quote": "g) Thực hiện chế độ tiền lương, chính sách đãi ngộ, hỗ trợ, thu hút, trọng dụng nhà giáo; chế độ đào tạo, bồi dưỡng nhà giáo; h) Xây dựng, quản lý dữ liệu về nhà giáo, thực hiện chế độ báo cáo về nhà giáo; i) Tạo môi trường thuận lợi, an toàn cho hoạt động nghề nghiệp của nhà giáo; k) Kiểm tra nội bộ, giải quyết khiếu nại, tố cáo đối với nhà giáo;"
+    },
+    "question_type": "phu_dinh",
+    "question": "Nội dung nào sau đây KHÔNG thuộc nội dung quản lý nhà giáo trong cơ sở giáo dục theo khoản 1 Điều 39 Luật Nhà giáo?",
+    "options": [
+      "A. Thực hiện việc tạm đình chỉ giảng dạy; khen thưởng, kỷ luật đối với nhà giáo.",
+      "B. Tạo môi trường thuận lợi, an toàn cho hoạt động nghề nghiệp của nhà giáo.",
+      "C. Quy định chi tiết chuẩn nghề nghiệp nhà giáo áp dụng trên phạm vi toàn quốc.",
+      "D. Kiểm tra nội bộ, giải quyết khiếu nại, tố cáo đối với nhà giáo."
+    ],
+    "correct_index": 2,
+    "explanation": "Quy định chi tiết chuẩn nghề nghiệp nhà giáo áp dụng toàn quốc thuộc thẩm quyền của Bộ trưởng Bộ GD&ĐT (hoặc Bộ trưởng Bộ Công an, Quốc phòng), không thuộc nội dung quản lý nhà giáo trong cơ sở giáo dục tại khoản 1 Điều 39."
+  },
+  {
+    "id": "04_LNG_D040_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D040",
+    "source_ref": {
+      "chuong": "Chương IX: ĐIỀU KHOẢN THI HÀNH",
+      "dieu": "Điều 40. Sửa đổi, bổ sung Điều 66 của Luật Bảo hiểm xã hội số 41/2024/QH15",
+      "khoan": "",
+      "quote": "Bổ sung khoản 3a vào sau khoản 3 Điều 66 như sau: “3a. Mức lương hưu hằng tháng của đối tượng quy định tại khoản 2 Điều 26 của Luật Nhà giáo được tính như quy định tại khoản 1 Điều này, thời gian nghỉ hưu ở tuổi thấp hơn không giảm tỷ lệ phần trăm hưởng lương hưu theo quy định tại khoản 3 Điều này.”"
+    },
+    "question_type": "ghi_nho",
+    "question": "Điều 40 Luật Nhà giáo đã sửa đổi, bổ sung điều khoản nào của Luật Bảo hiểm xã hội số 41/2024/QH15?",
+    "options": [
+      "A. Sửa đổi, bổ sung Điều 60 của Luật Bảo hiểm xã hội số 41/2024/QH15.",
+      "B. Bãi bỏ toàn bộ Điều 66 của Luật Bảo hiểm xã hội số 41/2024/QH15.",
+      "C. Bổ sung khoản 3a vào sau khoản 3 Điều 66 của Luật Bảo hiểm xã hội số 41/2024/QH15.",
+      "D. Sửa đổi, bổ sung Điều 70 của Luật Bảo hiểm xã hội số 41/2024/QH15."
+    ],
+    "correct_index": 2,
+    "explanation": "Điều 40 Luật Nhà giáo bổ sung khoản 3a vào sau khoản 3 Điều 66 của Luật Bảo hiểm xã hội số 41/2024/QH15 để bảo đảm quyền lợi không giảm tỷ lệ phần trăm hưởng lương hưu cho nhà giáo mầm non nghỉ hưu sớm theo khoản 2 Điều 26."
+  },
+  {
+    "id": "04_LNG_D040_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D040",
+    "source_ref": {
+      "chuong": "Chương IX: ĐIỀU KHOẢN THI HÀNH",
+      "dieu": "Điều 40. Sửa đổi, bổ sung Điều 66 của Luật Bảo hiểm xã hội số 41/2024/QH15",
+      "khoan": "",
+      "quote": "“3a. Mức lương hưu hằng tháng của đối tượng quy định tại khoản 2 Điều 26 của Luật Nhà giáo được tính như quy định tại khoản 1 Điều này, thời gian nghỉ hưu ở tuổi thấp hơn không giảm tỷ lệ phần trăm hưởng lương hưu theo quy định tại khoản 3 Điều này.”"
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 3a Điều 66 Luật Bảo hiểm xã hội (được bổ sung tại Điều 40 Luật Nhà giáo), thời gian nghỉ hưu ở tuổi thấp hơn của đối tượng tại khoản 2 Điều 26 Luật Nhà giáo được tính tỷ lệ hưởng lương hưu như thế nào?",
+    "options": [
+      "A. Bị giảm 2% cho mỗi năm nghỉ hưu trước tuổi.",
+      "B. Không giảm tỷ lệ phần trăm hưởng lương hưu theo quy định tại khoản 3 Điều 66.",
+      "C. Chỉ được hưởng trợ cấp bảo hiểm xã hội một lần.",
+      "D. Bị giảm 1% cho mỗi năm nghỉ hưu trước tuổi."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 3a Điều 66 Luật BHXH (bổ sung tại Điều 40 Luật Nhà giáo) quy định thời gian nghỉ hưu ở tuổi thấp hơn không giảm tỷ lệ phần trăm hưởng lương hưu theo quy định tại khoản 3 Điều 66."
+  },
+  {
+    "id": "04_LNG_D041_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D041",
+    "source_ref": {
+      "chuong": "Chương IX: ĐIỀU KHOẢN THI HÀNH",
+      "dieu": "Điều 41. Hiệu lực thi hành",
+      "khoan": "Khoản 1",
+      "quote": "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026."
+    },
+    "question_type": "thoi_han",
+    "question": "Theo khoản 1 Điều 41 Luật Nhà giáo, Luật Nhà giáo có hiệu lực thi hành từ ngày nào?",
+    "options": [
+      "A. Từ ngày 01 tháng 07 năm 2025.",
+      "B. Từ ngày 05 tháng 09 năm 2025.",
+      "C. Từ ngày 01 tháng 01 năm 2026.",
+      "D. Từ ngày 01 tháng 07 năm 2026."
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 1 Điều 41 quy định: Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026."
+  },
+  {
+    "id": "04_LNG_D041_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D041",
+    "source_ref": {
+      "chuong": "Chương IX: ĐIỀU KHOẢN THI HÀNH",
+      "dieu": "Điều 41. Hiệu lực thi hành",
+      "khoan": "Khoản 2",
+      "quote": "2. Việc áp dụng Luật Nhà giáo đối với nhà giáo trong trường của cơ quan nhà nước, tổ chức chính trị, lực lượng vũ trang nhân dân do Chính phủ quy định."
+    },
+    "question_type": "tham_quyen",
+    "question": "Theo khoản 2 Điều 41 Luật Nhà giáo, cơ quan nào quy định việc áp dụng Luật Nhà giáo đối với nhà giáo trong trường của cơ quan nhà nước, tổ chức chính trị, lực lượng vũ trang nhân dân?",
+    "options": [
+      "A. Ủy ban Thường vụ Quốc hội.",
+      "B. Bộ Giáo dục và Đào tạo.",
+      "C. Bộ Nội vụ.",
+      "D. Chính phủ."
+    ],
+    "correct_index": 3,
+    "explanation": "Khoản 2 Điều 41 quy định: Việc áp dụng Luật Nhà giáo đối với nhà giáo trong trường của cơ quan nhà nước, tổ chức chính trị, lực lượng vũ trang nhân dân do Chính phủ quy định."
+  },
+  {
+    "id": "04_LNG_D041_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D041",
+    "source_ref": {
+      "chuong": "Chương IX: ĐIỀU KHOẢN THI HÀNH",
+      "dieu": "Điều 41. Hiệu lực thi hành",
+      "khoan": "Khoản 1, Khoản 2",
+      "quote": "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026. 2. Việc áp dụng Luật Nhà giáo đối với nhà giáo trong trường của cơ quan nhà nước, tổ chức chính trị, lực lượng vũ trang nhân dân do Chính phủ quy định."
+    },
+    "question_type": "phu_dinh",
+    "question": "Nhận định nào sau đây KHÔNG đúng theo quy định tại Điều 41 Luật Nhà giáo?",
+    "options": [
+      "A. Luật Nhà giáo có hiệu lực thi hành từ ngày 01/01/2026.",
+      "B. Luật Nhà giáo có hiệu lực thi hành ngay từ ngày được Quốc hội thông qua (16/6/2025).",
+      "C. Chính phủ quy định việc áp dụng Luật Nhà giáo đối với nhà giáo trong trường của cơ quan nhà nước, tổ chức chính trị.",
+      "D. Chính phủ quy định việc áp dụng Luật Nhà giáo đối với nhà giáo trong trường của lực lượng vũ trang nhân dân."
+    ],
+    "correct_index": 1,
+    "explanation": "Khoản 1 Điều 41 quy định Luật có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026, không phải từ ngày thông qua."
+  },
+  {
+    "id": "04_LNG_D042_01",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D042",
+    "source_ref": {
+      "chuong": "Chương IX: ĐIỀU KHOẢN THI HÀNH",
+      "dieu": "Điều 42. Quy định chuyển tiếp",
+      "khoan": "Khoản 1",
+      "quote": "1. Trường hợp đã được cấp có thẩm quyền phê duyệt đề án, kế hoạch tổ chức tuyển dụng nhà giáo, xét thăng hạng chức danh nghề nghiệp nhà giáo trước ngày Luật này có hiệu lực thi hành thì được tiếp tục thực hiện theo đề án, kế hoạch đã được phê duyệt trong thời hạn 12 tháng kể từ ngày Luật này có hiệu lực thi hành."
+    },
+    "question_type": "thoi_han",
+    "question": "Theo khoản 1 Điều 42 Luật Nhà giáo, đề án, kế hoạch tổ chức tuyển dụng nhà giáo, xét thăng hạng chức danh nghề nghiệp nhà giáo đã được phê duyệt trước ngày Luật có hiệu lực thì được tiếp tục thực hiện trong thời hạn bao lâu kể từ ngày Luật có hiệu lực thi hành?",
+    "options": [
+      "A. Trong thời hạn 06 tháng.",
+      "B. Trong thời hạn 18 tháng.",
+      "C. Trong thời hạn 12 tháng.",
+      "D. Trong thời hạn 24 tháng."
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 1 Điều 42 quy định được tiếp tục thực hiện theo đề án, kế hoạch đã được phê duyệt trong thời hạn 12 tháng kể từ ngày Luật này có hiệu lực thi hành."
+  },
+  {
+    "id": "04_LNG_D042_02",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D042",
+    "source_ref": {
+      "chuong": "Chương IX: ĐIỀU KHOẢN THI HÀNH",
+      "dieu": "Điều 42. Quy định chuyển tiếp",
+      "khoan": "Khoản 2",
+      "quote": "2. Nhà giáo tiếp tục hưởng phụ cấp thâm niên nhà giáo cho đến khi thực hiện cải cách chính sách tiền lương đối với cán bộ, công chức, viên chức, lực lượng vũ trang nhân dân và người lao động trong doanh nghiệp."
+    },
+    "question_type": "dieu_kien",
+    "question": "Theo khoản 2 Điều 42 Luật Nhà giáo, nhà giáo tiếp tục được hưởng phụ cấp thâm niên nhà giáo cho đến thời điểm nào?",
+    "options": [
+      "A. Đến hết năm học 2025 - 2026.",
+      "B. Cho đến khi nhà giáo đủ 50 tuổi.",
+      "C. Cho đến khi thực hiện cải cách chính sách tiền lương đối với cán bộ, công chức, viên chức, lực lượng vũ trang nhân dân và người lao động trong doanh nghiệp.",
+      "D. Trong thời hạn tối đa 02 năm kể từ ngày 01/01/2026."
+    ],
+    "correct_index": 2,
+    "explanation": "Khoản 2 Điều 42 quy định nhà giáo tiếp tục hưởng phụ cấp thâm niên nhà giáo cho đến khi thực hiện cải cách chính sách tiền lương đối với cán bộ, công chức, viên chức, lực lượng vũ trang nhân dân và người lao động trong doanh nghiệp."
+  },
+  {
+    "id": "04_LNG_D042_03",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D042",
+    "source_ref": {
+      "chuong": "Chương IX: ĐIỀU KHOẢN THI HÀNH",
+      "dieu": "Điều 42. Quy định chuyển tiếp",
+      "khoan": "",
+      "quote": "Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, kỳ họp thứ 9 thông qua ngày 16 tháng 6 năm 2025."
+    },
+    "question_type": "thoi_han",
+    "question": "Luật Nhà giáo được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, kỳ họp thứ 9 thông qua vào ngày tháng năm nào?",
+    "options": [
+      "A. Ngày 01 tháng 01 năm 2026.",
+      "B. Ngày 20 tháng 11 năm 2025.",
+      "C. Ngày 16 tháng 6 năm 2025.",
+      "D. Ngày 19 tháng 5 năm 2025."
+    ],
+    "correct_index": 2,
+    "explanation": "Phần kết thúc của Luật Nhà giáo ghi rõ: Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, kỳ họp thứ 9 thông qua ngày 16 tháng 6 năm 2025."
+  },
+  {
+    "id": "04_LNG_D042_04",
+    "doc_id": "04_luat_nha_giao_73_2025",
+    "chunk_id": "04_luat_nha_giao_73_2025__D042",
+    "source_ref": {
+      "chuong": "Chương IX: ĐIỀU KHOẢN THI HÀNH",
+      "dieu": "Điều 42. Quy định chuyển tiếp",
+      "khoan": "Khoản 1",
+      "quote": "1. Trường hợp đã được cấp có thẩm quyền phê duyệt đề án, kế hoạch tổ chức tuyển dụng nhà giáo, xét thăng hạng chức danh nghề nghiệp nhà giáo trước ngày Luật này có hiệu lực thi hành thì được tiếp tục thực hiện theo đề án, kế hoạch đã được phê duyệt trong thời hạn 12 tháng kể từ ngày Luật này có hiệu lực thi hành."
+    },
+    "question_type": "tinh_huong",
+    "question": "Tháng 11/2025, Sở Giáo dục và Đào tạo tỉnh X đã được cấp có thẩm quyền phê duyệt kế hoạch xét thăng hạng chức danh nghề nghiệp giáo viên. Đến tháng 03/2026 (sau khi Luật Nhà giáo có hiệu lực), kế hoạch này có được tiếp tục thực hiện không?",
+    "options": [
+      "A. Được tiếp tục thực hiện theo kế hoạch đã phê duyệt trong thời hạn 12 tháng kể từ ngày Luật có hiệu lực thi hành (tức đến hết 31/12/2026).",
+      "B. Chỉ được tiếp tục thực hiện đến hết tháng 03/2026.",
+      "C. Không được tiếp tục thực hiện, phải hủy bỏ hoàn toàn để làm lại theo Luật mới.",
+      "D. Được tiếp tục thực hiện vô thời hạn cho đến khi hoàn thành."
+    ],
+    "correct_index": 0,
+    "explanation": "Theo khoản 1 Điều 42, trường hợp đã được phê duyệt đề án, kế hoạch tổ chức tuyển dụng nhà giáo, xét thăng hạng chức danh nghề nghiệp nhà giáo trước ngày Luật có hiệu lực (01/01/2026) thì được tiếp tục thực hiện trong thời hạn 12 tháng kể từ ngày Luật có hiệu lực thi hành."
+  }
+]
