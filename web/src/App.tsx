@@ -65,7 +65,7 @@ export function App() {
   }, [progress]);
 
   useEffect(() => {
-    fetch('./data/manifest.json')
+    fetch(`./data/manifest.json?v=${Date.now()}`, { cache: 'no-store' })
       .then((r) => {
         if (!r.ok) throw new Error('Không tải được manifest dữ liệu');
         return r.json();
@@ -142,7 +142,7 @@ export function App() {
     if (!manifest?.priority) return;
     setLoadingMsg('Đang tải bộ câu hỏi Trọng điểm...');
     try {
-      const r = await fetch(`./data/${manifest.priority.file}`);
+      const r = await fetch(`./data/${manifest.priority.file}?v=${Date.now()}`, { cache: 'no-store' });
       if (!r.ok) throw new Error('Không tải được bộ câu hỏi trọng điểm');
       const allPriority: PriorityQuestion[] = await r.json();
       const filtered = groupId
