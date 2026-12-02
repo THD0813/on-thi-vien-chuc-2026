@@ -6,6 +6,7 @@ import {
   CheckCircle2,
   Download,
   FileSearch,
+  Flame,
   GraduationCap,
   Play,
   RotateCcw,
@@ -15,7 +16,7 @@ import {
   Upload,
 } from 'lucide-react';
 import { QuizView } from './components/QuizView';
-import type { DataManifest, Question, UserProgress } from './types';
+import type { DataManifest, PriorityQuestion, Question, UserProgress } from './types';
 
 const STORAGE_KEY = 'on_thi_vien_chuc_2026_progress_v1';
 
@@ -135,6 +136,37 @@ export function App() {
       mode: 'exam',
       questions: shuffle(all).slice(0, count),
     });
+  };
+
+  const startPriorityMode = async (groupId?: string, groupTitle?: string, examCount?: number) => {
+    if (!manifest?.priority) return;
+    setLoadingMsg('Đang tải bộ câu hỏi Trọng điểm...');
+    try {
+      const r = await fetch(`./data/${manifest.priority.file}`);
+      if (!r.ok) throw new Error('Không tải được bộ câu hỏi trọng điểm');
+      const allPriority: PriorityQuestion[] = await r.json();
+      const filtered = groupId
+        ? allPriority.filter((q) => q.priority_group === groupId)
+        : allPriority;
+      const label = groupTitle || manifest.priority.title;
+      if (examCount) {
+        setSession({
+          title: `Thi thử Trọng điểm: ${label} (${Math.min(examCount, filtered.length)} câu)`,
+          mode: 'exam',
+          questions: shuffle(filtered).slice(0, examCount),
+        });
+      } else {
+        setSession({
+          title: `Ôn Trọng điểm: ${label}`,
+          mode: 'practice',
+          questions: filtered,
+        });
+      }
+    } catch (e: unknown) {
+      setErrorMsg(e instanceof Error ? e.message : 'Lỗi tải dữ liệu');
+    } finally {
+      setLoadingMsg(null);
+    }
   };
 
   const startWrongReview = async () => {
@@ -463,6 +495,77 @@ export function App() {
             </button>
           </div>
         </section>
+
+        {/* Priority Hot Topics Section */}
+        {manifest?.priority && (
+          <section className="bg-gradient-to-br from-amber-50 via-orange-50/70 to-rose-50/60 border border-amber-200 rounded-2xl p-5 sm:p-6 space-y-4 shadow-xs">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-800 text-xs font-bold mb-1.5">
+                  <Flame className="w-3.5 h-3.5 text-orange-600" />
+                  ƯU TIÊN SỐ 1 • XÁC SUẤT RA THI CAO NHẤT
+                </div>
+                <h2 className="text-lg sm:text-xl font-bold text-slate-900">
+                  {manifest.priority.title} ({manifest.priority.total_questions} câu tinh lọc)
+                </h2>
+                <p className="text-xs sm:text-sm text-slate-600 mt-0.5">
+                  Tổng hợp các câu hỏi về thời hạn, thẩm quyền, hình thức kỷ luật, đánh giá xếp loại, quy tắc ứng xử và điểm mới 2025–2026 hay xuất hiện nhất trong đề thi viên chức.
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-2">
+                <button
+                  onClick={() => startPriorityMode()}
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-orange-600 hover:bg-orange-700 text-white text-xs sm:text-sm font-semibold shadow-xs cursor-pointer"
+                >
+                  <Play className="w-4 h-4" />
+                  Học 400 câu Trọng điểm
+                </button>
+                <button
+                  onClick={() => startPriorityMode(undefined, 'Tổng hợp 5 nhóm', 30)}
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white hover:bg-amber-100/70 text-amber-900 border border-amber-300 text-xs sm:text-sm font-semibold cursor-pointer"
+                >
+                  <Timer className="w-4 h-4 text-orange-600" />
+                  Thi thử 30 câu Trọng điểm
+                </button>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              {manifest.priority.groups.map((grp) => (
+                <div
+                  key={grp.id}
+                  className="bg-white/90 rounded-xl border border-amber-200/80 p-4 flex flex-col justify-between gap-3 hover:border-orange-400 transition"
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-2 mb-1">
+                      <span className="text-xs font-bold text-orange-700 bg-orange-50 px-2 py-0.5 rounded-md border border-orange-200">
+                        {grp.question_count} câu
+                      </span>
+                    </div>
+                    <h3 className="font-semibold text-slate-900 text-sm leading-snug">{grp.title}</h3>
+                    <p className="text-xs text-slate-600 mt-1 leading-relaxed">{grp.desc}</p>
+                  </div>
+                  <div className="flex gap-2">
+                    <button
+                      onClick={() => startPriorityMode(grp.id, grp.title)}
+                      className="flex-1 inline-flex items-center justify-center gap-1 px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-medium cursor-pointer"
+                    >
+                      <Play className="w-3 h-3" />
+                      Ôn nhóm này
+                    </button>
+                    <button
+                      onClick={() => startPriorityMode(grp.id, grp.title, 25)}
+                      className="inline-flex items-center justify-center gap-1 px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-medium cursor-pointer"
+                    >
+                      <Timer className="w-3 h-3" />
+                      25 câu
+                    </button>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* Document List */}
         <section className="space-y-3">

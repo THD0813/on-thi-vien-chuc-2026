@@ -58,3 +58,4 @@ with open(os.path.join(WEB_DATA_DIR, "manifest.json"), "w", encoding="utf-8") as
     json.dump(manifest, f, ensure_ascii=False, indent=2)
 
 print(f"Packaged {len(manifest_docs)} documents, {total_questions} total questions into {WEB_DATA_DIR}")
+

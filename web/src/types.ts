@@ -35,11 +35,31 @@ export interface DocManifestItem {
   file: string;
 }
 
+export interface PriorityGroupMeta {
+  id: string;
+  title: string;
+  desc: string;
+  question_count: number;
+}
+
+export interface PriorityManifest {
+  title: string;
+  file: string;
+  total_questions: number;
+  groups: PriorityGroupMeta[];
+}
+
 export interface DataManifest {
   generated_at: string;
   total_documents: number;
   total_questions: number;
   documents: DocManifestItem[];
+  priority?: PriorityManifest;
+}
+
+export interface PriorityQuestion extends Question {
+  priority_group?: string;
+  priority_score?: number;
 }
 
 export interface UserProgress {
