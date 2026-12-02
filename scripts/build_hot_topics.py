@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Build the 'Nhóm Ưu tiên Trọng điểm (Xác suất thi cao nhất)' dataset
-based on researched past civil-servant teacher exam patterns and 2026 legal updates.
+strictly grounded in 2026 active legal texts (excluding repealed provisions).
 """
 
 import json
@@ -15,7 +15,7 @@ GROUPS = [
     {
         "id": "nhom_1_nen_tang_ung_xu",
         "title": "1. Khái niệm, Quyền, Nghĩa vụ & Quy tắc ứng xử",
-        "desc": "Khái niệm viên chức/nhà giáo, nguyên tắc nghề nghiệp, quyền & nghĩa vụ, hành vi bị nghiêm cấm, quy tắc ứng xử (TT 03/2026).",
+        "desc": "Khái niệm viên chức/nhà giáo, nguyên tắc nghề nghiệp, quyền & nghĩa vụ, hành vi bị nghiêm cấm, quy tắc ứng xử (Luật 129/2025, Luật 73/2025, TT 03/2026).",
         "target": 75,
         "docs": {"01_luat_vien_chuc_129_2025", "04_luat_nha_giao_73_2025", "02_luat_giao_duc_43_2019", "11_tt_03_2026"},
         "keywords": [
@@ -26,12 +26,12 @@ GROUPS = [
     },
     {
         "id": "nhom_2_tuyen_dung_hop_dong",
-        "title": "2. Tuyển dụng, Hợp đồng làm việc & Tập sự",
-        "desc": "Điều kiện/độ tuổi dự tuyển, ưu tiên cộng điểm, 2 vòng thi, 2 loại hợp đồng, thời gian tập sự & chấm dứt hợp đồng (NĐ 259/2026, Luật 129/2025).",
+        "title": "2. Tuyển dụng, Hợp đồng làm việc & Chuyển tiếp bỏ tập sự",
+        "desc": "Điều kiện dự tuyển, 2 vòng thi (50% qua vòng 1), ưu tiên cộng điểm, 2 loại hợp đồng làm việc, đơn phương chấm dứt & bỏ tập sự từ 01/07/2026 (NĐ 259/2026, Luật 129/2025).",
         "target": 85,
         "docs": {"08_nd_259_2026", "01_luat_vien_chuc_129_2025", "05_nd_93_2026"},
         "keywords": [
-            "tuyển dụng", "dự tuyển", "tập sự", "hướng dẫn tập sự", "hợp đồng làm việc",
+            "tuyển dụng", "dự tuyển", "tập sự", "hợp đồng làm việc",
             "xác định thời hạn", "không xác định thời hạn", "đơn phương chấm dứt",
             "thôi việc", "ưu tiên", "cộng điểm", "vòng 1", "vòng 2", "xét tuyển", "thi tuyển",
             "chức danh nghề nghiệp", "đủ 18 tuổi", "biệt phái", "luân chuyển", "thuyên chuyển"
@@ -40,39 +40,38 @@ GROUPS = [
     {
         "id": "nhom_3_ky_luat_vien_chuc",
         "title": "3. Xử lý kỷ luật Viên chức & Nhà giáo",
-        "desc": "4 hình thức kỷ luật (Khiển trách, Cảnh cáo, Cách chức, Buộc thôi việc), thời hiệu, thời hạn 90/150 ngày, tình tiết tăng nặng/giảm nhẹ (NĐ 234/2026).",
+        "desc": "4 hình thức kỷ luật (Khiển trách, Cảnh cáo, Cách chức, Buộc thôi việc), thời hiệu 05/10 năm, thời hạn 90/150 ngày, tình tiết tăng nặng/giảm nhẹ (Luật 129/2025, NĐ 234/2026).",
         "target": 80,
         "docs": {"07_nd_234_2026", "01_luat_vien_chuc_129_2025", "04_luat_nha_giao_73_2025"},
         "keywords": [
             "kỷ luật", "khiển trách", "cảnh cáo", "cách chức", "buộc thôi việc",
-            "thời hiệu", "thời hạn xử lý", "90 ngày", "150 ngày", "tăng nặng", "giảm nhẹ",
-            "chưa xem xét", "miễn xử lý", "hội đồng kỷ luật", "tạm đình chỉ"
+            "thời hiệu", "thời hạn xử lý", "90 ngày", "150 ngày", "05 năm", "10 năm",
+            "tăng nặng", "giảm nhẹ", "chưa xem xét", "miễn xử lý", "hội đồng kỷ luật", "tạm đình chỉ"
         ],
     },
     {
         "id": "nhom_4_danh_gia_luong_nghi_huu",
         "title": "4. Đánh giá xếp loại, Tiền lương & Nghỉ hưu",
-        "desc": "4 mức xếp loại, thang điểm 100, đánh giá tháng/quý/năm (NĐ 233/2026); lương nhà giáo cao nhất, phụ cấp, nghỉ hưu sớm GVMN (Luật 73/2025).",
+        "desc": "4 mức xếp loại, thang 100 điểm (Xuất sắc từ 90 điểm trở lên, NĐ 233/2026); lương nhà giáo xếp cao nhất hành chính sự nghiệp, nghỉ hưu sớm GVMN (Luật 73/2025).",
         "target": 75,
         "docs": {"06_nd_233_2026", "04_luat_nha_giao_73_2025", "05_nd_93_2026", "01_luat_vien_chuc_129_2025"},
         "keywords": [
             "đánh giá", "xếp loại", "hoàn thành xuất sắc", "hoàn thành tốt", "không hoàn thành",
-            "thang điểm", "100 điểm", "tiền lương", "bảng lương", "phụ cấp", "nghỉ hưu",
+            "thang điểm", "100 điểm", "90 điểm", "tiền lương", "bảng lương", "phụ cấp", "nghỉ hưu",
             "mầm non", "15 năm", "5 tuổi", "đãi ngộ", "thu hút", "khen thưởng"
         ],
     },
     {
         "id": "nhom_5_diem_moi_dieu_le_2026",
         "title": "5. Điểm mới Luật GD 2025 & Điều lệ trường học 2026",
-        "desc": "Phổ cập 3–6 tuổi, bắt buộc THCS, bỏ bằng THCS, 1 bộ SGK, bỏ Hội đồng trường công lập, sĩ số lớp, nhiệm vụ GV/Hiệu trưởng (Luật 123/2025, TT 15/2026).",
+        "desc": "Phổ cập 3–6 tuổi, bắt buộc THCS, bỏ bằng THCS, 1 bộ SGK, bỏ Hội đồng trường công lập, nhiệm vụ GV/Hiệu trưởng, hiệu lực 01/01 & 01/07/2026 (Luật 123/2025, TT 15/2026).",
         "target": 85,
         "docs": {"03_luat_sua_doi_gd_123_2025", "09_tt_15_2026", "09b_dinh_chinh_tt_15_2026", "02_luat_giao_duc_43_2019"},
         "keywords": [
             "sách giáo khoa", "bằng tốt nghiệp", "trung học cơ sở", "bắt buộc", "phổ cập",
             "3 đến 6", "hội đồng trường", "hiệu trưởng", "phó hiệu trưởng", "tổ chuyên môn",
-            "chủ nhiệm", "sĩ số", "45 học sinh", "35 học sinh", "nhiệm kỳ", "học phí",
-            "01/01/2026", "01/07/2026", "hiệu lực", "trung học nghề", "tín chỉ", "văn bằng số",
-            "trình độ chuẩn", "cử nhân", "độ tuổi", "vào lớp 6", "vào lớp 10"
+            "chủ nhiệm", "sĩ số", "học phí", "01/01/2026", "01/07/2026", "hiệu lực",
+            "trung học nghề", "văn bằng số", "trình độ chuẩn", "cử nhân", "độ tuổi"
         ],
     },
 ]
@@ -103,8 +102,15 @@ DOC_WEIGHT = {
 
 
 def score_question(q, group):
+    q_prompt = q.get("question", "").lower()
+    # Exclude questions testing repealed/outdated provisions of Law 43/2019 from the Priority set
+    if q["doc_id"] == "02_luat_giao_duc_43_2019" and (
+        "bị bãi bỏ" in q_prompt or "trước khi bị bãi bỏ" in q_prompt
+    ):
+        return -200
+
     text = (
-        q.get("question", "")
+        q_prompt
         + " "
         + q.get("explanation", "")
         + " "
@@ -124,7 +130,6 @@ def score_question(q, group):
         return -50
     score += min(kw_hits, 5) * 8
 
-    # Extra boost for concrete numbers/deadlines in question or quote
     if re.search(r"\b\d+\s*(ngày|tháng|năm|tuổi|%|điểm|lần|học sinh|mức)\b", text):
         score += 8
     return score
@@ -149,7 +154,6 @@ def main():
             sc = score_question(q, g)
             if sc > 0:
                 candidates.append((sc, q))
-        # Sort by score desc, then spread across chunks (at most 2 per chunk per group)
         candidates.sort(key=lambda x: (-x[0], x[1]["id"]))
         chosen = []
         chunk_counts = {}
@@ -188,7 +192,9 @@ def main():
     with open(os.path.join(WEB_DATA, "manifest.json"), "w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
 
-    print(f"\nTOTAL PRIORITY QUESTIONS: {len(selected)}")
+    # Verify zero repealed Law 43/2019 questions remain
+    repealed_left = [q["id"] for q in selected if "bị bãi bỏ" in q["question"].lower()]
+    print(f"\nTOTAL PRIORITY QUESTIONS: {len(selected)} | Repealed left: {len(repealed_left)}")
 
 
 if __name__ == "__main__":

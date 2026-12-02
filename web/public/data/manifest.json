@@ -120,31 +120,31 @@
       {
         "id": "nhom_1_nen_tang_ung_xu",
         "title": "1. Khái niệm, Quyền, Nghĩa vụ & Quy tắc ứng xử",
-        "desc": "Khái niệm viên chức/nhà giáo, nguyên tắc nghề nghiệp, quyền & nghĩa vụ, hành vi bị nghiêm cấm, quy tắc ứng xử (TT 03/2026).",
+        "desc": "Khái niệm viên chức/nhà giáo, nguyên tắc nghề nghiệp, quyền & nghĩa vụ, hành vi bị nghiêm cấm, quy tắc ứng xử (Luật 129/2025, Luật 73/2025, TT 03/2026).",
         "question_count": 75
       },
       {
         "id": "nhom_2_tuyen_dung_hop_dong",
-        "title": "2. Tuyển dụng, Hợp đồng làm việc & Tập sự",
-        "desc": "Điều kiện/độ tuổi dự tuyển, ưu tiên cộng điểm, 2 vòng thi, 2 loại hợp đồng, thời gian tập sự & chấm dứt hợp đồng (NĐ 259/2026, Luật 129/2025).",
+        "title": "2. Tuyển dụng, Hợp đồng làm việc & Chuyển tiếp bỏ tập sự",
+        "desc": "Điều kiện dự tuyển, 2 vòng thi (50% qua vòng 1), ưu tiên cộng điểm, 2 loại hợp đồng làm việc, đơn phương chấm dứt & bỏ tập sự từ 01/07/2026 (NĐ 259/2026, Luật 129/2025).",
         "question_count": 85
       },
       {
         "id": "nhom_3_ky_luat_vien_chuc",
         "title": "3. Xử lý kỷ luật Viên chức & Nhà giáo",
-        "desc": "4 hình thức kỷ luật (Khiển trách, Cảnh cáo, Cách chức, Buộc thôi việc), thời hiệu, thời hạn 90/150 ngày, tình tiết tăng nặng/giảm nhẹ (NĐ 234/2026).",
+        "desc": "4 hình thức kỷ luật (Khiển trách, Cảnh cáo, Cách chức, Buộc thôi việc), thời hiệu 05/10 năm, thời hạn 90/150 ngày, tình tiết tăng nặng/giảm nhẹ (Luật 129/2025, NĐ 234/2026).",
         "question_count": 80
       },
       {
         "id": "nhom_4_danh_gia_luong_nghi_huu",
         "title": "4. Đánh giá xếp loại, Tiền lương & Nghỉ hưu",
-        "desc": "4 mức xếp loại, thang điểm 100, đánh giá tháng/quý/năm (NĐ 233/2026); lương nhà giáo cao nhất, phụ cấp, nghỉ hưu sớm GVMN (Luật 73/2025).",
+        "desc": "4 mức xếp loại, thang 100 điểm (Xuất sắc từ 90 điểm trở lên, NĐ 233/2026); lương nhà giáo xếp cao nhất hành chính sự nghiệp, nghỉ hưu sớm GVMN (Luật 73/2025).",
         "question_count": 75
       },
       {
         "id": "nhom_5_diem_moi_dieu_le_2026",
         "title": "5. Điểm mới Luật GD 2025 & Điều lệ trường học 2026",
-        "desc": "Phổ cập 3–6 tuổi, bắt buộc THCS, bỏ bằng THCS, 1 bộ SGK, bỏ Hội đồng trường công lập, sĩ số lớp, nhiệm vụ GV/Hiệu trưởng (Luật 123/2025, TT 15/2026).",
+        "desc": "Phổ cập 3–6 tuổi, bắt buộc THCS, bỏ bằng THCS, 1 bộ SGK, bỏ Hội đồng trường công lập, nhiệm vụ GV/Hiệu trưởng, hiệu lực 01/01 & 01/07/2026 (Luật 123/2025, TT 15/2026).",
         "question_count": 85
       }
     ]
