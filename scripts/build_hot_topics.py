@@ -102,11 +102,11 @@ DOC_WEIGHT = {
 
 # Soft per-document caps across the 400-question Priority set to keep ~65% Laws, ~25% Decrees, ~10% Circulars
 DOC_CAPS = {
-    "05_nd_93_2026": 15,
-    "06_nd_233_2026": 20,
-    "07_nd_234_2026": 42,
-    "08_nd_259_2026": 30,
-    "09_tt_15_2026": 25,
+    "05_nd_93_2026": 8,
+    "06_nd_233_2026": 10,
+    "07_nd_234_2026": 18,
+    "08_nd_259_2026": 16,
+    "09_tt_15_2026": 22,
     "10_tt_01_2023": 0,
 }
 
@@ -195,7 +195,7 @@ def main():
             if did in DOC_CAPS and doc_counts.get(did, 0) >= DOC_CAPS[did]:
                 continue
             cid = q["chunk_id"]
-            max_per_chunk = 3 if did in {"01_luat_vien_chuc_129_2025", "03_luat_sua_doi_gd_123_2025", "04_luat_nha_giao_73_2025"} else 2
+            max_per_chunk = 5 if did in {"01_luat_vien_chuc_129_2025", "02_luat_giao_duc_43_2019", "03_luat_sua_doi_gd_123_2025", "04_luat_nha_giao_73_2025"} else 2
             if chunk_counts.get(cid, 0) >= max_per_chunk:
                 continue
             chunk_counts[cid] = chunk_counts.get(cid, 0) + 1

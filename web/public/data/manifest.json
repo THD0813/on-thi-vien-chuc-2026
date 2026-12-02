@@ -115,7 +115,7 @@
   "priority": {
     "title": "Nhóm Ưu tiên Trọng điểm (Xác suất thi cao nhất)",
     "file": "priority_hot_topics.json",
-    "total_questions": 394,
+    "total_questions": 371,
     "groups": [
       {
         "id": "nhom_1_nen_tang_ung_xu",
@@ -133,7 +133,7 @@
         "id": "nhom_3_ky_luat_vien_chuc",
         "title": "3. Xử lý kỷ luật Viên chức & Nhà giáo",
         "desc": "4 hình thức kỷ luật (Khiển trách, Cảnh cáo, Cách chức, Buộc thôi việc), thời hiệu 05/10 năm, thời hạn 90/150 ngày, tình tiết tăng nặng/giảm nhẹ (Luật 129/2025, NĐ 234/2026).",
-        "question_count": 74
+        "question_count": 51
       },
       {
         "id": "nhom_4_danh_gia_luong_nghi_huu",

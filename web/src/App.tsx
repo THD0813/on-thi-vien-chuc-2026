@@ -518,7 +518,7 @@ export function App() {
                   className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-orange-600 hover:bg-orange-700 text-white text-xs sm:text-sm font-semibold shadow-xs cursor-pointer"
                 >
                   <Play className="w-4 h-4" />
-                  Học 400 câu Trọng điểm
+                  Học {manifest.priority.total_questions} câu Trọng điểm
                 </button>
                 <button
                   onClick={() => startPriorityMode(undefined, 'Tổng hợp 5 nhóm', 30)}
